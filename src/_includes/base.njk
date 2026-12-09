@@ -34,34 +34,32 @@
     <meta name="twitter:description" content="{{ pageDesc }}" />
     <link rel="alternate" type="application/atom+xml" title="casruta feed" href="/feed.xml" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" />
+    <link rel="stylesheet" href="/fonts/source-serif/wght.css" />
+    <link rel="stylesheet" href="/fonts/source-serif/wght-italic.css" />
+    <link rel="stylesheet" href="/fonts/source-sans/wght.css" />
     <link rel="stylesheet" href="/css/tokens.css?v={{ build }}" />
+    <link rel="stylesheet" href="/css/typography.css?v={{ build }}" />
     <link rel="stylesheet" href="/css/style.css?v={{ build }}" />
-    <noscript>
-      {# Scroll-reveal hides blocks until JS runs; keep everything visible without JS #}
-      <style>.fade-target { opacity: 1 !important; transform: none !important; }</style>
-    </noscript>
   </head>
   <body>
-    <header class="top-bar">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="masthead">
       <a class="site-badge" href="/">
-        <img class="badge-icon" src="/masthead-icon.png" alt="" onerror="this.remove()" />
+        <img class="badge-icon" src="/masthead-icon.png" alt="" width="28" height="28" loading="eager" onerror="this.remove()" />
         Casruta
       </a>
+      <nav class="tabs" aria-label="Site sections">
+        <a href="/" {% if page.url == "/" %}class="tab-active" aria-current="page"{% endif %}>Posts</a>
+        <a href="/archive/" {% if page.url == "/archive/" %}class="tab-active" aria-current="page"{% endif %}>Archive</a>
+        <a href="/tags/" {% if page.url == "/tags/" %}class="tab-active" aria-current="page"{% elif "/tags/" in page.url %}class="tab-active" aria-current="location"{% endif %}>Tags</a>
+        <a href="/about/" {% if page.url == "/about/" %}class="tab-active" aria-current="page"{% endif %}>About</a>
+      </nav>
     </header>
-    <nav class="tabs" aria-label="Site sections">
-      <a href="/" {% if page.url == "/" %}class="tab-active" aria-current="page"{% endif %}>Posts</a>
-      <a href="/archive/" {% if page.url == "/archive/" %}class="tab-active" aria-current="page"{% endif %}>Archive</a>
-      <a href="/tags/" {% if "/tags/" in page.url %}class="tab-active" aria-current="page"{% endif %}>Tags</a>
-      <a href="/about/" {% if page.url == "/about/" %}class="tab-active" aria-current="page"{% endif %}>About</a>
-    </nav>
     <div class="progress-bar" aria-hidden="true"></div>
-    <main id="main-content">
+    <main id="main-content" tabindex="-1">
       {{ content | safe }}
     </main>
-    <footer>
+    <footer class="site-footer">
       <p>&copy; {{ year }} Kacper Ruta</p>
     </footer>
 

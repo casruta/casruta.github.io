@@ -23,7 +23,7 @@ layout: base.njk
       <img src="{{ heroImage }}" alt="{{ title }}" />
     </figure>
   {% endif %}
-  <div class="post-content">
+  <div class="post-content prose">
     {{ content | safe }}
   </div>
 
@@ -69,7 +69,7 @@ layout: base.njk
           data-reactions-enabled="1"
           data-emit-metadata="0"
           data-input-position="top"
-          data-theme="light"
+          data-theme="preferred_color_scheme"
           data-lang="en"
           data-loading="lazy"
           crossorigin="anonymous"

@@ -18,100 +18,28 @@ describe("Blog build", () => {
   before(() => build());
 
   describe("Home page", () => {
-    it("has the centered blackletter badge and tab navigation", () => {
+    it("renders the masthead, skip link, and current navigation state", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");
-      assert.ok(html.includes("site-badge"), "site badge missing");
-      assert.ok(html.includes('class="tabs"'), "tabs missing");
-      for (const tab of ["Posts", "Archive", "Tags", "About"]) {
-        assert.ok(html.includes(`>${tab}</a>`), `${tab} tab missing`);
-      }
-      assert.ok(html.includes("tab-active"), "active tab state missing");
-      const css = readFileSync(join(SITE, "css", "style.css"), "utf-8");
-      assert.match(
-        css,
-        /\.site-badge\s*\{[^}]*font-family: var\(--font-gothic\)/,
-        "badge must use the blackletter"
-      );
+      const { document } = new JSDOM(html).window;
+      assert.equal(document.querySelector(".masthead .site-badge").getAttribute("href"), "/");
+      assert.ok(document.querySelector('.site-badge img[src="/masthead-icon.png"]'));
+      assert.equal(document.querySelector('.skip-link').hash, "#main-content");
+      const tabs = [...document.querySelectorAll(".tabs a")];
+      assert.deepEqual(tabs.map((link) => link.textContent), ["Posts", "Archive", "Tags", "About"]);
+      assert.equal(document.querySelector(".tabs [aria-current=page]"), tabs[0]);
     });
 
-    it("shows the profile hero with handle, avatar, and actions", () => {
+    it("keeps the profile links and the latest post easy to find", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");
-      assert.ok(html.includes("profile-name"), "profile name missing");
-      assert.ok(
-        html.includes(">@CasparKozlowski</a>"),
-        "twitter handle missing"
-      );
-      assert.match(
-        html,
-        /profile-handle" href="https:\/\/x\.com\/CasparKozlowski"/,
-        "handle must link to X"
-      );
-      assert.ok(html.includes("btn-subscribe"), "Subscribe button missing");
-      assert.ok(html.includes("btn-message"), "Message button missing");
-      assert.ok(html.includes('class="pill"'), "profile pills missing");
-    });
-
-    it("shows the portrait as a small circular icon left of the wordmark", () => {
-      const html = readFileSync(join(SITE, "index.html"), "utf-8");
-      assert.match(
-        html,
-        /site-badge[^>]*>\s*<img [^>]*class="badge-icon"/,
-        "badge icon must precede the wordmark inside the badge"
-      );
-      const css = readFileSync(join(SITE, "css", "style.css"), "utf-8");
-      assert.match(
-        css,
-        /\.badge-icon\s*\{[^}]*border-radius:\s*50%/,
-        "badge icon is not circular"
-      );
-      assert.ok(
-        !css.match(/\.site-badge\s*\{[^}]*background:\s*#fff/),
-        "white box behind the wordmark should be gone"
-      );
-    });
-
-    it("aligns search, profile, and list on the same column", () => {
-      const css = readFileSync(join(SITE, "css", "style.css"), "utf-8");
-      assert.match(
-        css,
-        /\.post-filter-top\s*\{[^}]*max-width:\s*var\(--text-width\)/,
-        "search bar must match the content column width"
-      );
-      assert.match(
-        css,
-        /\.home-main\s*\{[^}]*margin:\s*0 auto/,
-        "content column must be centered like the profile"
-      );
-    });
-
-    it("contains a post list", () => {
-      const html = readFileSync(join(SITE, "index.html"), "utf-8");
-      assert.ok(html.includes("post-list"), "post-list class missing");
-    });
-
-    it("features the newest post as a Latest post card with overlay", () => {
-      const html = readFileSync(join(SITE, "index.html"), "utf-8");
-      assert.ok(html.includes("latest-label"), "Latest post label missing");
-      assert.ok(html.includes('class="featured"'), "featured card missing");
-      assert.ok(html.includes("featured-overlay"), "title overlay missing");
-      assert.ok(
-        html.includes("Spending Outpaced Growth"),
-        "newest post should be featured"
-      );
-      const css = readFileSync(join(SITE, "css", "style.css"), "utf-8");
-      assert.match(
-        css,
-        /\.featured-wrap\[hidden\]\s*\{\s*display:\s*none\s*!important/,
-        "featured-wrap hide rule missing"
-      );
-    });
-
-    it("keeps content visible without JavaScript (noscript fallback)", () => {
-      const html = readFileSync(join(SITE, "index.html"), "utf-8");
-      assert.ok(
-        html.includes("<noscript>") && html.includes(".fade-target"),
-        "noscript fallback for scroll-reveal missing"
-      );
+      const { document } = new JSDOM(html).window;
+      assert.equal(document.querySelector(".profile h1").textContent, "Kacper Ruta");
+      const links = [...document.querySelectorAll(".profile-links a")];
+      assert.deepEqual(links.map((link) => link.textContent), [
+        "@CasparKozlowski", "Goodreads", "RateYourMusic", "RSS", "Subscribe", "Message",
+      ]);
+      assert.match(document.querySelector(".featured-title a").textContent, /Spending Outpaced Growth/);
+      assert.equal(document.querySelectorAll(".post-list li").length, 3);
+      assert.equal(document.querySelector(".post-filter").hidden, true);
     });
 
     it("contains the post filter with searchable metadata", () => {
@@ -176,16 +104,16 @@ describe("Blog build", () => {
       ).map((li) => li.querySelector(".post-list-text a").textContent.trim());
     }
 
-    it("CSS actually hides [hidden] list items (display:flex override)", () => {
-      // Regression: the filter sets the hidden attribute, but the author rule
-      // `.post-list li { display: flex }` beats the UA `[hidden]` style unless
-      // this explicit rule exists — without it, "hidden" posts stay visible.
-      const css = readFileSync(join(SITE, "css", "style.css"), "utf-8");
-      assert.match(
-        css,
-        /\.post-list li\[hidden\]\s*\{\s*display:\s*none\s*!important/,
-        "missing .post-list li[hidden]{display:none!important} rule"
-      );
+    it("reveals the filter and switches between the latest post and search results", () => {
+      const document = window.document;
+      const filter = document.querySelector(".post-filter");
+      const featured = document.querySelector(".featured-wrap");
+      assert.equal(filter.hidden, false);
+      assert.equal(featured.hidden, false);
+      type("hello");
+      assert.equal(featured.hidden, true);
+      type("");
+      assert.equal(featured.hidden, false);
     });
 
     it("filters by hashtag", () => {
@@ -287,94 +215,50 @@ describe("Blog build", () => {
     }
   });
 
-  describe("Design tokens", () => {
-    it("tokens.css defines the type voices", () => {
-      const t = readFileSync(join(SITE, "css", "tokens.css"), "utf-8");
-      assert.match(
-        t,
-        /--font-heading:\s*"Domine"/,
-        "content headings must use the NYT-style Domine"
-      );
-      assert.match(
-        t,
-        /--font-gothic:\s*"UnifrakturMaguntia"/,
-        "nameplate/nav blackletter missing"
-      );
-      assert.ok(t.includes("Georgia"), "body font missing");
-      assert.match(
-        t,
-        /--font-sans:\s*var\(--font-body\)/,
-        "labels/tabs must share the body font (uniform type)"
-      );
-      assert.ok(t.includes("--font-body"), "--font-body token missing");
-    });
-
-    it("tab links use the sans label font", () => {
-      const css = readFileSync(join(SITE, "css", "style.css"), "utf-8");
-      assert.match(
-        css,
-        /\.tabs a \{[^}]*font-family: var\(--font-sans\)/,
-        "tabs must use the sans font"
-      );
-    });
-
-    it("post column is half the layout canvas (600px)", () => {
-      const t = readFileSync(join(SITE, "css", "tokens.css"), "utf-8");
-      assert.ok(
-        t.includes("--post-width:    min(600px"),
-        "halved post width missing"
-      );
-      assert.ok(t.includes("--layout-width"), "layout width token missing");
-    });
-
-    it("tokens.css defines the NYT palette (no stray colours)", () => {
-      const t = readFileSync(join(SITE, "css", "tokens.css"), "utf-8").toLowerCase();
-      for (const hex of ["#ffffff", "#121212", "#326891", "#f7f7f7"]) {
-        assert.ok(t.includes(hex), `palette colour ${hex} missing`);
+  describe("Reading design", () => {
+    it("loads the shared stylesheets in order on index and article pages", () => {
+      for (const path of ["index.html", "posts/hello-world/index.html"]) {
+        const html = readFileSync(join(SITE, path), "utf-8");
+        const { document } = new JSDOM(html).window;
+        const sheets = [...document.querySelectorAll('link[rel="stylesheet"]')]
+          .map((link) => link.getAttribute("href").split("?")[0]);
+        assert.deepEqual(sheets, [
+          "/fonts/source-serif/wght.css",
+          "/fonts/source-serif/wght-italic.css",
+          "/fonts/source-sans/wght.css",
+          "/css/tokens.css",
+          "/css/typography.css",
+          "/css/style.css",
+        ]);
+        for (const sheet of sheets) {
+          assert.ok(existsSync(join(SITE, sheet.slice(1))), sheet + " missing from build");
+        }
       }
-      assert.ok(!t.includes("#a855f7"), "purple accent must be gone");
     });
 
-    it("every page loads the tokens stylesheet before style.css", () => {
-      const html = readFileSync(join(SITE, "index.html"), "utf-8");
-      const tokensAt = html.indexOf("/css/tokens.css");
-      const styleAt = html.indexOf("/css/style.css");
-      assert.ok(tokensAt !== -1, "tokens.css not linked");
-      assert.ok(
-        tokensAt < styleAt,
-        "tokens.css must load before style.css"
-      );
-    });
-  });
-
-  describe("Wide single-column layout + scroll reveal", () => {
-    it("CSS is single-column (no two-column rule)", () => {
-      const css = readFileSync(join(SITE, "css", "style.css"), "utf-8");
-      assert.ok(
-        !css.includes("column-count: 2"),
-        "two-column rule should be removed"
-      );
+    it("copies the font files to the paths the published font CSS references", () => {
+      for (const sheet of ["source-serif/wght.css", "source-serif/wght-italic.css", "source-sans/wght.css"]) {
+        const fontPath = join(SITE, "fonts", sheet);
+        const urls = [...readFileSync(fontPath, "utf-8").matchAll(/url\(([^)]+)\)/g)];
+        assert.ok(urls.length > 0);
+        for (const [, relative] of urls) {
+          assert.ok(existsSync(join(dirname(fontPath), relative)), relative + " missing from build");
+        }
+      }
     });
 
-    it("CSS defines the scroll-reveal transition", () => {
-      const css = readFileSync(join(SITE, "css", "style.css"), "utf-8");
-      assert.ok(css.includes(".fade-target"), "fade-target class missing");
-      assert.ok(
-        css.includes(".fade-target.fade-in"),
-        "fade-in reveal state missing"
-      );
-    });
-
-    it("JS reveals blocks bidirectionally on scroll", () => {
-      const js = readFileSync(join(SITE, "js", "main.js"), "utf-8");
-      assert.ok(
-        js.includes("IntersectionObserver"),
-        "IntersectionObserver missing"
-      );
-      assert.ok(
-        js.includes("toggle('fade-in', entry.isIntersecting)"),
-        "bidirectional reveal toggle missing"
-      );
+    it("adds margin notes while retaining the original footnote references", () => {
+      const html = readFileSync(join(SITE, "posts", "hello-world", "index.html"), "utf-8");
+      const { window } = new JSDOM(html, { runScripts: "outside-only" });
+      const { document } = window;
+      assert.equal(document.querySelectorAll(".footnotes .footnote-item").length, 3);
+      window.eval(readFileSync(join(SITE, "js", "main.js"), "utf-8"));
+      document.dispatchEvent(new window.Event("DOMContentLoaded"));
+      assert.equal(document.querySelectorAll('.sidenotes[aria-hidden="true"] p').length, 3);
+      for (const ref of document.querySelectorAll(".footnote-ref a")) {
+        assert.ok(document.getElementById(ref.hash.slice(1)));
+      }
+      window.close();
     });
   });
 

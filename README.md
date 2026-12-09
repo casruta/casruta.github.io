@@ -34,3 +34,17 @@ npm install
 npm start   # http://localhost:8080
 npm test    # build + integration tests
 ```
+
+## Site styles
+
+The reading design draws on [Gwern.net’s design notes](https://gwern.net/design)
+and [public stylesheets](https://github.com/gwern/gwern.net/tree/master/css).
+
+- `src/css/tokens.css` defines the light and dark palettes, type stacks, reading width, and gutters.
+- `src/css/typography.css` styles headings, links, and Markdown inside `.prose`, including tables, figures, code, and footnotes.
+- `src/css/style.css` styles the site shell, essay index, and reading controls.
+
+Load the files in that order. Apply `.prose` to long-form content. The typography
+works with generated or hand-written HTML. Eleventy also copies the self-hosted
+Source Serif 4 and Source Sans 3 font files from Fontsource at build time. To
+reuse the styles elsewhere, serve those fonts or use the system fallbacks.

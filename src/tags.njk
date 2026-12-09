@@ -20,7 +20,7 @@ eleventyComputed:
     {% for post in tag.posts %}
       <li>
         {% if post.data.thumbnail %}
-          <a class="post-list-thumb" href="{{ post.url }}">
+          <a class="post-list-thumb" href="{{ post.url }}" aria-hidden="true" tabindex="-1">
             <img src="{{ post.data.thumbnail }}" alt="" loading="lazy" />
           </a>
         {% endif %}
