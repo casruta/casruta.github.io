@@ -36,23 +36,23 @@ Alberta's population rose from 3,822,425 in Q1 2012 to 4,988,181 in Q1 2025 — 
 
 That growth was anything but uniform. Three distinct phases emerge from the quarterly data.
 
-![Alberta Population Growth (2012–2025)](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/alberta_population_growth.png)
+![Alberta Population Growth (2012–2025)](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/alberta_population_growth.png)
 
 From 2012 to 2019, Alberta tracked a steady long-run average of about 0.51% per quarter — consistent, moderate growth tied loosely to commodity price cycles and a relatively strong labour market. Then came the pandemic. Q3 2020 recorded a quarterly growth rate of just 0.046%, essentially zero net population change — a near-complete stall driven by border closures and interprovincial migration freezing up.[^1]
 
 What followed was extraordinary. Beginning in late 2022, Alberta entered the steepest population surge in its modern history. Multiple quarters exceeded 1.0% growth — more than double the long-run average — and Q4 2023 peaked at 1.356%, one of the strongest growth quarters on record for any Canadian province. In absolute terms, the province added roughly 150,000 to 180,000 people in successive years between 2022 and 2024, more than triple the annual gains of the moderate 2016–2019 period.
 
-![Quarterly Population Growth Rate](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/quarterly_growth_rate.png)
+![Quarterly Population Growth Rate](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/quarterly_growth_rate.png)
 
 The contrast between the phases matters because government budgets are set annually, and education funding formulas are typically calibrated to historical enrolment trends. A system designed for 0.5% quarterly growth does not simply absorb 1.3% quarterly growth by spending proportionally more. There are lags — in school construction, teacher hiring, curriculum development — that mean the fiscal response always trails the demographic reality.
 
 This was not a short-lived blip. The post-pandemic surge compressed what might have been a decade of normal growth into roughly two years, driven by a combination of strong international immigration and interprovincial migration from higher-cost provinces.[^2]
 
-![Year-over-Year Growth Analysis](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/yoy_growth_analysis.png)
+![Year-over-Year Growth Analysis](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/yoy_growth_analysis.png)
 
 Zooming out to the national level, Alberta's demographic weight within Canada has been rising for decades. The province accounted for 6.7% of Canada's total population in 1951. By 2025, that share had climbed to 12.1% — nearly doubling the province's proportional representation within Confederation over 74 years. Today, roughly one in eight Canadians lives in Alberta.
 
-![Alberta's Share of Canada's Total Population](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/alberta_population_share.png)
+![Alberta's Share of Canada's Total Population](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/alberta_population_share.png)
 
 The question this raises is straightforward: when a province adds over a million people in thirteen years, does the public education system scale to match?
 
@@ -70,11 +70,11 @@ Five budget years were examined: 2012-13, 2013-14, 2023-24, 2024-25, and 2025-26
 
 From 2012-13 to 2025-26, K-12 operating expense rose 59.9%, post-secondary rose 132.3%, and total education spending rose 82.8%.
 
-![Total Education Spending by Budget Year](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/infographic_total_stacked.png)
+![Total Education Spending by Budget Year](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/infographic_total_stacked.png)
 
 The most striking feature of the data is the step-change between the two early budgets and the 2023 budget. Total spending was essentially flat between 2012-13 and 2013-14 — hovering near $9 billion — before surging to $14.4 billion by 2023-24, a 62% jump. The dataset does not contain the intervening fiscal years (2014 through 2022), so the timing and trajectory of this increase within that decade cannot be determined from available data.[^4]
 
-![K-12 vs Post-Secondary Operating Expenditure](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/infographic_k12_vs_postsec.png)
+![K-12 vs Post-Secondary Operating Expenditure](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/infographic_k12_vs_postsec.png)
 
 ### The Structural Shift
 
@@ -82,15 +82,15 @@ The two sectors did not grow at the same pace, and the divergence is large enoug
 
 In 2012, post-secondary spending ($2,856M) was less than half of K-12 ($6,179M). By 2025, post-secondary ($6,635M) had risen to approach two-thirds of K-12 ($9,883M). Post-secondary's growth rate — 132.3% — was more than double K-12's 59.9%.
 
-![K-12 vs Post-Secondary Share by Budget Year](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/infographic_donut_composition.png)
+![K-12 vs Post-Secondary Share by Budget Year](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/infographic_donut_composition.png)
 
 In proportional terms, post-secondary represented approximately 32% of total education spending in 2012. By 2025, that share had grown to roughly 40%. This is not a uniform scale-up of both sectors. It reflects a sustained policy direction — across multiple budget cycles — of growing university and college funding faster than the school system.
 
-![Education Spending Growth: 2012 to 2025](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/infographic_growth_2012_vs_2025.png)
+![Education Spending Growth: 2012 to 2025](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/infographic_growth_2012_vs_2025.png)
 
-![Education Spending Heatmap](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/infographic_heatmap.png)
+![Education Spending Heatmap](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/infographic_heatmap.png)
 
-![Spending Growth by Category](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/infographic_lollipop_growth.png)
+![Spending Growth by Category](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/infographic_lollipop_growth.png)
 
 ## The Nominal Story
 
@@ -107,7 +107,7 @@ Indexing all four series to a baseline of 100 at 2012-13 makes the relative traj
 
 Every education spending category grew substantially faster than population in nominal terms, across every measured period.
 
-![Indexed Growth — All Metrics Normalised to 2012-13 = 100](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/integration_indexed_growth.png)
+![Indexed Growth — All Metrics Normalised to 2012-13 = 100](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/integration_indexed_growth.png)
 
 Dividing raw spending by population translates these into per-person investment amounts. Nominally, the gains look solid:
 
@@ -117,7 +117,7 @@ Dividing raw spending by population translates these into per-person investment 
 | Post-secondary per capita | $747 | $1,330 | +78.0% |
 | Total per capita | $2,364 | $3,311 | +40.1% |
 
-![Per-Capita Education Spending (Nominal)](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/integration_per_capita.png)
+![Per-Capita Education Spending (Nominal)](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/integration_per_capita.png)
 
 Placing the cumulative growth rates side by side, with Alberta's population growth (+30.5%) as the vertical reference line, the nominal message is unambiguous: spending outpaced population in every category.
 
@@ -128,7 +128,7 @@ Placing the cumulative growth rates side by side, with Alberta's population grow
 | Total Education | +82.8% | 2.72x |
 | Post-Secondary | +132.3% | 4.34x |
 
-![Education Spending vs. Population Growth (Growth Rates)](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/integration_growth_rates.png)
+![Education Spending vs. Population Growth (Growth Rates)](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/integration_growth_rates.png)
 
 If this were the full story, the conclusion would be straightforward: Alberta invested aggressively in education, well ahead of its population curve. But this is where inflation enters.
 
@@ -138,7 +138,7 @@ Alberta's cumulative CPI inflation between 2012 and 2025 was 35.4%.[^5] That sin
 
 When we deflate all spending into constant 2012 dollars using Alberta-specific CPI data, the 82.8% nominal headline for total education spending shrinks to 35.0% in real terms. Of the apparent $7,483 million nominal increase, approximately $4,319 million — 58% — reflects price-level changes rather than real resource expansion.
 
-![Total Education Spending — Nominal vs. Real](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/integration_real_vs_nominal.png)
+![Total Education Spending — Nominal vs. Real](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/integration_real_vs_nominal.png)
 
 The nominal-to-real comparison reveals a striking pattern across all growth metrics:
 
@@ -150,7 +150,7 @@ The nominal-to-real comparison reveals a striking pattern across all growth metr
 | Alberta CPI Inflation | +35.4% | — | — |
 | Alberta Population | +30.5% | — | — |
 
-![Nominal vs. Real Growth Rates — Comprehensive Comparison](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/integration_real_vs_nominal_growth.png)
+![Nominal vs. Real Growth Rates — Comprehensive Comparison](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/integration_real_vs_nominal_growth.png)
 
 K-12 real growth of 18.1% now falls *below* population growth of 30.5%. That is the critical threshold: K-12 spending did not keep pace with the number of people it is meant to serve, once you account for inflation. The 2.7x nominal headline collapses. Total real education growth (35.0%) barely exceeds population growth — a razor-thin margin that bears no resemblance to the comfortable-looking nominal ratio.
 
@@ -164,7 +164,7 @@ The most policy-relevant measure controls for both inflation and population grow
 | Post-Secondary | $747 | $982 | **+31.5%** |
 | Total Education | $2,364 | $2,446 | **+3.5%** |
 
-![Real Per-Capita Education Spending (K-12 vs Post-Secondary)](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/integration_real_per_capita.png)
+![Real Per-Capita Education Spending (K-12 vs Post-Secondary)](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/integration_real_per_capita.png)
 
 K-12 real per-capita spending declined from $1,617 to $1,463 — a drop of 9.5%. Each Albertan now has less K-12 purchasing power attributed to them in 2025-26 than in 2012-13. The nominal increase of 22.6% was an illusion created entirely by inflation.
 
@@ -172,11 +172,11 @@ Post-secondary is the genuine success story. At +31.5% real per-capita growth, i
 
 Total real per-capita spending rose by $82 per person over thirteen years — roughly the cost of a single university textbook. That is 3.5% over more than a decade, or about $6.31 per person per year in additional real investment. Effectively flat.[^6]
 
-![Indexed Real Growth — Population vs. Real Education Spending](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/integration_indexed_real_growth.png)
+![Indexed Real Growth — Population vs. Real Education Spending](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/integration_indexed_real_growth.png)
 
 The indexed real-growth chart makes this starkly visible. Where the nominal version showed all spending lines comfortably above the population line, the inflation-adjusted version reveals that K-12 real spending (index 118) has fallen below population growth (index 130). Only post-secondary (index 172) and total education (index 135) remain above — and total education only barely.
 
-![Total Education Spending per Capita — Nominal vs. Real](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/main/plots/integration_real_per_capita_total.png)
+![Total Education Spending per Capita — Nominal vs. Real](https://raw.githubusercontent.com/casruta/AB-Population-Increase-vs-Education-Spending/37f1b62fd17f7ec219ee9eca516a082544575309/plots/integration_real_per_capita_total.png)
 
 ## What It Means
 
