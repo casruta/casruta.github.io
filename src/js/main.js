@@ -58,7 +58,7 @@
 
     toc.appendChild(list);
 
-    content.before(toc);
+    content.prepend(toc);
   }
 
   // ── Home page post filter ─────────────────────────────────────────────────
@@ -76,17 +76,12 @@
     if (!input) return;
 
     input.hidden = false;
-    var items = Array.from(document.querySelectorAll('.post-list li'));
+    var items = Array.from(document.querySelectorAll('.post-directory .post-list li'));
     var empty = document.querySelector('.post-filter-empty');
-    var featured = document.querySelector('.featured-wrap');
 
     input.addEventListener('input', function () {
       var terms = words(input.value);
       var visible = 0;
-
-      // Hide the featured block while a query is active — the list is the
-      // filtered view.
-      if (featured) featured.hidden = terms.length > 0;
 
       items.forEach(function (li) {
         var tokens = words(li.getAttribute('data-search') || li.textContent);

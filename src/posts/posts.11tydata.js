@@ -47,8 +47,7 @@ export default {
       }
       return false;
     },
-    // List thumbnail: the hero image, or failing that the first picture
-    // that appears inside the article itself.
+    // Social card image: use the hero or the first image in the article.
     thumbnail: (data) => {
       if (data.image === false) return false;
       return data.heroImage || firstContentImage(data.page.inputPath);

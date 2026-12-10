@@ -7,7 +7,7 @@ Drop a `.md` file into `src/posts/`. Only a `title` is required:
 ```markdown
 ---
 title: Post Title
-subtitle: One-line summary shown on the home page.
+subtitle: One-line summary shown beneath the article title.
 hashtags:
   - topic-one
   - topic-two
@@ -19,8 +19,8 @@ Your content here.
 - `layout` and `tags` are applied automatically.
 - `date` defaults to the file's first git commit date if omitted.
 - **Header image**: drop an image with the same basename next to the post
-  (`post-title.md` + `post-title.png`) and it becomes the post's header image
-  and home-page thumbnail automatically. Supported: png, jpg, jpeg, webp, gif.
+  (`post-title.md` + `post-title.png`) and it becomes the post's header and
+  social-card image. Supported: png, jpg, jpeg, webp, gif.
   Override with `image: /path.png` in frontmatter, or disable with `image: false`.
 - `hashtags` become clickable: each gets its own page at `/tags/<tag>/`,
   all tags are listed at `/tags/`, and the home page filter searches them.
@@ -46,5 +46,5 @@ and [public stylesheets](https://github.com/gwern/gwern.net/tree/master/css).
 
 Load the files in that order. Apply `.prose` to long-form content. The typography
 works with generated or hand-written HTML. Eleventy also copies the self-hosted
-Source Serif 4 and Source Sans 3 font files from Fontsource at build time. To
-reuse the styles elsewhere, serve those fonts or use the system fallbacks.
+Source Serif 4, Source Sans 3, and IBM Plex Mono font files from Fontsource at
+build time. The post index, archives, and topic pages share a title-only list.

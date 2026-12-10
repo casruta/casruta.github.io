@@ -14,10 +14,15 @@ body {
   font: var(--text-size)/var(--text-leading) var(--font-prose);
 }
 
+::selection {
+  color: var(--selection-ink);
+  background: var(--selection);
+}
+
 a {
   color: var(--accent);
   text-decoration: underline;
-  text-decoration-thickness: 0.06em;
+  text-decoration-thickness: 1px;
   text-underline-offset: 0.16em;
 }
 
@@ -26,7 +31,7 @@ a:visited {
 }
 
 a:hover {
-  text-decoration-thickness: 0.11em;
+  color: var(--accent-hover);
 }
 
 :focus-visible {
@@ -35,29 +40,62 @@ a:hover {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  margin: 1.5em 0 0.4em;
-  line-height: 1.16;
-  font-weight: 650;
-  overflow-wrap: anywhere;
+  margin: 1.25em 0 0.45em;
+  line-height: 1;
+  overflow-wrap: break-word;
 }
 
 h1 {
-  margin-block-start: 0;
-  font-size: clamp(2.1rem, 1.6rem + 2vw, 3.15rem);
+  margin: 0;
+  text-align: center;
+  line-height: 1.15;
+  font-variant-caps: small-caps;
+  font-size: 2.5em;
+  font-weight: 600;
+  letter-spacing: -1px;
   text-wrap: balance;
 }
 
-h2 {
-  font-size: 1.55em;
+h1 em {
+  font-variant-caps: normal;
 }
 
-h3 {
-  font-size: 1.2em;
+@media (max-width: 649px) {
+  h1 {
+    font-size: 2em;
+  }
 }
 
-h4, h5, h6 {
-  font-size: 1em;
+/* Gwern’s first two section levels correspond to h2 and h3 here. */
+.section-title,
+.prose h2 {
+  padding: 0 0.05em 0.025em 1.25rem;
+  border-block-end: 1px solid var(--rule-strong);
+  font-size: 1.75em;
+  font-weight: 600;
+  font-variant-caps: small-caps;
+  letter-spacing: -0.75px;
+  text-align: end;
 }
+
+@media (min-width: 1180px) {
+  .section-title,
+  .prose h2 {
+    font-size: 2em;
+  }
+}
+
+.prose h3 {
+  padding: 0 0.75rem 0.05em 0;
+  border-block-end: 1px dotted var(--rule-strong);
+  font-size: 1.4em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.prose h4 { font-size: 1.35em; }
+.prose h5 { font-size: 1.2em; }
+.prose h6 { font-size: 1.1em; }
 
 p {
   margin: 0 0 1em;
@@ -77,7 +115,13 @@ li > :is(ol, ul) {
 }
 
 .prose {
+  display: flow-root;
+  font-variant-numeric: oldstyle-nums;
   overflow-wrap: break-word;
+}
+
+.prose > :is(h2, h3, h4) {
+  display: flow-root;
 }
 
 .prose img {
@@ -85,16 +129,6 @@ li > :is(ol, ul) {
   max-inline-size: 100%;
   block-size: auto;
   margin: 1.25em auto;
-}
-
-.prose h2 {
-  padding-block-end: 0.23em;
-  border-block-end: 1px solid var(--rule);
-}
-
-.prose :is(h3, h4) {
-  font-variant-caps: small-caps;
-  letter-spacing: 0.025em;
 }
 
 .heading-anchor {
@@ -127,11 +161,24 @@ li > :is(ol, ul) {
   line-height: 0.8;
 }
 
-@media (min-width: 45em) {
+.prose > p {
+  hyphens: auto;
+}
+
+.prose > p:not(:has(img)) + p:not(:has(img)),
+.prose > p:not(:has(img)) + .sidenotes + p:not(:has(img)) {
+  margin-block-start: -1em;
+  text-indent: 1.75em;
+}
+
+@media (min-width: 650px) {
+  .prose > p {
+    text-align: justify;
+  }
+
   .prose > p:not(:has(img)) + p:not(:has(img)),
   .prose > p:not(:has(img)) + .sidenotes + p:not(:has(img)) {
-    margin-block-start: -1em;
-    text-indent: 1.35em;
+    text-indent: 2.5em;
   }
 }
 
@@ -142,8 +189,12 @@ li > :is(ol, ul) {
 .prose :is(blockquote, .abstract) {
   margin: 1.25em 0;
   padding: 0.75em 1em;
-  border-inline-start: 2px solid var(--rule-strong);
+  border: 1px solid var(--rule);
   background: var(--wash);
+}
+
+.prose .abstract {
+  border-color: var(--abstract-rule);
 }
 
 .prose :is(blockquote, .abstract, .epigraph) > :last-child {
@@ -169,7 +220,8 @@ li > :is(ol, ul) {
 
 .prose figcaption {
   color: var(--muted);
-  font: 0.85em/1.4 var(--font-label);
+  font-size: 0.9em;
+  line-height: 1.5;
   text-align: center;
 }
 
@@ -181,9 +233,10 @@ li > :is(ol, ul) {
 }
 
 .prose code {
-  padding: 0.08em 0.25em;
-  background: var(--wash);
-  font: 0.82em var(--font-code);
+  padding-inline: 4px;
+  border: 1px solid var(--code-rule);
+  background: var(--code-paper);
+  font: 0.9em var(--font-code);
 }
 
 .prose pre {
@@ -192,21 +245,22 @@ li > :is(ol, ul) {
   margin: 1.25em 0;
   padding: 1em;
   overflow: auto;
-  border: 1px solid var(--rule);
-  background: var(--wash);
+  border: 1px solid var(--code-rule);
+  background: var(--code-paper);
   line-height: 1.45;
 }
 
 .prose pre code {
   padding: 0;
+  border: 0;
 }
 
 .prose table {
   width: 100%;
   border-collapse: collapse;
   margin: 1.4em 0;
-  border-block: 1px solid var(--rule-strong);
-  font-size: 0.88em;
+  border-block: 2px solid var(--table-rule);
+  font-size: 0.75em;
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }
@@ -218,8 +272,8 @@ li > :is(ol, ul) {
 }
 
 .prose th {
-  border-block-end: 1px solid var(--rule-strong);
-  font-weight: 650;
+  border-block-end: 1px solid var(--table-rule);
+  font-weight: 700;
 }
 
 .prose td {
@@ -227,7 +281,7 @@ li > :is(ol, ul) {
 }
 
 .prose tbody tr:nth-child(even) {
-  background: var(--wash);
+  background: var(--table-stripe);
 }
 
 .prose hr.footnotes-sep {
@@ -257,11 +311,7 @@ li > :is(ol, ul) {
   display: none;
 }
 
-@media (min-width: 80em) {
-  .post-content {
-    display: flow-root;
-  }
-
+@media (min-width: 93.5625em) {
   .sidenotes {
     display: block;
     float: inline-end;
@@ -269,9 +319,9 @@ li > :is(ol, ul) {
     width: var(--note-width);
     margin-inline-end: calc(-1 * (var(--note-width) + var(--note-gap)));
     padding-inline-start: 0.65rem;
-    border-inline-start: 1px solid var(--rule);
+    border-inline-start: 1px solid var(--note-rule);
     color: var(--muted);
-    font-size: 0.78em;
+    font-size: 0.85em;
     line-height: 1.38;
     overflow-wrap: anywhere;
   }

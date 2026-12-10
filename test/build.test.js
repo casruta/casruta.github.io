@@ -29,16 +29,18 @@ describe("Blog build", () => {
       assert.equal(document.querySelector(".tabs [aria-current=page]"), tabs[0]);
     });
 
-    it("keeps the profile links and the latest post easy to find", () => {
+    it("keeps the author links and the new post easy to find", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");
       const { document } = new JSDOM(html).window;
-      assert.equal(document.querySelector(".profile h1").textContent, "Kacper Ruta");
+      assert.equal(document.querySelector(".page-header h1").textContent, "Essays");
+      assert.equal(document.querySelector(".profile-bio strong").textContent, "Kacper Ruta");
       const links = [...document.querySelectorAll(".profile-links a")];
       assert.deepEqual(links.map((link) => link.textContent), [
         "@CasparKozlowski", "Goodreads", "RateYourMusic", "RSS", "Subscribe", "Message",
       ]);
-      assert.match(document.querySelector(".featured-title a").textContent, /Spending Outpaced Growth/);
-      assert.equal(document.querySelectorAll(".post-list li").length, 3);
+      const latest = document.querySelector(".post-list a");
+      assert.match(latest.textContent, /Alberta Spent More on Education/);
+      assert.equal(latest.getAttribute("href"), "/posts/alberta-education-spending-per-resident/");
       assert.equal(document.querySelector(".post-filter").hidden, true);
     });
 
@@ -49,18 +51,20 @@ describe("Blog build", () => {
       assert.ok(html.includes("#inflation"), "hashtags missing from search data");
     });
 
-    it("shows a thumbnail for posts whose article contains a picture", () => {
-      const html = readFileSync(join(SITE, "index.html"), "utf-8");
-      // The Alberta post has charts in its body; the first one should be
-      // surfaced as its list thumbnail.
-      assert.ok(
-        html.includes("post-list-thumb"),
-        "no thumbnails in the post list"
-      );
-      assert.ok(
-        html.includes("alberta_population_growth.png"),
-        "first article image not used as thumbnail"
-      );
+    it("lists posts as a single title link on the home, archive, and topic pages", () => {
+      for (const path of ["index.html", "archive/index.html", "tags/inflation/index.html"]) {
+        const html = readFileSync(join(SITE, path), "utf-8");
+        const { document } = new JSDOM(html).window;
+        const rows = [...document.querySelectorAll(".post-list li")];
+        assert.ok(rows.length > 0, path);
+        for (const row of rows) {
+          assert.equal(row.children.length, 1, path);
+          assert.equal(row.firstElementChild.tagName, "A", path);
+          assert.equal(row.firstElementChild.children.length, 0, path);
+          assert.match(row.firstElementChild.getAttribute("href"), /^\/posts\//);
+          assert.equal(row.textContent.trim(), row.firstElementChild.textContent.trim(), path);
+        }
+      }
     });
   });
 
@@ -101,26 +105,19 @@ describe("Blog build", () => {
     function visibleTitles() {
       return Array.from(
         window.document.querySelectorAll(".post-list li:not([hidden])")
-      ).map((li) => li.querySelector(".post-list-text a").textContent.trim());
+      ).map((li) => li.querySelector("a").textContent.trim());
     }
 
-    it("reveals the filter and switches between the latest post and search results", () => {
-      const document = window.document;
-      const filter = document.querySelector(".post-filter");
-      const featured = document.querySelector(".featured-wrap");
-      assert.equal(filter.hidden, false);
-      assert.equal(featured.hidden, false);
-      type("hello");
-      assert.equal(featured.hidden, true);
-      type("");
-      assert.equal(featured.hidden, false);
+    it("reveals the filter when JavaScript initializes", () => {
+      assert.equal(window.document.querySelector(".post-filter").hidden, false);
     });
 
     it("filters by hashtag", () => {
       type("#inflation");
       const titles = visibleTitles();
-      assert.equal(titles.length, 1, "expected exactly one match");
-      assert.match(titles[0], /Spending Outpaced Growth/);
+      assert.ok(titles.some((title) => title.includes("Spending Outpaced Growth")));
+      assert.ok(titles.some((title) => title.includes("Alberta Spent More on Education")));
+      assert.ok(titles.every((title) => /Alberta/.test(title)));
     });
 
     it("filters by title text", () => {
@@ -201,8 +198,9 @@ describe("Blog build", () => {
   describe("Posts render", () => {
     const posts = [
       { slug: "hello-world", title: "hello world" },
-      { slug: "ai-data-and-meta", title: "AI, Data and Meta" },
+      { slug: "ai-data-and-meta", title: "AI, Data, and Meta" },
       { slug: "spending-outpaced-growth", title: "Spending Outpaced Growth" },
+      { slug: "alberta-education-spending-per-resident", title: "Alberta Spent More on Education" },
     ];
 
     for (const { slug, title } of posts) {
@@ -211,6 +209,7 @@ describe("Blog build", () => {
         assert.ok(existsSync(path), `posts/${slug}/index.html missing`);
         const html = readFileSync(path, "utf-8");
         assert.ok(html.includes("post-content"), "post-content class missing");
+        assert.ok(html.toLowerCase().includes(title.toLowerCase()), "post title missing");
       });
     }
   });
@@ -226,6 +225,8 @@ describe("Blog build", () => {
           "/fonts/source-serif/wght.css",
           "/fonts/source-serif/wght-italic.css",
           "/fonts/source-sans/wght.css",
+          "/fonts/ibm-plex-mono/400.css",
+          "/fonts/ibm-plex-mono/400-italic.css",
           "/css/tokens.css",
           "/css/typography.css",
           "/css/style.css",
@@ -237,7 +238,11 @@ describe("Blog build", () => {
     });
 
     it("copies the font files to the paths the published font CSS references", () => {
-      for (const sheet of ["source-serif/wght.css", "source-serif/wght-italic.css", "source-sans/wght.css"]) {
+      const sheets = [
+        "source-serif/wght.css", "source-serif/wght-italic.css", "source-sans/wght.css",
+        "ibm-plex-mono/400.css", "ibm-plex-mono/400-italic.css",
+      ];
+      for (const sheet of sheets) {
         const fontPath = join(SITE, "fonts", sheet);
         const urls = [...readFileSync(fontPath, "utf-8").matchAll(/url\(([^)]+)\)/g)];
         assert.ok(urls.length > 0);
@@ -389,11 +394,10 @@ describe("Blog build", () => {
         "image not copied to output"
       );
 
+      const { document } = new JSDOM(html).window;
+      assert.ok(document.querySelector('meta[property="og:image"][content$="/posts/__test_dropin.png"]'));
       const home = readFileSync(join(SITE, "index.html"), "utf-8");
-      assert.ok(
-        home.includes("post-list-thumb"),
-        "thumbnail missing from home page list"
-      );
+      assert.ok(!home.includes("/posts/__test_dropin.png"));
     });
 
     it("shows related posts when hashtags overlap", () => {

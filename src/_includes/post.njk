@@ -2,13 +2,13 @@
 layout: base.njk
 ---
 <article>
-  <header class="post-header">
+  <header class="page-header post-header">
     <h1>{{ title }}</h1>
-    {% if subtitle %}
-      <p class="post-subtitle">{{ subtitle }}</p>
-    {% endif %}
     {% if hashtags %}
       <p class="post-tags">{% for tag in hashtags %}<a href="/tags/{{ tag | slugifyTag }}/">#{{ tag }}</a>{% if not loop.last %} {% endif %}{% endfor %}</p>
+    {% endif %}
+    {% if subtitle %}
+      <p class="post-subtitle">{{ subtitle }}</p>
     {% endif %}
     <div class="post-meta">
       <span>By {{ site.author }}</span>
@@ -16,7 +16,6 @@ layout: base.njk
       <time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time>
       <span class="read-time">· {{ content | readTime }}</span>
     </div>
-    {% include "share.njk" %}
   </header>
   {% if heroImage %}
     <figure class="post-hero">
@@ -30,18 +29,11 @@ layout: base.njk
   <footer class="post-footer">
     {% include "share.njk" %}
 
-    {% set related = collections.post | related(page.url, hashtags) %}
-    {% if related.length %}
-      <section class="read-next" aria-label="Related posts">
-        <p class="read-next-title">Read next</p>
-        <ul>
-          {% for p in related %}
-            <li>
-              <a href="{{ p.url }}">{{ p.data.title }}</a>
-              {% if p.data.subtitle %}<span class="read-next-sub">{{ p.data.subtitle }}</span>{% endif %}
-            </li>
-          {% endfor %}
-        </ul>
+    {% set posts = collections.post | related(page.url, hashtags) %}
+    {% if posts.length %}
+      <section class="read-next" aria-labelledby="read-next">
+        <h2 class="section-title" id="read-next">Read next</h2>
+        {% include "post-list.njk" %}
       </section>
     {% endif %}
 

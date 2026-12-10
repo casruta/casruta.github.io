@@ -1,11 +1,13 @@
 ---
 layout: base.njk
-title: Home
+title: Essays
 ---
 
-<section class="profile" aria-labelledby="profile-name">
-  <h1 id="profile-name">{{ site.displayName }}</h1>
-  <p class="profile-bio">{{ site.tagline }}</p>
+<header class="page-header">
+  <h1>{{ title }}</h1>
+</header>
+<section class="profile" aria-label="About the author">
+  <p class="profile-bio"><strong>{{ site.displayName }}</strong> · {{ site.tagline }}</p>
   <p class="profile-links">
     <a href="{{ site.social.twitter }}" target="_blank" rel="noopener noreferrer">@{{ site.twitterHandle }}</a>
     <a href="{{ site.social.goodreads }}" target="_blank" rel="noopener noreferrer">Goodreads</a>
@@ -16,53 +18,21 @@ title: Home
   </p>
 </section>
 
-{% if collections.post.length > 0 %}
-  <input
-    class="post-filter"
-    type="search"
-    placeholder="Filter by title or #hashtag… (press / to focus)"
-    aria-label="Filter posts by title or hashtag"
-    hidden
-  />
-{% endif %}
-
-<div class="home-main">
-  {% if collections.post.length == 0 %}
-    <p>No posts yet.</p>
-  {% else %}
-    {% set lead = (collections.post | reverse) | first %}
-    <section class="featured-wrap" aria-labelledby="latest-post">
-      <h2 class="latest-label" id="latest-post">Latest post</h2>
-      <p class="featured-title"><a href="{{ lead.url }}">{{ lead.data.title }}</a></p>
-      <p class="featured-meta">
-        <time datetime="{{ lead.date | htmlDateString }}">{{ lead.date | readableDate }}</time> · {{ lead.templateContent | readTime }}
-      </p>
-    </section>
-
-    <h2 class="list-label">All posts</h2>
-    <ul class="post-list">
-      {% for post in collections.post | reverse %}
-        <li data-search="{{ post.data.title }}{% for t in post.data.hashtags %} #{{ t }}{% endfor %}">
-          {% if post.data.thumbnail %}
-            <a class="post-list-thumb" href="{{ post.url }}" aria-hidden="true" tabindex="-1">
-              <img src="{{ post.data.thumbnail }}" alt="" loading="lazy" />
-            </a>
-          {% endif %}
-          <div class="post-list-text">
-            <a href="{{ post.url }}">{{ post.data.title }}</a>
-            {% if post.data.subtitle %}
-              <p class="post-list-subtitle">{{ post.data.subtitle }}</p>
-            {% endif %}
-            <p class="post-list-meta">
-              <time datetime="{{ post.date | htmlDateString }}">
-                {{ post.date | readableDate }}
-              </time>
-              {% for t in post.data.hashtags %}<a class="tag-chip" href="/tags/{{ t | slugifyTag }}/">#{{ t }}</a>{% endfor %}
-            </p>
-          </div>
-        </li>
-      {% endfor %}
-    </ul>
+{% if collections.post.length %}
+  <section class="post-directory" aria-labelledby="newest">
+    <h2 class="section-title" id="newest">Newest</h2>
+    <input
+      class="post-filter"
+      type="search"
+      placeholder="Filter by title or #hashtag… (press / to focus)"
+      aria-label="Filter posts by title or hashtag"
+      hidden
+    />
+    {% set posts = collections.post | reverse %}
+    {% set searchable = true %}
+    {% include "post-list.njk" %}
     <p class="post-filter-empty" role="status" hidden>No posts match.</p>
-  {% endif %}
-</div>
+  </section>
+{% else %}
+  <p>No posts yet.</p>
+{% endif %}

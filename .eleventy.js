@@ -23,6 +23,10 @@ export default function (eleventyConfig) {
       "fonts/source-sans",
     "node_modules/@fontsource-variable/source-sans-3/files/*-wght-normal.woff2":
       "fonts/source-sans/files",
+    "node_modules/@fontsource/ibm-plex-mono/{400.css,400-italic.css,LICENSE}":
+      "fonts/ibm-plex-mono",
+    "node_modules/@fontsource/ibm-plex-mono/files/*-400-*.{woff,woff2}":
+      "fonts/ibm-plex-mono/files",
   });
   eleventyConfig.addPassthroughCopy("src/js");
   eleventyConfig.addPassthroughCopy("src/favicon.svg");
