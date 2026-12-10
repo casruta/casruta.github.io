@@ -13,6 +13,21 @@ const slugifyTag = (tag) =>
 export default function (eleventyConfig) {
   // Copy CSS and JS to _site without processing
   eleventyConfig.addPassthroughCopy("src/css");
+  // Keep Fontsource’s relative URLs intact and serve the OFL notices.
+  eleventyConfig.addPassthroughCopy({
+    "node_modules/@fontsource-variable/source-serif-4/{wght.css,wght-italic.css,LICENSE}":
+      "fonts/source-serif",
+    "node_modules/@fontsource-variable/source-serif-4/files/*-wght-*.woff2":
+      "fonts/source-serif/files",
+    "node_modules/@fontsource-variable/source-sans-3/{wght.css,LICENSE}":
+      "fonts/source-sans",
+    "node_modules/@fontsource-variable/source-sans-3/files/*-wght-normal.woff2":
+      "fonts/source-sans/files",
+    "node_modules/@fontsource/ibm-plex-mono/{400.css,400-italic.css,LICENSE}":
+      "fonts/ibm-plex-mono",
+    "node_modules/@fontsource/ibm-plex-mono/files/*-400-*.{woff,woff2}":
+      "fonts/ibm-plex-mono/files",
+  });
   eleventyConfig.addPassthroughCopy("src/js");
   eleventyConfig.addPassthroughCopy("src/favicon.svg");
   // Masthead portrait — dropped in as src/masthead-icon.png (glob so a

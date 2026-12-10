@@ -19,7 +19,7 @@
       a.className = 'heading-anchor';
       a.href = '#' + heading.id;
       a.textContent = '§';
-      a.setAttribute('aria-hidden', 'true');
+      a.setAttribute('aria-label', 'Link to ' + heading.textContent.trim());
       heading.appendChild(a);
     });
   }
@@ -58,14 +58,7 @@
 
     toc.appendChild(list);
 
-    // Place the TOC as a full-width single column between the header and the
-    // two-column body — not inside the column flow.
-    var parent = content.parentNode;
-    if (parent) {
-      parent.insertBefore(toc, content);
-    } else {
-      content.insertBefore(toc, content.firstElementChild);
-    }
+    content.prepend(toc);
   }
 
   // ── Home page post filter ─────────────────────────────────────────────────
@@ -82,17 +75,13 @@
     var input = document.querySelector('.post-filter');
     if (!input) return;
 
-    var items = Array.from(document.querySelectorAll('.post-list li'));
+    input.hidden = false;
+    var items = Array.from(document.querySelectorAll('.post-directory .post-list li'));
     var empty = document.querySelector('.post-filter-empty');
-    var featured = document.querySelector('.featured-wrap');
 
     input.addEventListener('input', function () {
       var terms = words(input.value);
       var visible = 0;
-
-      // Hide the featured block while a query is active — the list is the
-      // filtered view.
-      if (featured) featured.hidden = terms.length > 0;
 
       items.forEach(function (li) {
         var tokens = words(li.getAttribute('data-search') || li.textContent);
@@ -181,13 +170,13 @@
   // ── Active TOC highlighting ─────────────────────────────────────────────
   function initTOCHighlight() {
     var toc = document.querySelector('.toc');
-    if (!toc) return;
+    if (!toc || !('IntersectionObserver' in window)) return;
 
     var links = Array.from(toc.querySelectorAll('a'));
     if (links.length === 0) return;
 
     var headingEls = links.map(function (a) {
-      return document.querySelector(a.getAttribute('href'));
+      return document.getElementById(a.getAttribute('href').slice(1));
     }).filter(Boolean);
 
     var observer = new IntersectionObserver(function (entries) {
@@ -203,34 +192,49 @@
     headingEls.forEach(function (h) { observer.observe(h); });
   }
 
-  // ── Scroll reveal ─────────────────────────────────────────────────────────
-  // Every top-level block of the article unfolds (fade + slide up) as it
-  // enters the viewport, and re-folds once it leaves — so the text animates
-  // whether the reader is scrolling down or back up. Skipped entirely when the
-  // reader prefers reduced motion, leaving all text visible.
-  function initFadeIn() {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function footnoteContents(ref) {
+    var note = document.getElementById(ref.getAttribute('href').slice(1));
+    if (!note) return null;
 
+    var clone = note.cloneNode(true);
+    clone.querySelectorAll('.footnote-backref').forEach(function (link) { link.remove(); });
+    return clone;
+  }
+
+  // Place one visual margin note beside the first block that cites it.
+  // The original footnotes remain the accessible, linkable references.
+  function initSidenotes() {
     var content = document.querySelector('.post-content');
     if (!content) return;
 
-    var targets = content.querySelectorAll(
-      ':scope > p, :scope > h2, :scope > h3, :scope > h4, :scope > ul, ' +
-      ':scope > ol, :scope > figure, :scope > blockquote, :scope > table, ' +
-      ':scope > pre, :scope > .abstract, :scope > .footnotes'
-    );
-    if (targets.length === 0) return;
+    var seen = new Set();
+    var groups = new Map();
+    content.querySelectorAll('sup.footnote-ref a').forEach(function (ref) {
+      var href = ref.getAttribute('href');
+      if (seen.has(href) || ref.closest('.footnotes')) return;
 
-    targets.forEach(function (el) { el.classList.add('fade-target'); });
+      var note = footnoteContents(ref);
+      if (!note) return;
 
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        // Toggle in both directions: reveal on enter, re-fold on exit.
-        entry.target.classList.toggle('fade-in', entry.isIntersecting);
-      });
-    }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+      var block = ref;
+      while (block.parentElement !== content) block = block.parentElement;
 
-    targets.forEach(function (el) { observer.observe(el); });
+      var group = groups.get(block);
+      if (!group) {
+        group = document.createElement('aside');
+        group.className = 'sidenotes';
+        group.setAttribute('aria-hidden', 'true');
+        content.insertBefore(group, block);
+        groups.set(block, group);
+      }
+
+      var text = document.createElement('p');
+      var number = document.createElement('strong');
+      number.textContent = ref.textContent.trim() + ' ';
+      text.append(number, note.textContent.trim().replace(/\s+/g, ' '));
+      group.appendChild(text);
+      seen.add(href);
+    });
   }
 
   // ── Footnote hover previews ───────────────────────────────────────────────
@@ -247,15 +251,11 @@
     document.body.appendChild(tip);
 
     function show(ref) {
-      var id = (ref.getAttribute('href') || '').replace(/^#/, '');
-      var note = document.getElementById(id);
-      if (!note) return;
+      var clone = footnoteContents(ref);
+      if (!clone) return;
 
-      var clone = note.cloneNode(true);
-      var backref = clone.querySelector('.footnote-backref');
-      if (backref) backref.parentNode.removeChild(backref);
-
-      tip.innerHTML = clone.innerHTML;
+      clone.querySelectorAll('[id]').forEach(function (el) { el.removeAttribute('id'); });
+      tip.replaceChildren(...clone.childNodes);
       tip.hidden = false;
 
       var r = ref.getBoundingClientRect();
@@ -291,7 +291,7 @@
     document.body.appendChild(btn);
 
     btn.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0 });
     });
 
     window.addEventListener('scroll', function () {
@@ -371,7 +371,7 @@
     initProgressBar();
     initCopyButtons();
     initTOCHighlight();
-    initFadeIn();
+    initSidenotes();
     initFootnotePreviews();
     initBackToTop();
     initLightbox();
