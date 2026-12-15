@@ -51,9 +51,6 @@
 
     headings.forEach(function (heading) {
       var li = document.createElement('li');
-      if (heading.tagName === 'H3') {
-        li.className = 'toc-h3';
-      }
       var a = document.createElement('a');
       a.href = '#' + heading.id;
       // Strip the § anchor character from display text
