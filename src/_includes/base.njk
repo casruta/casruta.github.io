@@ -15,6 +15,8 @@
     {% endif %}
     <meta name="description" content="{{ pageDesc }}" />
     <meta name="author" content="{{ site.author }}" />
+    <link rel="alternate" hreflang="en" href="{{ pageUrl }}" />
+    <link rel="alternate" hreflang="fr" href="{{ site.url }}/fr{{ page.url }}" />
     <link rel="canonical" href="{{ pageUrl }}" />
     <meta property="og:site_name" content="{{ site.title }}" />
     <meta property="og:title" content="{{ title }}" />
@@ -45,6 +47,10 @@
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="languages" aria-label="Language / Langue">
+      <a lang="en" hreflang="en" href="{{ page.url }}" aria-current="page">English</a>
+      <a lang="fr" hreflang="fr" href="/fr{{ page.url }}">Français</a>
+    </nav>
     <header class="masthead">
       <a class="site-badge" href="/">
         <img class="badge-icon" src="/masthead-icon.png" alt="" width="28" height="28" loading="eager" onerror="this.remove()" />

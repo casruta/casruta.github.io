@@ -1,7 +1,17 @@
 export const source = "https://github.com/casruta/Alberta-Weather-/blob/main/";
 export const raw = "https://raw.githubusercontent.com/casruta/Alberta-Weather-/main/";
 
-export function renderReport(markdownIt, text) {
+export function renderReport(markdownIt, text, translations) {
+  // Keep the same deep links in both languages. Only translate exact source matches.
+  const headings = Array.from(text.matchAll(/^#{2,6} +(.+)$/gm), match => match[1]);
+  let pending = false;
+  if (translations) {
+    text = text.split(/\r?\n/).map(line => {
+      if (Object.hasOwn(translations, line)) return translations[line];
+      if (/[a-z]/i.test(line) && !/^<\/?details>$/.test(line)) pending = true;
+      return line;
+    }).join("\n");
+  }
   const heading = text.match(/^# +(.+)\r?\n/);
   if (!heading || !text.slice(heading[0].length).trim()) throw Error("Incomplete weather README");
   const md = markdownIt({ html: false });
@@ -9,7 +19,7 @@ export function renderReport(markdownIt, text) {
   md.core.ruler.after("inline", "github-links", ({ tokens }) => {
     for (const [i, token] of tokens.entries()) {
       if (token.type === "heading_open") {
-        const slug = tokens[i+1].content.toLowerCase().trim()
+        const slug = (headings.shift() || tokens[i+1].content).toLowerCase().trim()
           .replace(/[^\p{L}\p{N} _-]/gu, "").replaceAll(" ", "-");
         let id = slug;
         for (let n = 1; ids.has(id); n++) id = slug + "-" + n;
@@ -28,5 +38,10 @@ export function renderReport(markdownIt, text) {
       }
     }
   });
-  return { title: heading[1].trim(), body: md.render(text.slice(heading[0].length)) };
+  // Allow only the README's disclosure elements, with no attributes or raw HTML.
+  let body = md.render(text.slice(heading[0].length))
+    .replace(/<p>&lt;details&gt;\s*&lt;summary&gt;([^<>]+)&lt;\/summary&gt;<\/p>/g, "<details><summary>$1</summary>")
+    .replace(/<p>&lt;\/details&gt;<\/p>/g, "</details>");
+  if (pending) body = "<p><em>Certains passages récemment modifiés sont encore en anglais.</em></p>" + body;
+  return { title: heading[1].trim(), body };
 }

@@ -11,6 +11,7 @@ export default function () {
   const report = renderReport(markdownIt, text);
   return {
     title: markdownIt().utils.escapeHtml(report.title),
+    french: renderReport(markdownIt, text, JSON.parse(readFileSync("translations/weather.fr.json", "utf8"))),
     reportBody: report.body,
     reportSource: source + "README.md",
     reportHash: createHash("sha256").update(text).digest("hex"),

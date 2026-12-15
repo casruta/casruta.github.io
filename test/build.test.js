@@ -27,6 +27,41 @@ describe("Blog build", () => {
     }
   });
 
+  describe("English and French editions", () => {
+    const read = file => new JSDOM(readFileSync(join(SITE, file), "utf8")).window.document;
+
+    it("switches to the equivalent page and keeps navigation in French", () => {
+      for (const route of ["/", "/archive/", "/about/", "/404.html", "/ai-assisted/",
+        "/human-written/", "/posts/alberta-weather/"]) {
+        const file = route.endsWith("/") ? route + "index.html" : route;
+        const en = read(file);
+        const fr = read("/fr" + file);
+        assert.equal(en.querySelector('.languages [lang="fr"]').getAttribute("href"), "/fr" + route);
+        assert.equal(fr.querySelector('.languages [lang="en"]').getAttribute("href"), route);
+        assert.equal(fr.documentElement.lang, "fr");
+        for (const a of fr.querySelectorAll(".tabs a, .essay-nav a, .post-list a")) {
+          assert.ok(a.getAttribute("href").startsWith("/fr/"));
+        }
+      }
+    });
+
+    it("preserves the source links, charts, headings and tables in the French essay", () => {
+      const file = "/posts/alberta-weather/index.html";
+      const en = read(file);
+      const fr = read("/fr" + file);
+      assert.match(fr.querySelector("h1").textContent, /Alberta/);
+      assert.match(fr.querySelector(".read-time").textContent, /min de lecture/);
+      for (const [selector, attr] of [["a", "href"], ["img", "src"], ["h2, h3", "id"]]) {
+        const values = doc => [...doc.querySelector(".post-content").querySelectorAll(selector)]
+          .map(el => el.getAttribute(attr));
+        assert.deepEqual(values(fr), values(en));
+      }
+      assert.equal(fr.querySelectorAll("table").length, en.querySelectorAll("table").length);
+      const feed = new JSDOM(readFileSync(join(SITE, "fr/feed.xml"), "utf8"), {contentType:"text/xml"});
+      assert.equal(feed.window.document.querySelector("entry title").textContent, fr.querySelector("h1").textContent);
+    });
+  });
+
   describe("Home page", () => {
     it("renders the masthead, skip link, and current navigation state", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");

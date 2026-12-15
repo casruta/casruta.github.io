@@ -48,3 +48,17 @@ Load the files in that order. Apply `.prose` to long-form content. The typograph
 works with generated or hand-written HTML. Eleventy also copies the self-hosted
 Source Serif 4, Source Sans 3, and IBM Plex Mono font files from Fontsource at
 build time. The post index, archives, and topic pages share a title-only list.
+
+## French edition
+
+The language links connect each English page to its equivalent under `/fr/`.
+Eleventy builds both versions and both Atom feeds together. Edit interface
+translations in `translations/ui.fr.json`. The Alberta report uses
+`translations/weather.fr.json`, keyed by the exact original Markdown line.
+Keep link destinations unchanged. When the upstream wording changes, the new
+English text appears with a notice until its translation is added. The browser
+refresh uses the same dictionary as the build.
+
+For another article, its Eleventy data can provide a `french` object with a
+plain-text `title` and rendered HTML `body`. Without that object the French
+page identifies the article as available in English only.

@@ -1,5 +1,5 @@
 /* Site shell and navigation */
-.masthead, .reading-layout, .site-footer {
+.languages, .masthead, .reading-layout, .site-footer {
   width: calc(min(var(--page-width), 100%) - 2 * var(--gutter));
   margin-inline: auto;
 }
@@ -8,11 +8,55 @@
   margin-block: 1.75em 3rem;
 }
 
+.languages {
+  display: flex;
+  justify-content: flex-end;
+  font: 0.95rem/1.4 var(--font-label);
+  padding-top: 0.4rem;
+}
+
+.languages a {
+  padding: 0.35rem 0.65rem;
+}
+
+.languages a:last-child {
+  padding-right: 0;
+}
+
+.languages a[aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 649px) {
+  html:lang(fr) .essay-nav {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+}
+
+html:lang(fr) .tabs a {
+  white-space: nowrap;
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 420px) {
+  html:lang(fr) .tabs a {
+    font-size: 0.86rem;
+  }
+}
+
+.prose summary {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
 .masthead {
   display: flex;
   align-items: stretch;
   gap: 2px;
-  margin-block-start: 1em;
+  margin-block-start: 0.25em;
 }
 
 .site-badge {

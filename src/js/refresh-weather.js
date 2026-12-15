@@ -10,11 +10,13 @@ export async function refreshReport() {
   const hash = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, "0")).join("");
   if (hash === document.querySelector("[data-report-hash]").dataset.reportHash) return;
   await import("./markdown-it.min.js");
-  const { title, body } = renderReport(window.markdownit, text);
+  const french = document.documentElement.lang === "fr";
+  const translations = french ? await (await fetch("/fr/weather.json")).json() : null;
+  const { title, body } = renderReport(window.markdownit, text, translations);
   document.querySelector("article h1").textContent = title;
   document.title = title + " | casruta";
   const content = document.querySelector(".post-content");
   content.innerHTML = body;
   const minutes = Math.max(1, Math.round(content.textContent.trim().split(/\s+/).length / 200));
-  document.querySelector(".read-time").textContent = "· " + minutes + " min read";
+  document.querySelector(".read-time").textContent = "· " + minutes + (french ? " min de lecture" : " min read");
 }

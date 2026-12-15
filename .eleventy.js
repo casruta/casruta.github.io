@@ -1,3 +1,4 @@
+import { buildFrench } from "./scripts/french.js";
 import site from "./src/_data/site.js";
 import markdownIt from "markdown-it";
 import markdownItFootnote from "markdown-it-footnote";
@@ -12,6 +13,10 @@ const slugifyTag = (tag) =>
     .replace(/^-+|-+$/g, "");
 
 export default function (eleventyConfig) {
+  eleventyConfig.dataFilterSelectors.add("french");
+  eleventyConfig.on("eleventy.after", buildFrench);
+  eleventyConfig.addWatchTarget("translations/");
+  eleventyConfig.addPassthroughCopy({ "translations/weather.fr.json": "fr/weather.json" });
   // Copy CSS and JS to _site without processing
   eleventyConfig.addPassthroughCopy("src/css");
   // Keep Fontsource’s relative URLs intact and serve the OFL notices.

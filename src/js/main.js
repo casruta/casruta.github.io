@@ -1,4 +1,10 @@
 (function () {
+  var french = document.documentElement.lang === 'fr';
+  document.querySelectorAll('.languages a').forEach(function (link) {
+    function syncSection() { link.hash = location.hash; }
+    syncSection();
+    window.addEventListener('hashchange', syncSection);
+  });
   'use strict';
 
   // ── Heading anchor links (§) ──────────────────────────────────────────────
@@ -19,7 +25,7 @@
       a.className = 'heading-anchor';
       a.href = '#' + heading.id;
       a.textContent = '§';
-      a.setAttribute('aria-label', 'Link to ' + heading.textContent.trim());
+      a.setAttribute('aria-label', (french ? 'Lien vers ' : 'Link to ') + heading.textContent.trim());
       heading.appendChild(a);
     });
   }
@@ -34,11 +40,11 @@
 
     var toc = document.createElement('nav');
     toc.className = 'toc';
-    toc.setAttribute('aria-label', 'Table of contents');
+    toc.setAttribute('aria-label', (french ? 'Table des matières' : 'Table of contents'));
 
     var title = document.createElement('p');
     title.className = 'toc-title';
-    title.textContent = 'Contents';
+    title.textContent = (french ? 'Sommaire' : 'Contents');
     toc.appendChild(title);
 
     var list = document.createElement('ol');
@@ -64,7 +70,7 @@
   // ── Home page post filter ─────────────────────────────────────────────────
   // Each search term matches a word prefix in the title.
   function words(str) {
-    return (str || '').toLowerCase().match(/[a-z0-9]+/g) || [];
+    return (str || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
   }
 
   function initPostFilter() {
@@ -114,7 +120,7 @@
         var url = btn.getAttribute('data-url') || window.location.href;
         navigator.clipboard.writeText(url).then(function () {
           btn.classList.add('copied');
-          btn.textContent = 'Copied!';
+          btn.textContent = (french ? 'Copié!' : 'Copied!');
           setTimeout(function () {
             btn.innerHTML = original;
             btn.classList.remove('copied');
@@ -142,17 +148,17 @@
     document.querySelectorAll('pre').forEach(function (pre) {
       var btn = document.createElement('button');
       btn.className = 'copy-btn';
-      btn.textContent = 'Copy';
-      btn.setAttribute('aria-label', 'Copy code to clipboard');
+      btn.textContent = (french ? 'Copier' : 'Copy');
+      btn.setAttribute('aria-label', (french ? 'Copier le code dans le presse-papiers' : 'Copy code to clipboard'));
 
       btn.addEventListener('click', function () {
         var code = pre.querySelector('code');
         var text = code ? code.textContent : pre.textContent;
         navigator.clipboard.writeText(text).then(function () {
-          btn.textContent = 'Copied!';
+          btn.textContent = (french ? 'Copié!' : 'Copied!');
           btn.classList.add('copied');
           setTimeout(function () {
-            btn.textContent = 'Copy';
+            btn.textContent = (french ? 'Copier' : 'Copy');
             btn.classList.remove('copied');
           }, 1500);
         });
@@ -281,7 +287,7 @@
     var btn = document.createElement('button');
     btn.className = 'back-to-top';
     btn.type = 'button';
-    btn.setAttribute('aria-label', 'Back to top');
+    btn.setAttribute('aria-label', (french ? 'Haut de page' : 'Back to top'));
     btn.textContent = '↑';
     btn.hidden = true;
     document.body.appendChild(btn);
@@ -337,7 +343,7 @@
       img.classList.add('zoomable');
       img.setAttribute('tabindex', '0');
       img.setAttribute('role', 'button');
-      img.setAttribute('aria-label', 'Enlarge image' + (img.alt ? ': ' + img.alt : ''));
+      img.setAttribute('aria-label', (french ? 'Agrandir l’image' : 'Enlarge image') + (img.alt ? ': ' + img.alt : ''));
 
       function activate() {
         open(img.currentSrc || img.src, img.alt);
