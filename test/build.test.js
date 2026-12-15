@@ -25,7 +25,7 @@ describe("Blog build", () => {
       assert.ok(document.querySelector('.site-badge img[src="/masthead-icon.png"]'));
       assert.equal(document.querySelector('.skip-link').hash, "#main-content");
       const tabs = [...document.querySelectorAll(".tabs a")];
-      assert.deepEqual(tabs.map((link) => link.textContent), ["Posts", "Archive", "Tags", "About"]);
+      assert.deepEqual(tabs.map((link) => link.textContent), ["Posts", "Archive", "About"]);
       assert.equal(document.querySelector(".tabs [aria-current=page]"), tabs[0]);
     });
 
@@ -48,21 +48,21 @@ describe("Blog build", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");
       assert.ok(html.includes("post-filter"), "filter input missing");
       assert.ok(html.includes('data-search="'), "data-search attributes missing");
-      assert.ok(html.includes("#weather"), "hashtags missing from search data");
+      assert.doesNotMatch(html, /#weather|hashtag/i);
     });
 
-    it("lists posts as a single title link on the home, archive, and topic pages", () => {
-      for (const path of ["index.html", "archive/index.html", "tags/weather/index.html"]) {
+    it("lists posts as a single title link on the home, archive, and section pages", () => {
+      for (const path of ["index.html", "archive/index.html", "ai-assisted/index.html"]) {
         const html = readFileSync(join(SITE, path), "utf-8");
         const { document } = new JSDOM(html).window;
         const rows = [...document.querySelectorAll(".post-list li")];
         assert.ok(rows.length > 0, path);
         for (const row of rows) {
-          assert.equal(row.children.length, 1, path);
+          assert.equal(row.querySelectorAll("a").length, 1, path);
           assert.equal(row.firstElementChild.tagName, "A", path);
           assert.equal(row.firstElementChild.children.length, 0, path);
           assert.match(row.firstElementChild.getAttribute("href"), /^\/posts\//);
-          assert.equal(row.textContent.trim(), row.firstElementChild.textContent.trim(), path);
+          assert.ok(row.firstElementChild.textContent.trim(), path);
         }
       }
     });
@@ -112,12 +112,6 @@ describe("Blog build", () => {
       assert.equal(window.document.querySelector(".post-filter").hidden, false);
     });
 
-    it("filters by hashtag", () => {
-      type("#weather");
-      const titles = visibleTitles();
-      assert.equal(titles.length, 1);
-    });
-
     it("filters by title text", () => {
       type(window.document.querySelector(".post-list a").textContent.trim());
       const titles = visibleTitles();
@@ -140,36 +134,17 @@ describe("Blog build", () => {
     });
   });
 
-  describe("Hashtag pages", () => {
-    it("generates a page per hashtag listing its posts", () => {
-      const path = join(SITE, "tags", "weather", "index.html");
-      assert.ok(existsSync(path), "tags/weather/index.html missing");
-      const html = readFileSync(path, "utf-8");
-      assert.ok(
-        html.includes("/posts/alberta-weather/"),
-        "tagged post not listed on its tag page"
-      );
-    });
-
-    it("generates a tags index listing all hashtags", () => {
-      const path = join(SITE, "tags", "index.html");
-      assert.ok(existsSync(path), "tags/index.html missing");
-      const html = readFileSync(path, "utf-8");
-      for (const tag of ["#weather", "#alberta", "#climate"]) {
-        assert.ok(html.includes(tag), `${tag} missing from tags index`);
-      }
-    });
-
-    it("links post header hashtags to their tag pages", () => {
-      const html = readFileSync(
-        join(SITE, "posts", "alberta-weather", "index.html"),
-        "utf-8"
-      );
-      assert.ok(
-        html.includes('href="/tags/weather/"'),
-        "post hashtag not linked to tag page"
-      );
-    });
+  it("separates authorship sections without exposing topic navigation", () => {
+    const read = path => new JSDOM(readFileSync(join(SITE, path, "index.html"), "utf8")).window.document;
+    const link = 'a[href="/posts/alberta-weather/"]';
+    assert.ok(read("ai-assisted").querySelector(link));
+    assert.ok(!read("human-written").querySelector(link));
+    assert.equal(read(".").querySelector(".essay-label").textContent, "AI-assisted");
+    assert.ok(read("posts/alberta-weather").querySelector('.post-meta a[href="/ai-assisted/"]'));
+    for (const path of [".", "archive", "human-written", "ai-assisted", "posts/alberta-weather"]) {
+      assert.equal(read(path).querySelector('.post-tags, a[href^="/tags/"]'), null);
+    }
+    assert.ok(!readFileSync(join(SITE, "sitemap.xml"), "utf8").includes("/tags/"));
   });
 
   describe("Posts render", () => {
@@ -384,12 +359,14 @@ describe("Blog build", () => {
     it("shows related posts when hashtags overlap", () => {
       writeFileSync(
         tempPost,
-        "---\ntitle: Dropin Test\ndate: 2099-01-01\nhashtags:\n  - weather\n---\n\nRelated-posts test.\n",
+        "---\ntitle: Dropin Test\ndate: 2099-01-01\nauthorship: human-written\nhashtags:\n  - weather\n---\n\nRelated-posts test.\n",
         "utf-8"
       );
       build();
 
       const html = readFileSync(tempOutput, "utf-8");
+      assert.ok(readFileSync(join(SITE, "human-written/index.html"), "utf8").includes("Dropin Test"));
+      assert.ok(!readFileSync(join(SITE, "ai-assisted/index.html"), "utf8").includes("Dropin Test"));
       assert.ok(html.includes("read-next"), "Read next section missing");
       assert.ok(
         html.includes("/posts/alberta-weather/"),

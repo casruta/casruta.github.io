@@ -1,0 +1,18 @@
+---
+layout: base.njk
+pagination:
+  data: sections
+  size: 1
+  alias: section
+  addAllPagesToCollections: true
+permalink: "/{{ section }}/"
+eleventyComputed:
+  title: "{{ sections[section].name }} essays"
+  subtitle: "{{ sections[section].description }}"
+---
+<header class="page-header">
+  <h1>{{ title }}</h1>
+  <p class="section-description">{{ subtitle }}</p>
+</header>
+{% set posts = collections.post | byAuthorship(section) | reverse %}
+{% include "essay-directory.njk" %}

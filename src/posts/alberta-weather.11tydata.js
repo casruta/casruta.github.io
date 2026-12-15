@@ -14,6 +14,7 @@ export default function () {
     reportBody: report.body,
     reportSource: source + "README.md",
     reportHash: createHash("sha256").update(text).digest("hex"),
+    authorship: "ai-assisted",
     hashtags: ["alberta", "climate", "weather"],
     // The website publication date stays stable across README updates.
     date: "git Created",

@@ -21,21 +21,5 @@ title: Essays
   </p>
 </section>
 
-{% if collections.post.length %}
-  <section class="post-directory" aria-labelledby="newest">
-    <h2 class="section-title" id="newest">Newest</h2>
-    <input
-      class="post-filter"
-      type="search"
-      placeholder="Filter by title or #hashtag… (press / to focus)"
-      aria-label="Filter posts by title or hashtag"
-      hidden
-    />
-    {% set posts = collections.post | reverse %}
-    {% set searchable = true %}
-    {% include "post-list.njk" %}
-    <p class="post-filter-empty" role="status" hidden>No posts match.</p>
-  </section>
-{% else %}
-  <p>No posts yet.</p>
-{% endif %}
+{% set posts = collections.post | reverse %}
+{% include "essay-directory.njk" %}

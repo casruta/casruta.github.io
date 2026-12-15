@@ -7,23 +7,23 @@ Drop a `.md` file into `src/posts/`. Only a `title` is required:
 ```markdown
 ---
 title: Post Title
+authorship: human-written
 subtitle: One-line summary shown beneath the article title.
-hashtags:
-  - topic-one
-  - topic-two
 ---
 
 Your content here.
 ```
 
+- Set `authorship` to `human-written` for independent writing and research, or
+  `ai-assisted` if AI helped with either. Omit it to leave the essay unclassified.
+  The Alberta Weather mirror stores this field in `src/posts/alberta-weather.11tydata.js`,
+  so updates to the source README preserve the classification.
 - `layout` and `tags` are applied automatically.
 - `date` defaults to the file's first git commit date if omitted.
 - **Header image**: drop an image with the same basename next to the post
   (`post-title.md` + `post-title.png`) and it becomes the post's header and
   social-card image. Supported: png, jpg, jpeg, webp, gif.
   Override with `image: /path.png` in frontmatter, or disable with `image: false`.
-- `hashtags` become clickable: each gets its own page at `/tags/<tag>/`,
-  all tags are listed at `/tags/`, and the home page filter searches them.
 
 Push to `main` — the site redeploys automatically via GitHub Actions.
 

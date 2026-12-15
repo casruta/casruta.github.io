@@ -71,7 +71,7 @@ main {
 
   .tabs {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .tabs a {
@@ -106,7 +106,7 @@ main {
   clip-path: inset(50%);
 }
 
-/* Index, archive, and tags */
+/* Index, archive, and sections */
 .page-header {
   margin: 0.375em 2em 1.75em;
 }
@@ -168,11 +168,11 @@ main {
   opacity: 1;
 }
 
-.post-filter-empty, .tag-page-meta {
+.post-filter-empty, .section-description {
   color: var(--muted);
 }
 
-.tag-page-meta {
+.section-description {
   margin-block-start: 0.75em;
   text-align: center;
 }
@@ -197,47 +197,18 @@ main {
   font-weight: 400;
 }
 
-.tag-index {
-  padding: 0;
-  list-style: none;
-}
-
-.tag-index li {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-block: 0.4em;
-  border-block-start: 1px solid var(--rule);
-  overflow-wrap: anywhere;
-}
-
-.tag-count {
-  color: var(--muted);
-  font-family: var(--font-label);
-  font-variant-numeric: tabular-nums;
-}
-
 /* Article, contents, and footer */
 .post-header {
   text-align: center;
   margin-block-end: 2.25em;
 }
 
-.post-tags, .post-meta {
+.post-meta {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.2em 0.7em;
   line-height: 1.5;
-}
-
-.post-tags {
-  margin: 1em 0 0;
-  font: italic 0.8em/1.5 var(--font-code);
-}
-
-.post-tags a {
-  overflow-wrap: anywhere;
 }
 
 .post-subtitle {
@@ -441,4 +412,33 @@ button.share-btn {
   max-width: 95vw;
   max-height: 95vh;
   object-fit: contain;
+}
+
+.essay-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.25em;
+  margin-block: 1.4em;
+  border-block-end: 1px solid var(--rule);
+  font: 600 clamp(0.9rem, 3.8vw, 1.1rem)/1.4 var(--font-label);
+}
+
+.essay-nav a {
+  padding-block: 0.65em;
+  border-block-end: 2px solid transparent;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.essay-nav a:is([aria-current], :hover, :focus-visible) {
+  color: var(--ink);
+  border-color: currentColor;
+}
+
+.essay-label {
+  margin-inline-start: 0.5em;
+  color: var(--muted);
+  font: 0.8em/1.4 var(--font-label);
+  white-space: nowrap;
 }

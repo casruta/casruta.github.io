@@ -1,0 +1,6 @@
+<nav class="essay-nav" aria-label="Browse essays by writing process">
+  <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>All essays</a>
+  {% for slug, details in sections %}
+    <a href="/{{ slug }}/"{% if section == slug %} aria-current="page"{% elif authorship == slug %} aria-current="location"{% endif %}>{{ details.name }}</a>
+  {% endfor %}
+</nav>
