@@ -109,11 +109,16 @@
   }
 }
 
-@media (min-width: 56rem) {
+@media (min-width: 650px) {
+  html {
+    scrollbar-gutter: stable both-edges;
+  }
+
   .reading-layout {
+    --rail: clamp(9rem, 21vw, 12.5rem);
     /* Balance the menu with an equal right margin to center the reading column. */
     display: grid;
-    grid-template-columns: 1fr min(var(--page-width) - 2 * var(--gutter), 100% - 25rem) 1fr;
+    grid-template-columns: 1fr min(var(--page-width) - 2 * var(--gutter), 100% - 2 * var(--rail)) 1fr;
     width: 100%;
     align-items: start;
   }
@@ -126,10 +131,10 @@
     position: sticky;
     top: 1rem;
     justify-self: end;
-    width: 10rem;
-    margin: 0 1.5rem 0 0;
+    width: min(10rem, var(--rail) - 2rem);
+    margin: 0 clamp(1rem, 2vw, 1.5rem) 0 0;
     grid-template-columns: 1fr;
-    font-size: 1.125rem;
+    font-size: clamp(0.875rem, 2vw, 1.125rem);
     font-variant-caps: small-caps;
   }
 
