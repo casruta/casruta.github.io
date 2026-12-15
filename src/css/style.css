@@ -45,7 +45,7 @@ main {
   gap: 2px;
 }
 
-.tabs a {
+:is(.tabs, .essay-nav) a {
   flex: 1;
   padding: 0.25em 0.75em;
   border: 1px dotted var(--nav-link);
@@ -57,7 +57,7 @@ main {
   text-transform: uppercase;
 }
 
-.tabs :is(a:hover, .tab-active) {
+:is(.tabs, .essay-nav) a:is(:hover, :focus-visible, [aria-current]) {
   color: var(--ink);
 }
 
@@ -74,11 +74,38 @@ main {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .tabs a {
+  :is(.tabs, .essay-nav) a {
     padding-inline: 0.25em;
     font-weight: 400;
     font-variant-caps: small-caps;
     text-transform: none;
+  }
+}
+
+.essay-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px;
+  margin-block: 1.4em;
+}
+
+.essay-nav a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding-inline: 0.2em;
+  color: var(--muted);
+}
+
+.essay-nav a[aria-current] {
+  border: 1px solid currentColor;
+  background: var(--wash);
+}
+
+@media (max-width: 649px) {
+  .essay-nav {
+    grid-template-columns: 1fr 1.35fr 1.1fr;
+    font-size: clamp(0.875rem, 4.2vw, 1.125rem);
   }
 }
 
@@ -412,28 +439,6 @@ button.share-btn {
   max-width: 95vw;
   max-height: 95vh;
   object-fit: contain;
-}
-
-.essay-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0 1.25em;
-  margin-block: 1.4em;
-  border-block-end: 1px solid var(--rule);
-  font: 600 clamp(0.9rem, 3.8vw, 1.1rem)/1.4 var(--font-label);
-}
-
-.essay-nav a {
-  padding-block: 0.65em;
-  border-block-end: 2px solid transparent;
-  color: var(--muted);
-  text-decoration: none;
-}
-
-.essay-nav a:is([aria-current], :hover, :focus-visible) {
-  color: var(--ink);
-  border-color: currentColor;
 }
 
 .essay-label {
