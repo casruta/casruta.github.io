@@ -57,9 +57,12 @@
       </nav>
     </header>
     <div class="progress-bar" aria-hidden="true"></div>
-    <main id="main-content" tabindex="-1">
-      {{ content | safe }}
-    </main>
+    <div class="reading-layout">
+      {% include "essay-nav.njk" %}
+      <main id="main-content" tabindex="-1">
+        {{ content | safe }}
+      </main>
+    </div>
     <footer class="site-footer">
       <p>&copy; {{ year }} {{ site.author }}</p>
     </footer>

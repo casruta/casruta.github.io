@@ -1,10 +1,10 @@
 /* Site shell and navigation */
-.masthead, main, .site-footer {
+.masthead, .reading-layout, .site-footer {
   width: calc(min(var(--page-width), 100%) - 2 * var(--gutter));
   margin-inline: auto;
 }
 
-main {
+.reading-layout {
   margin-block: 1.75em 3rem;
 }
 
@@ -86,7 +86,7 @@ main {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 2px;
-  margin-block: 1.4em;
+  margin-block-end: 1.4em;
 }
 
 .essay-nav a {
@@ -106,6 +106,35 @@ main {
   .essay-nav {
     grid-template-columns: 1fr 1.35fr 1.1fr;
     font-size: clamp(0.875rem, 4.2vw, 1.125rem);
+  }
+}
+
+@media (min-width: 56rem) {
+  .reading-layout {
+    /* Balance the menu with an equal right margin to center the reading column. */
+    display: grid;
+    grid-template-columns: 1fr min(var(--page-width) - 2 * var(--gutter), 100% - 25rem) 1fr;
+    width: 100%;
+    align-items: start;
+  }
+
+  .reading-layout main {
+    min-width: 0;
+  }
+
+  .essay-nav {
+    position: sticky;
+    top: 1rem;
+    justify-self: end;
+    width: 10rem;
+    margin: 0 1.5rem 0 0;
+    grid-template-columns: 1fr;
+    font-size: 1.125rem;
+    font-variant-caps: small-caps;
+  }
+
+  .essay-nav a {
+    text-transform: none;
   }
 }
 
@@ -270,7 +299,7 @@ main {
   font-variant-numeric: lining-nums;
 }
 
-@media (min-width: 901px) {
+@media (min-width: 1120px) {
   .toc {
     float: inline-start;
     max-width: 285px;

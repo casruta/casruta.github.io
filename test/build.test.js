@@ -17,6 +17,16 @@ function build() {
 describe("Blog build", () => {
   before(() => build());
 
+  it("shows one shared essay menu on every page, including empty sections", () => {
+    for (const path of ["index.html", "human-written/index.html", "ai-assisted/index.html",
+      "archive/index.html", "about/index.html", "posts/alberta-weather/index.html", "404.html"]) {
+      const { document } = new JSDOM(readFileSync(join(SITE, path), "utf8")).window;
+      assert.equal(document.querySelectorAll(".essay-nav").length, 1, path);
+      assert.deepEqual([...document.querySelectorAll(".essay-nav a")].map(a => a.getAttribute("href")),
+        ["/", "/human-written/", "/ai-assisted/"], path);
+    }
+  });
+
   describe("Home page", () => {
     it("renders the masthead, skip link, and current navigation state", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");
