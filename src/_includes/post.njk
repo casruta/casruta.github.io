@@ -4,9 +4,6 @@ layout: base.njk
 <article>
   <header class="page-header post-header">
     <h1>{{ title }}</h1>
-    {% if hashtags %}
-      <p class="post-tags">{% for tag in hashtags %}<a href="/tags/{{ tag | slugifyTag }}/">#{{ tag }}</a>{% if not loop.last %} {% endif %}{% endfor %}</p>
-    {% endif %}
     {% if subtitle %}
       <p class="post-subtitle">{{ subtitle }}</p>
     {% endif %}
@@ -15,6 +12,10 @@ layout: base.njk
     {% endif %}
     <div class="post-meta">
       <span>By {{ site.author }}</span>
+      {% if authorship and sections[authorship] %}
+        <span>·</span>
+        <a href="/{{ authorship }}/">{{ sections[authorship].name }}</a>
+      {% endif %}
       <span>·</span>
       <time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time>
       <span class="read-time">· {{ content | readTime }}</span>

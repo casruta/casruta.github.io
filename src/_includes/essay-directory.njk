@@ -1,0 +1,18 @@
+{% include "essay-nav.njk" %}
+{% if posts.length %}
+  <section class="post-directory" aria-labelledby="newest">
+    <h2 class="section-title" id="newest">Newest</h2>
+    <input
+      class="post-filter"
+      type="search"
+      placeholder="Filter by title…"
+      aria-label="Filter essays by title"
+      hidden
+    />
+    {% set searchable = true %}
+    {% include "post-list.njk" %}
+    <p class="post-filter-empty" role="status" hidden>No posts match.</p>
+  </section>
+{% else %}
+  <p>No essays in this section yet. <a href="/">Browse all essays</a></p>
+{% endif %}

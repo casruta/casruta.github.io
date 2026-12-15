@@ -80,25 +80,9 @@ export default function (eleventyConfig) {
     return `${minutes} min read`;
   });
 
-  eleventyConfig.addFilter("slugifyTag", slugifyTag);
-
-  // All hashtags across posts: [{ name, slug, posts }], most-used first
-  eleventyConfig.addCollection("hashtags", (collectionApi) => {
-    const map = new Map();
-    for (const post of collectionApi.getFilteredByTag("post")) {
-      for (const name of post.data.hashtags || []) {
-        const slug = slugifyTag(name);
-        if (!map.has(slug)) map.set(slug, { name, slug, posts: [] });
-        map.get(slug).posts.push(post);
-      }
-    }
-    for (const tag of map.values()) {
-      tag.posts.sort((a, b) => b.date - a.date);
-    }
-    return [...map.values()].sort(
-      (a, b) => b.posts.length - a.posts.length || a.name.localeCompare(b.name)
-    );
-  });
+  eleventyConfig.addFilter("byAuthorship", (posts, section) =>
+    posts.filter(post => post.data.authorship === section)
+  );
 
   // Posts sharing the most hashtags with the current one ("Read next")
   eleventyConfig.addFilter(
