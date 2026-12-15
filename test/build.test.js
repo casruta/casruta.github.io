@@ -33,10 +33,10 @@ describe("Blog build", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");
       const { document } = new JSDOM(html).window;
       assert.equal(document.querySelector(".page-header h1").textContent, "Essays");
-      assert.equal(document.querySelector(".profile-bio strong").textContent, "Kacper Ruta");
+      assert.equal(document.querySelector(".profile-bio strong").textContent, "Casruta");
       const links = [...document.querySelectorAll(".profile-links a")];
       assert.deepEqual(links.map((link) => link.textContent), [
-        "@CasparKozlowski", "Goodreads", "RateYourMusic", "RSS", "Subscribe", "Message",
+        "@CasparKozlowski", "Goodreads", "RateYourMusic", "RSS",
       ]);
       const latest = document.querySelector(".post-list a");
       assert.match(latest.textContent, /Alberta Spent More on Education/);

@@ -1,12 +1,11 @@
 export default {
   url: "https://casruta.github.io",
   title: "casruta",
-  author: "Kacper Ruta",
-  displayName: "Kacper Ruta",
+  author: "Casruta",
   tagline: "Essays, op-eds & data-driven commentary",
   description:
-    "The writing portfolio of Kacper Ruta — essays, op-eds, and data-driven social commentary.",
-  bio: "Kacper Ruta writes essays, op-eds, and data-driven social commentary.",
+    "Essays, op-eds, and data-driven social commentary.",
+  bio: "Casruta writes essays, op-eds, and data-driven social commentary.",
   social: {
     // NOTE: goodreads/rym are placeholders — replace with real profile URLs.
     twitter: "https://x.com/CasparKozlowski",
@@ -14,7 +13,7 @@ export default {
     rym: "https://rateyourmusic.com/~casruta",
   },
   twitterHandle: "CasparKozlowski",
-  email: "kr.kacper.ruta@gmail.com",
+  email: "",
   // Newsletter signup URL (Buttondown/Substack/etc.). Empty → mailto fallback.
   newsletter: "",
   // giscus comments (GitHub Discussions). Comments render only when repo is

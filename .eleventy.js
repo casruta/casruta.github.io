@@ -1,3 +1,4 @@
+import site from "./src/_data/site.js";
 import markdownIt from "markdown-it";
 import markdownItFootnote from "markdown-it-footnote";
 import { feedPlugin } from "@11ty/eleventy-plugin-rss";
@@ -42,10 +43,9 @@ export default function (eleventyConfig) {
     metadata: {
       language: "en",
       title: "casruta",
-      subtitle:
-        "Essays, op-eds, and data-driven social commentary by Kacper Ruta.",
+      subtitle: site.description,
       base: "https://casruta.github.io/",
-      author: { name: "Kacper Ruta" },
+      author: { name: site.author },
     },
   });
 

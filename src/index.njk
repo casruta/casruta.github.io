@@ -7,14 +7,18 @@ title: Essays
   <h1>{{ title }}</h1>
 </header>
 <section class="profile" aria-label="About the author">
-  <p class="profile-bio"><strong>{{ site.displayName }}</strong> · {{ site.tagline }}</p>
+  <p class="profile-bio"><strong>{{ site.author }}</strong> · {{ site.tagline }}</p>
   <p class="profile-links">
     <a href="{{ site.social.twitter }}" target="_blank" rel="noopener noreferrer">@{{ site.twitterHandle }}</a>
     <a href="{{ site.social.goodreads }}" target="_blank" rel="noopener noreferrer">Goodreads</a>
     <a href="{{ site.social.rym }}" target="_blank" rel="noopener noreferrer">RateYourMusic</a>
     <a href="/feed.xml">RSS</a>
-    <a href="{{ site.newsletter or ('mailto:' + site.email + '?subject=Subscribe%20me%20to%20the%20newsletter') }}">Subscribe</a>
-    <a href="mailto:{{ site.email }}">Message</a>
+    {% if site.newsletter or site.email %}
+      <a href="{{ site.newsletter or ('mailto:' + site.email + '?subject=Subscribe%20me%20to%20the%20newsletter') }}">Subscribe</a>
+    {% endif %}
+    {% if site.email %}
+      <a href="mailto:{{ site.email }}">Message</a>
+    {% endif %}
   </p>
 </section>
 
