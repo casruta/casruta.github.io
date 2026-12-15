@@ -131,6 +131,8 @@ li > :is(ol, ul) {
   margin: 1.25em auto;
 }
 
+/* A README refresh can replace all images inside the report. */
+article:has([data-report-hash]) .post-content img,
 .prose img.report-chart {
   inline-size: 75%;
 }

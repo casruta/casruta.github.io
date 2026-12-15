@@ -70,7 +70,18 @@ describe("Blog build", () => {
         for (const doc of [en, fr]) {
           const charts = doc.querySelectorAll(".post-content img");
           assert.ok(charts.length);
-          for (const chart of charts) assert.ok(chart.classList.contains("report-chart"));
+          const style = doc.createElement("style");
+          style.textContent = readFileSync(join(SITE, "css", "typography.css"), "utf8");
+          doc.head.appendChild(style);
+          for (const chart of charts) {
+            assert.ok(chart.classList.contains("report-chart"));
+            assert.equal(doc.defaultView.getComputedStyle(chart).inlineSize, "75%");
+          }
+          // Older refresh scripts can return plain images without the chart class.
+          const plain = doc.createElement("img");
+          charts[0].parentNode.appendChild(plain);
+          assert.equal(doc.defaultView.getComputedStyle(plain).inlineSize, "75%");
+          plain.remove();
         }
         assert.equal(fr.querySelectorAll("table").length, en.querySelectorAll("table").length);
         for (const prefix of ["", "/fr"]) {
