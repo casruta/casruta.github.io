@@ -267,6 +267,17 @@ describe("Blog build", () => {
       }
     });
 
+    it("ships the local blackletter initials and their licence", () => {
+      const css = readFileSync(join(SITE, "css", "typography.css"), "utf8");
+      const folder = join(SITE, "css", "initials");
+      assert.ok(css.includes("./initials/ruta-initials.woff2"));
+      assert.match(css, /::first-letter\s*\{[^}]*font-family: "Ruta Initials"/);
+      const font = readFileSync(join(folder, "ruta-initials.woff2"));
+      assert.equal(font.toString("ascii", 0, 4), "wOF2");
+      assert.equal(font.readUInt32BE(8), font.length);
+      assert.match(readFileSync(join(folder, "OFL.txt"), "utf8"), /SIL OPEN FONT LICENSE/);
+    });
+
     it("copies the font files to the paths the published font CSS references", () => {
       const sheets = [
         "source-serif/wght.css", "source-serif/wght-italic.css", "source-sans/wght.css",
