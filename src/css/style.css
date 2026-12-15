@@ -365,10 +365,8 @@ html:lang(fr) .tabs a {
 .toc ol {
   margin: 0;
   font-size: 0.9em;
-}
-
-.toc-h3 {
-  margin-inline-start: 1em;
+  padding-inline-start: 2.25em;
+  list-style-position: outside;
 }
 
 .toc a {

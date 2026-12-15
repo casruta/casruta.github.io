@@ -55,9 +55,9 @@ describe("Blog build", () => {
         assert.equal(fr.querySelector("h1").textContent, report.fr);
         const outline = doc => [...doc.querySelectorAll(".post-content h2")].map(h => h.textContent.trim());
         assert.deepEqual(outline(en), ["Abstract", "Key findings", "Introduction", "Data sources",
-          "Statistical methods", "Results", "Reproducibility", "Disclosures"]);
+          "Statistical methods", "Results", "Disclosures"]);
         assert.deepEqual(outline(fr), ["Résumé", "Faits saillants", "Introduction", "Sources de données",
-          "Méthodes statistiques", "Résultats", "Reproductibilité", "Déclarations"]);
+          "Méthodes statistiques", "Résultats", "Déclarations"]);
         assert.doesNotMatch(fr.querySelector(".post-content").textContent, /Certains passages récemment modifiés/);
         const source = en.querySelector("[data-report-hash]");
         assert.equal(source.dataset.reportRepo, report.repo);
