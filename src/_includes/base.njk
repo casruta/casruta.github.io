@@ -71,7 +71,81 @@
     </div>
     <footer class="site-footer">
       <p>&copy; {{ year }} {{ site.author }}</p>
+      <button type="button" hidden id="ga-settings">Analytics preferences</button>
     </footer>
+    <aside id="analytics-choice" hidden aria-label="Analytics preferences" style="position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);width:min(34rem,94vw);box-sizing:border-box;padding:1rem;background:Canvas;color:CanvasText;border:1px solid;z-index:9999;font:16px/1.45 system-ui">
+      Allow Google Analytics cookies to measure visits, time on pages and article scrolling? You can change your choice in the footer.
+      <a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a>
+      <div style="margin-top:.6rem">
+        <button type="button" id="ga-allow" style="font:inherit;padding:.35rem .8rem">Allow</button>
+        <button type="button" id="ga-decline" style="font:inherit;padding:.35rem .8rem">Decline</button>
+      </div>
+    </aside>
+    <script>
+      (() => {
+        if (location.origin !== 'https://casruta.github.io') return;
+        const id = 'G-8F0JQ6X1D4';
+        const key = 'casruta-analytics';
+        const panel = document.getElementById('analytics-choice');
+        const settings = document.getElementById('ga-settings');
+        settings.hidden = false;
+        settings.onclick = () => {
+          panel.hidden = false;
+          document.getElementById('ga-allow').focus();
+        };
+        let choice;
+        try { choice = localStorage.getItem(key); } catch {}
+        let enabled = false;
+        function choose(value) {
+          panel.hidden = true;
+          try { localStorage.setItem(key, value); } catch {}
+          if (value === 'yes') return start();
+          window['ga-disable-' + id] = true;
+          for (const name of ['_ga', '_ga_' + id.slice(2)]) {
+            document.cookie = name + '=; Max-Age=0; Path=/';
+            document.cookie = name + '=; Max-Age=0; Path=/; Domain=' + location.hostname;
+          }
+          if (enabled) location.reload();
+        }
+        document.getElementById('ga-allow').onclick = () => choose('yes');
+        document.getElementById('ga-decline').onclick = () => choose('no');
+        if (choice === 'yes') start();
+        else if (choice !== 'no') panel.hidden = false;
+
+        function start() {
+          if (enabled) return;
+          enabled = true;
+          window['ga-disable-' + id] = false;
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { window.dataLayer.push(arguments); }
+          gtag('js', new Date());
+          gtag('config', id, {
+            allow_google_signals: false,
+            allow_ad_personalization_signals: false,
+            page_location: location.origin + location.pathname
+          });
+          const tag = document.createElement('script');
+          tag.async = true;
+          tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+          document.head.appendChild(tag);
+
+          const article = document.querySelector('article .post-content');
+          if (!article) return;
+          const milestones = [25, 50, 75, 90];
+          function measure() {
+            if (document.hidden) return;
+            const box = article.getBoundingClientRect();
+            if (!box.height || box.top >= innerHeight) return;
+            const depth = 100 * (innerHeight - box.top) / box.height;
+            while (milestones.length && depth >= milestones[0]) {
+              gtag('event', 'article_scroll_' + milestones.shift());
+            }
+            if (!milestones.length) window.removeEventListener('scroll', measure);
+          }
+          window.addEventListener('scroll', measure, { passive: true });
+        }
+      })();
+    </script>
 
     <script src="/js/main.js?v={{ build }}"></script>
   </body>
