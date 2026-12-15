@@ -1,7 +1,6 @@
-export const source = "https://github.com/casruta/Alberta-Weather-/blob/main/";
-export const raw = "https://raw.githubusercontent.com/casruta/Alberta-Weather-/main/";
-
-export function renderReport(markdownIt, text, translations) {
+export function renderReport(markdownIt, text, repo, translations) {
+  const source = "https://github.com/casruta/" + repo + "/blob/main/";
+  const raw = "https://raw.githubusercontent.com/casruta/" + repo + "/main/";
   // Keep the same deep links in both languages. Only translate exact source matches.
   const headings = Array.from(text.matchAll(/^#{2,6} +(.+)$/gm), match => match[1]);
   let pending = false;
@@ -13,7 +12,7 @@ export function renderReport(markdownIt, text, translations) {
     }).join("\n");
   }
   const heading = text.match(/^# +(.+)\r?\n/);
-  if (!heading || !text.slice(heading[0].length).trim()) throw Error("Incomplete weather README");
+  if (!heading || !text.slice(heading[0].length).trim()) throw Error("Incomplete README");
   const md = markdownIt({ html: false });
   const ids = new Set();
   md.core.ruler.after("inline", "github-links", ({ tokens }) => {
@@ -32,7 +31,8 @@ export function renderReport(markdownIt, text, translations) {
         const attr = image ? "src" : "href";
         const url = child.attrGet(attr);
         if (url && !/^(#|\/\/|[a-z][\w+.-]*:)/i.test(url)) {
-          child.attrSet(attr, new URL(url, image ? raw : source).href);
+          const base = image ? raw : url.endsWith("/") ? source.replace("/blob/", "/tree/") : source;
+          child.attrSet(attr, new URL(url, base).href);
         }
         if (image) child.attrSet("loading", "lazy");
       }
@@ -43,5 +43,5 @@ export function renderReport(markdownIt, text, translations) {
     .replace(/<p>&lt;details&gt;\s*&lt;summary&gt;([^<>]+)&lt;\/summary&gt;<\/p>/g, "<details><summary>$1</summary>")
     .replace(/<p>&lt;\/details&gt;<\/p>/g, "</details>");
   if (pending) body = "<p><em>Certains passages récemment modifiés sont encore en anglais.</em></p>" + body;
-  return { title: heading[1].trim(), body };
+  return body;
 }

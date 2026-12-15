@@ -367,7 +367,7 @@
   document.addEventListener("DOMContentLoaded", async function () {
     if (document.querySelector("[data-report-hash]")) {
       try {
-        const { refreshReport } = await import("./refresh-weather.js");
+        const { refreshReport } = await import("./refresh-report.js");
         await refreshReport();
       } catch { /* Keep the published copy when GitHub is unavailable. */ }
     }

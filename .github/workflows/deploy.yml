@@ -23,32 +23,21 @@ jobs:
     outputs:
       changed: ${{ steps.report.outputs.changed }}
     steps:
-      - name: Fetch Alberta Weather README and check the published copy
-        id: report
-        run: |
-          file="$RUNNER_TEMP/weather.md"
-          curl -fsSL --retry 3 --max-time 30 https://raw.githubusercontent.com/casruta/Alberta-Weather-/main/README.md -o "$file"
-          echo "WEATHER_README=$file" >> "$GITHUB_ENV"
-          hash=$(sha256sum "$file" | cut -d' ' -f1)
-          if [[ "$GITHUB_EVENT_NAME" == schedule ]] && curl -fsSL --max-time 20 https://casruta.github.io/posts/alberta-weather/ | grep -F "data-report-hash=\"$hash\"" >/dev/null; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Checkout repository
-        if: steps.report.outputs.changed == 'true'
         uses: actions/checkout@v4
         with:
           # Full history so "git Created" post dates are accurate
           fetch-depth: 0
 
       - name: Set up Node.js
-        if: steps.report.outputs.changed == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: "20"
           cache: "npm"
+
+      - name: Check all mirrored READMEs
+        id: report
+        run: node scripts/snapshot-reports.js
 
       - name: Install dependencies
         if: steps.report.outputs.changed == 'true'
