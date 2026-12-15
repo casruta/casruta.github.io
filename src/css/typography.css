@@ -163,23 +163,8 @@ li > :is(ol, ul) {
 
 .prose > p {
   hyphens: auto;
-}
-
-.prose > p:not(:has(img)) + p:not(:has(img)),
-.prose > p:not(:has(img)) + .sidenotes + p:not(:has(img)) {
-  margin-block-start: -1em;
-  text-indent: 1.75em;
-}
-
-@media (min-width: 650px) {
-  .prose > p {
-    text-align: justify;
-  }
-
-  .prose > p:not(:has(img)) + p:not(:has(img)),
-  .prose > p:not(:has(img)) + .sidenotes + p:not(:has(img)) {
-    text-indent: 2.5em;
-  }
+  text-align: left;
+  text-indent: 0;
 }
 
 .prose :is(p, li) a {
