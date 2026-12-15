@@ -51,4 +51,4 @@ build time. The post index, archives, and topic pages share a title-only list.
 
 ## Protect your own writing
 
-The human-written authorship field also protects the whole post from automatic rewriting. In a mixed post, use the [My words comments](docs/analysis/data-analysis-harness.md#protect-my-words) around your own paragraphs. These comments do not set the public authorship label.
+The human-written authorship field also protects the whole post from automatic rewriting. In a mixed post, wrap your words in `#!#` and `\#!#` using the [author protection rule](docs/analysis/data-analysis-harness.md#protect-my-words). These tags do not set the public authorship label.

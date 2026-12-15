@@ -1,8 +1,34 @@
 export const source = "https://github.com/casruta/Alberta-Weather-/blob/main/";
 export const raw = "https://raw.githubusercontent.com/casruta/Alberta-Weather-/main/";
 
+// Remove delimiters only in the published copy. Preserve Markdown code examples.
+export function authorText(source) {
+  let open = false;
+  let fence;
+  const result = source.split("\n").map(line => {
+    const row = line.trim();
+    if (fence) {
+      if (fence.test(row)) fence = null;
+      return line;
+    }
+    const start = row.match(/^(\x60{3,}|~{3,})/);
+    if (start) {
+      fence = new RegExp("^" + start[1][0] + "{" + start[1].length + ",}$");
+      return line;
+    }
+    return line.replace(/(\x60+).*?\1(?!\x60)|\\?#!#/g, (tag, code) => {
+      if (code) return tag;
+      if (open !== tag.startsWith("\\")) throw Error("Unmatched authorship tag");
+      open = !open;
+      return "";
+    });
+  }).join("\n");
+  if (open) throw Error("Unclosed authorship tag");
+  return result;
+}
+
 export function renderReport(markdownIt, text) {
-  text = text.replace(/^\s*<!-- my-words-file -->[ \t]*\r?\n\s*/, "");
+  text = authorText(text).trimStart().replace(/^\s*<!-- my-words-file -->[ \t]*\r?\n\s*/, "");
   const heading = text.match(/^# +(.+)\r?\n/);
   if (!heading || !text.slice(heading[0].length).trim()) throw Error("Incomplete weather README");
   const md = markdownIt({ html: false });

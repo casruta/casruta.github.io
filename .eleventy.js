@@ -1,3 +1,4 @@
+import { authorText } from "./src/js/weather.js";
 import site from "./src/_data/site.js";
 import markdownIt from "markdown-it";
 import markdownItFootnote from "markdown-it-footnote";
@@ -56,6 +57,9 @@ export default function (eleventyConfig) {
   // Configure markdown-it with footnote support
   const md = markdownIt({ html: true, linkify: true, typographer: true })
     .use(markdownItFootnote);
+  md.core.ruler.before("block", "author-tags", state => {
+    state.src = authorText(state.src);
+  });
   eleventyConfig.setLibrary("md", md);
 
   // Format a Date object as "February 20, 2026"
