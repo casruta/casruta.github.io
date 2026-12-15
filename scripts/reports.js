@@ -19,7 +19,7 @@ export const reports = {
     hashtags: ["alberta", "crime", "spending"],
   },
   csi: {
-    repo: "CSI-Crime-Severity-Index-",
+    repo: "CRIME-SEVERITY-INDEX",
     slug: "crime-severity-index",
     title: "How has Canada’s Crime Severity Index changed?",
     fr: "Comment l’Indice de gravité de la criminalité a-t-il évolué au Canada?",
