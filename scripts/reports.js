@@ -5,14 +5,14 @@ import { join } from "node:path";
 
 export const reports = {
   weather: {
-    repo: "Alberta-Weather-",
+    repo: "AB-WEATHER-CHANGE",
     slug: "alberta-weather",
     title: "How has Alberta’s climate changed?",
     fr: "Comment le climat de l’Alberta a-t-il changé?",
     hashtags: ["alberta", "climate", "weather"],
   },
   police: {
-    repo: "AB-Police-Spending",
+    repo: "AB-EPS-SPENDING",
     slug: "alberta-police-spending",
     title: "How does police spending relate to violent crime in Edmonton?",
     fr: "Quel est le lien entre les dépenses policières et les crimes violents à Edmonton?",
@@ -26,7 +26,7 @@ export const reports = {
     hashtags: ["crime"],
   },
   education: {
-    repo: "AB-Population-Increase-vs-Education-Spending",
+    repo: "AB-EDUCATION-SPENDING",
     slug: "alberta-education-spending",
     title: "Has Alberta’s education spending kept pace with population growth?",
     fr: "Les dépenses en éducation de l’Alberta ont-elles suivi le rythme de la croissance démographique?",
