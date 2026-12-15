@@ -38,7 +38,10 @@ export function readReport(key) {
   const path = process.env[key.toUpperCase() + "_README"];
   if (path) return readFileSync(path, "utf8");
   if (process.env.REPORT_DIR) return readFileSync(join(process.env.REPORT_DIR, key + ".md"), "utf8");
-  const url = "https://raw.githubusercontent.com/casruta/" + reports[key].repo + "/main/README.md";
+  // Fetch a fresh snapshot when several source reports land in one release.
+  const run = process.env.GITHUB_RUN_ID;
+  const suffix = run ? "?run=" + encodeURIComponent(run) : "";
+  const url = "https://raw.githubusercontent.com/casruta/" + reports[key].repo + "/main/README.md" + suffix;
   return execFileSync("curl", ["-fsSL", "--retry", "3", "--max-time", "30", url], { encoding: "utf8" });
 }
 
