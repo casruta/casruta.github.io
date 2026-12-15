@@ -67,7 +67,11 @@ describe("Blog build", () => {
         for (const a of en.querySelectorAll('.post-content a[href^="#"]')) {
           assert.ok(en.getElementById(a.hash.slice(1)), a.hash);
         }
-        assert.ok(en.querySelector(".post-content img"));
+        for (const doc of [en, fr]) {
+          const charts = doc.querySelectorAll(".post-content img");
+          assert.ok(charts.length);
+          for (const chart of charts) assert.ok(chart.classList.contains("report-chart"));
+        }
         assert.equal(fr.querySelectorAll("table").length, en.querySelectorAll("table").length);
         for (const prefix of ["", "/fr"]) {
           const href = prefix + "/posts/" + report.slug + "/";

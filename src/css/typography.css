@@ -131,6 +131,10 @@ li > :is(ol, ul) {
   margin: 1.25em auto;
 }
 
+.prose img.report-chart {
+  inline-size: 75%;
+}
+
 .heading-anchor {
   margin-inline-start: 0.45em;
   font: 0.7em var(--font-label);

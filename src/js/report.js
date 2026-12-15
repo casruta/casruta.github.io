@@ -34,7 +34,10 @@ export function renderReport(markdownIt, text, repo, translations) {
           const base = image ? raw : url.endsWith("/") ? source.replace("/blob/", "/tree/") : source;
           child.attrSet(attr, new URL(url, base).href);
         }
-        if (image) child.attrSet("loading", "lazy");
+        if (image) {
+          child.attrSet("loading", "lazy");
+          child.attrJoin("class", "report-chart");
+        }
       }
     }
   });
