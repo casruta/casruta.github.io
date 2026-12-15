@@ -8,11 +8,9 @@ export default {
   bio: "Casruta writes essays, op-eds, and data-driven social commentary.",
   social: {
     // NOTE: goodreads/rym are placeholders — replace with real profile URLs.
-    twitter: "https://x.com/CasparKozlowski",
     goodreads: "https://www.goodreads.com/user/show/casruta",
     rym: "https://rateyourmusic.com/~casruta",
   },
-  twitterHandle: "CasparKozlowski",
   email: "",
   // Newsletter signup URL (Buttondown/Substack/etc.). Empty → mailto fallback.
   newsletter: "",

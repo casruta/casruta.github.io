@@ -362,7 +362,13 @@
   }
 
   // ── Init ──────────────────────────────────────────────────────────────────
-  document.addEventListener('DOMContentLoaded', function () {
+  document.addEventListener("DOMContentLoaded", async function () {
+    if (document.querySelector("[data-report-hash]")) {
+      try {
+        const { refreshReport } = await import("./refresh-weather.js");
+        await refreshReport();
+      } catch { /* Keep the published copy when GitHub is unavailable. */ }
+    }
     addHeadingAnchors();
     buildTOC();
     initPostFilter();

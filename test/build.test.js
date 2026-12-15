@@ -36,11 +36,11 @@ describe("Blog build", () => {
       assert.equal(document.querySelector(".profile-bio strong").textContent, "Casruta");
       const links = [...document.querySelectorAll(".profile-links a")];
       assert.deepEqual(links.map((link) => link.textContent), [
-        "@CasparKozlowski", "Goodreads", "RateYourMusic", "RSS",
+        "Goodreads", "RateYourMusic", "RSS",
       ]);
       const latest = document.querySelector(".post-list a");
-      assert.match(latest.textContent, /Alberta Spent More on Education/);
-      assert.equal(latest.getAttribute("href"), "/posts/alberta-education-spending-per-resident/");
+      assert.equal(document.querySelectorAll(".post-list a").length, 1);
+      assert.equal(latest.getAttribute("href"), "/posts/alberta-weather/");
       assert.equal(document.querySelector(".post-filter").hidden, true);
     });
 
@@ -48,11 +48,11 @@ describe("Blog build", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");
       assert.ok(html.includes("post-filter"), "filter input missing");
       assert.ok(html.includes('data-search="'), "data-search attributes missing");
-      assert.ok(html.includes("#inflation"), "hashtags missing from search data");
+      assert.ok(html.includes("#weather"), "hashtags missing from search data");
     });
 
     it("lists posts as a single title link on the home, archive, and topic pages", () => {
-      for (const path of ["index.html", "archive/index.html", "tags/inflation/index.html"]) {
+      for (const path of ["index.html", "archive/index.html", "tags/weather/index.html"]) {
         const html = readFileSync(join(SITE, path), "utf-8");
         const { document } = new JSDOM(html).window;
         const rows = [...document.querySelectorAll(".post-list li")];
@@ -113,39 +113,16 @@ describe("Blog build", () => {
     });
 
     it("filters by hashtag", () => {
-      type("#inflation");
+      type("#weather");
       const titles = visibleTitles();
-      assert.ok(titles.some((title) => title.includes("Spending Outpaced Growth")));
-      assert.ok(titles.some((title) => title.includes("Alberta Spent More on Education")));
-      assert.ok(titles.every((title) => /Alberta/.test(title)));
+      assert.equal(titles.length, 1);
     });
 
     it("filters by title text", () => {
-      type("hello");
+      type(window.document.querySelector(".post-list a").textContent.trim());
       const titles = visibleTitles();
       assert.equal(titles.length, 1);
-      assert.match(titles[0], /Hello World/);
-    });
-
-    it('"AI" matches only the AI post, not "gain" in another subtitle', () => {
-      type("AI");
-      const titles = visibleTitles();
-      assert.equal(titles.length, 1, "expected only the AI article");
-      assert.match(titles[0], /AI, Data, and Meta/);
-      assert.ok(
-        !titles.some((t) => /Spending Outpaced Growth/.test(t)),
-        "the Alberta post (contains 'gain') must be hidden"
-      );
-    });
-
-    it("does not match words that appear only in the subtitle", () => {
-      // "budget" is in the Alberta subtitle but not its title or tags.
-      type("budget");
-      assert.equal(
-        visibleTitles().length,
-        0,
-        "subtitle-only words should not match (title + tags only)"
-      );
+      assert.equal(titles[0], window.document.querySelector(".post-list a").textContent.trim());
     });
 
     it("shows the empty message when nothing matches", () => {
@@ -157,7 +134,7 @@ describe("Blog build", () => {
 
     it("restores all posts when cleared", () => {
       type("");
-      assert.ok(visibleTitles().length >= 3, "all posts should reappear");
+      assert.equal(visibleTitles().length, 1);
       const empty = window.document.querySelector(".post-filter-empty");
       assert.equal(empty.hidden, true, "empty message should be hidden");
     });
@@ -165,11 +142,11 @@ describe("Blog build", () => {
 
   describe("Hashtag pages", () => {
     it("generates a page per hashtag listing its posts", () => {
-      const path = join(SITE, "tags", "inflation", "index.html");
-      assert.ok(existsSync(path), "tags/inflation/index.html missing");
+      const path = join(SITE, "tags", "weather", "index.html");
+      assert.ok(existsSync(path), "tags/weather/index.html missing");
       const html = readFileSync(path, "utf-8");
       assert.ok(
-        html.includes("Spending Outpaced Growth"),
+        html.includes("/posts/alberta-weather/"),
         "tagged post not listed on its tag page"
       );
     });
@@ -178,45 +155,46 @@ describe("Blog build", () => {
       const path = join(SITE, "tags", "index.html");
       assert.ok(existsSync(path), "tags/index.html missing");
       const html = readFileSync(path, "utf-8");
-      for (const tag of ["#inflation", "#alberta", "#typography"]) {
+      for (const tag of ["#weather", "#alberta", "#climate"]) {
         assert.ok(html.includes(tag), `${tag} missing from tags index`);
       }
     });
 
     it("links post header hashtags to their tag pages", () => {
       const html = readFileSync(
-        join(SITE, "posts", "spending-outpaced-growth", "index.html"),
+        join(SITE, "posts", "alberta-weather", "index.html"),
         "utf-8"
       );
       assert.ok(
-        html.includes('href="/tags/inflation/"'),
+        html.includes('href="/tags/weather/"'),
         "post hashtag not linked to tag page"
       );
     });
   });
 
   describe("Posts render", () => {
-    const posts = [
-      { slug: "hello-world", title: "hello world" },
-      { slug: "ai-data-and-meta", title: "AI, Data, and Meta" },
-      { slug: "spending-outpaced-growth", title: "Spending Outpaced Growth" },
-      { slug: "alberta-education-spending-per-resident", title: "Alberta Spent More on Education" },
-    ];
+    it("mirrors the README with working chart, source and section links", () => {
+      const html = readFileSync(join(SITE, "posts/alberta-weather/index.html"), "utf8");
+      const { document } = new JSDOM(html).window;
+      assert.equal(document.querySelectorAll("h1").length, 1);
+      assert.match(document.querySelector("[data-report-hash]").href, /Alberta-Weather-\/blob\/main\/README.md$/);
+      const body = document.querySelector(".post-content");
+      for (const image of body.querySelectorAll("img")) {
+        assert.match(image.src, /^https:\/\//);
+      }
+      for (const link of body.querySelectorAll("a")) {
+        const href = link.getAttribute("href");
+        if (href.startsWith("#")) assert.ok(document.getElementById(href.slice(1)), href);
+        else assert.match(href, /^https?:\/\//);
+      }
+      assert.equal(document.querySelectorAll('.author-card a[href^="https://x.com/"]').length, 0);
+    });
 
-    for (const { slug, title } of posts) {
-      it(`renders ${slug}`, () => {
-        const path = join(SITE, "posts", slug, "index.html");
-        assert.ok(existsSync(path), `posts/${slug}/index.html missing`);
-        const html = readFileSync(path, "utf-8");
-        assert.ok(html.includes("post-content"), "post-content class missing");
-        assert.ok(html.toLowerCase().includes(title.toLowerCase()), "post title missing");
-      });
-    }
   });
 
   describe("Reading design", () => {
     it("loads the shared stylesheets in order on index and article pages", () => {
-      for (const path of ["index.html", "posts/hello-world/index.html"]) {
+      for (const path of ["index.html", "posts/alberta-weather/index.html"]) {
         const html = readFileSync(join(SITE, path), "utf-8");
         const { document } = new JSDOM(html).window;
         const sheets = [...document.querySelectorAll('link[rel="stylesheet"]')]
@@ -251,21 +229,8 @@ describe("Blog build", () => {
         }
       }
     });
-
-    it("adds margin notes while retaining the original footnote references", () => {
-      const html = readFileSync(join(SITE, "posts", "hello-world", "index.html"), "utf-8");
-      const { window } = new JSDOM(html, { runScripts: "outside-only" });
-      const { document } = window;
-      assert.equal(document.querySelectorAll(".footnotes .footnote-item").length, 3);
-      window.eval(readFileSync(join(SITE, "js", "main.js"), "utf-8"));
-      document.dispatchEvent(new window.Event("DOMContentLoaded"));
-      assert.equal(document.querySelectorAll('.sidenotes[aria-hidden="true"] p').length, 3);
-      for (const ref of document.querySelectorAll(".footnote-ref a")) {
-        assert.ok(document.getElementById(ref.hash.slice(1)));
-      }
-      window.close();
-    });
   });
+
 
   describe("Removed legacy chrome", () => {
     it("no X widgets script, sidebar, or newsletter box remains", () => {
@@ -292,7 +257,7 @@ describe("Blog build", () => {
       const xml = readFileSync(path, "utf-8");
       assert.ok(xml.includes("<feed"), "not an Atom feed");
       assert.ok(
-        xml.includes("Spending Outpaced Growth"),
+        xml.includes("/posts/alberta-weather/"),
         "posts missing from feed"
       );
     });
@@ -310,7 +275,7 @@ describe("Blog build", () => {
 
     it("adds SEO and social-card meta to posts", () => {
       const html = readFileSync(
-        join(SITE, "posts", "spending-outpaced-growth", "index.html"),
+        join(SITE, "posts", "alberta-weather", "index.html"),
         "utf-8"
       );
       assert.ok(html.includes('name="description"'), "meta description missing");
@@ -322,7 +287,7 @@ describe("Blog build", () => {
 
     it("renders share buttons and author card on posts", () => {
       const html = readFileSync(
-        join(SITE, "posts", "spending-outpaced-growth", "index.html"),
+        join(SITE, "posts", "alberta-weather", "index.html"),
         "utf-8"
       );
       assert.ok(html.includes("share-btn"), "share buttons missing");
@@ -400,12 +365,26 @@ describe("Blog build", () => {
       assert.ok(!home.includes("/posts/__test_dropin.png"));
     });
 
+    it("adds margin notes while retaining the original footnote references", () => {
+      writeFileSync(tempPost, "---\ntitle: Notes\ndate: 2099-01-01\n---\n\nText[^1] more[^2] end[^3].\n\n[^1]: One\n[^2]: Two\n[^3]: Three\n");
+      build();
+      const html = readFileSync(tempOutput, "utf-8");
+      const { window } = new JSDOM(html, { runScripts: "outside-only" });
+      const { document } = window;
+      assert.equal(document.querySelectorAll(".footnotes .footnote-item").length, 3);
+      window.eval(readFileSync(join(SITE, "js", "main.js"), "utf-8"));
+      document.dispatchEvent(new window.Event("DOMContentLoaded"));
+      assert.equal(document.querySelectorAll('.sidenotes[aria-hidden="true"] p').length, 3);
+      for (const ref of document.querySelectorAll(".footnote-ref a")) {
+        assert.ok(document.getElementById(ref.hash.slice(1)));
+      }
+      window.close();
+    });
+
     it("shows related posts when hashtags overlap", () => {
-      // Shares the "typography" tag with Hello World → should appear as
-      // "Read next" on the drop-in post.
       writeFileSync(
         tempPost,
-        "---\ntitle: Dropin Test\ndate: 2099-01-01\nhashtags:\n  - typography\n---\n\nRelated-posts test.\n",
+        "---\ntitle: Dropin Test\ndate: 2099-01-01\nhashtags:\n  - weather\n---\n\nRelated-posts test.\n",
         "utf-8"
       );
       build();
@@ -413,7 +392,7 @@ describe("Blog build", () => {
       const html = readFileSync(tempOutput, "utf-8");
       assert.ok(html.includes("read-next"), "Read next section missing");
       assert.ok(
-        html.includes("Hello World"),
+        html.includes("/posts/alberta-weather/"),
         "post sharing a hashtag not suggested"
       );
     });

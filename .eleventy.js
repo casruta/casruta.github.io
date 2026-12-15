@@ -30,6 +30,7 @@ export default function (eleventyConfig) {
       "fonts/ibm-plex-mono/files",
   });
   eleventyConfig.addPassthroughCopy("src/js");
+  eleventyConfig.addPassthroughCopy({ "node_modules/markdown-it/dist/markdown-it.min.js": "js/markdown-it.min.js" });
   eleventyConfig.addPassthroughCopy("src/favicon.svg");
   // Masthead portrait — dropped in as src/masthead-icon.png (glob so a
   // missing file doesn't fail the build before it's uploaded)

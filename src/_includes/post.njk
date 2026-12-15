@@ -10,6 +10,9 @@ layout: base.njk
     {% if subtitle %}
       <p class="post-subtitle">{{ subtitle }}</p>
     {% endif %}
+    {% if reportSource %}
+      <p class="post-subtitle"><a href="{{ reportSource }}" data-report-hash="{{ reportHash }}">Alberta Weather README on GitHub</a></p>
+    {% endif %}
     <div class="post-meta">
       <span>By {{ site.author }}</span>
       <span>·</span>
@@ -41,7 +44,6 @@ layout: base.njk
       <p class="author-card-name">{{ site.author }}</p>
       <p class="author-card-bio">{{ site.bio }}</p>
       <p class="author-card-links">
-        <a href="{{ site.social.twitter }}" target="_blank" rel="noopener noreferrer">X</a>
         <a href="{{ site.social.goodreads }}" target="_blank" rel="noopener noreferrer">Goodreads</a>
         <a href="{{ site.social.rym }}" target="_blank" rel="noopener noreferrer">RateYourMusic</a>
         <a href="/feed.xml">RSS</a>

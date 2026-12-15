@@ -50,7 +50,7 @@ export default {
     // Social card image: use the hero or the first image in the article.
     thumbnail: (data) => {
       if (data.image === false) return false;
-      return data.heroImage || firstContentImage(data.page.inputPath);
+      return data.heroImage || data.reportBody?.match(/<img src="([^"]+)"/)?.[1] || firstContentImage(data.page.inputPath);
     },
   },
 };
