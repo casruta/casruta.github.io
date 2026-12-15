@@ -48,3 +48,7 @@ Load the files in that order. Apply `.prose` to long-form content. The typograph
 works with generated or hand-written HTML. Eleventy also copies the self-hosted
 Source Serif 4, Source Sans 3, and IBM Plex Mono font files from Fontsource at
 build time. The post index, archives, and topic pages share a title-only list.
+
+## Protect your own writing
+
+The human-written authorship field also protects the whole post from automatic rewriting. In a mixed post, use the [My words comments](docs/analysis/data-analysis-harness.md#protect-my-words) around your own paragraphs. These comments do not set the public authorship label.

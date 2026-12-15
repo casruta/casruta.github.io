@@ -2,9 +2,20 @@ export const source = "https://github.com/casruta/Alberta-Weather-/blob/main/";
 export const raw = "https://raw.githubusercontent.com/casruta/Alberta-Weather-/main/";
 
 export function renderReport(markdownIt, text) {
+  text = text.replace(/^\s*<!-- my-words-file -->[ \t]*\r?\n\s*/, "");
   const heading = text.match(/^# +(.+)\r?\n/);
   if (!heading || !text.slice(heading[0].length).trim()) throw Error("Incomplete weather README");
   const md = markdownIt({ html: false });
+  // Hide only standalone authorship comments. Keep raw HTML disabled.
+  md.core.ruler.after("inline", "authorship", ({ tokens }) => {
+    for (let i = tokens.length - 3; i >= 0; i--) {
+      if (tokens[i].type === "paragraph_open" && tokens[i + 1].type === "inline" &&
+          /^<!-- \/?my-words -->$/.test(tokens[i + 1].content.trim()) &&
+          tokens[i + 2].type === "paragraph_close") {
+        tokens.splice(i, 3);
+      }
+    }
+  });
   const ids = new Set();
   md.core.ruler.after("inline", "github-links", ({ tokens }) => {
     for (const [i, token] of tokens.entries()) {
