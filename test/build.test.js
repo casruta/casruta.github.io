@@ -1,3 +1,4 @@
+import { reports } from "../scripts/reports.js";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { execSync } from "node:child_process";
@@ -45,21 +46,39 @@ describe("Blog build", () => {
       }
     });
 
-    it("preserves the source links, charts, headings and tables in the French essay", () => {
-      const file = "/posts/alberta-weather/index.html";
-      const en = read(file);
-      const fr = read("/fr" + file);
-      assert.match(fr.querySelector("h1").textContent, /Alberta/);
-      assert.match(fr.querySelector(".read-time").textContent, /min de lecture/);
-      for (const [selector, attr] of [["a", "href"], ["img", "src"], ["h2, h3", "id"]]) {
-        const values = doc => [...doc.querySelector(".post-content").querySelectorAll(selector)]
-          .map(el => el.getAttribute(attr));
-        assert.deepEqual(values(fr), values(en));
-      }
-      assert.equal(fr.querySelectorAll("table").length, en.querySelectorAll("table").length);
-      const feed = new JSDOM(readFileSync(join(SITE, "fr/feed.xml"), "utf8"), {contentType:"text/xml"});
-      assert.equal(feed.window.document.querySelector("entry title").textContent, fr.querySelector("h1").textContent);
-    });
+    for (const [key, report] of Object.entries(reports)) {
+      it("mirrors both editions of " + key + " and keeps the source links", () => {
+        const file = "/posts/" + report.slug + "/index.html";
+        const en = read(file);
+        const fr = read("/fr" + file);
+        assert.equal(en.querySelector("h1").textContent, report.title);
+        assert.equal(fr.querySelector("h1").textContent, report.fr);
+        const source = en.querySelector("[data-report-hash]");
+        assert.equal(source.dataset.reportRepo, report.repo);
+        assert.equal(source.dataset.reportKey, key);
+        assert.equal(source.href, "https://github.com/casruta/" + report.repo + "/blob/main/README.md");
+        assert.equal(JSON.parse(readFileSync(join(SITE, "report-hashes.json")))[key], source.dataset.reportHash);
+        assert.match(fr.querySelector(".read-time").textContent, /min de lecture/);
+        for (const [selector, attr] of [["a", "href"], ["img", "src"], ["h2, h3", "id"]]) {
+          const values = doc => [...doc.querySelector(".post-content").querySelectorAll(selector)]
+            .map(el => el.getAttribute(attr));
+          assert.deepEqual(values(fr), values(en));
+        }
+        for (const a of en.querySelectorAll('.post-content a[href^="#"]')) {
+          assert.ok(en.getElementById(a.hash.slice(1)), a.hash);
+        }
+        assert.ok(en.querySelector(".post-content img"));
+        assert.equal(fr.querySelectorAll("table").length, en.querySelectorAll("table").length);
+        for (const prefix of ["", "/fr"]) {
+          const href = prefix + "/posts/" + report.slug + "/";
+          assert.ok(read(prefix + "/ai-assisted/index.html").querySelector('a[href="' + href + '"]'));
+          assert.ok(!read(prefix + "/human-written/index.html").querySelector('a[href="' + href + '"]'));
+          const feed = new JSDOM(readFileSync(join(SITE, prefix, "feed.xml"), "utf8"), {contentType:"text/xml"});
+          const titles = [...feed.window.document.querySelectorAll("entry title")].map(el => el.textContent);
+          assert.ok(titles.includes(prefix ? report.fr : report.title));
+        }
+      });
+    }
   });
 
   describe("Home page", () => {
@@ -83,9 +102,7 @@ describe("Blog build", () => {
       assert.deepEqual(links.map((link) => link.textContent), [
         "Goodreads", "RateYourMusic", "RSS",
       ]);
-      const latest = document.querySelector(".post-list a");
-      assert.equal(document.querySelectorAll(".post-list a").length, 1);
-      assert.equal(latest.getAttribute("href"), "/posts/alberta-weather/");
+      assert.equal(document.querySelectorAll(".post-list a").length, Object.keys(reports).length);
       assert.equal(document.querySelector(".post-filter").hidden, true);
     });
 
@@ -173,7 +190,7 @@ describe("Blog build", () => {
 
     it("restores all posts when cleared", () => {
       type("");
-      assert.equal(visibleTitles().length, 1);
+      assert.equal(visibleTitles().length, Object.keys(reports).length);
       const empty = window.document.querySelector(".post-filter-empty");
       assert.equal(empty.hidden, true, "empty message should be hidden");
     });

@@ -1,3 +1,6 @@
+import { reports } from "./scripts/reports.js";
+import { writeFileSync } from "node:fs";
+import { join } from "node:path";
 import { buildFrench } from "./scripts/french.js";
 import site from "./src/_data/site.js";
 import markdownIt from "markdown-it";
@@ -16,7 +19,20 @@ export default function (eleventyConfig) {
   eleventyConfig.dataFilterSelectors.add("french");
   eleventyConfig.on("eleventy.after", buildFrench);
   eleventyConfig.addWatchTarget("translations/");
-  eleventyConfig.addPassthroughCopy({ "translations/weather.fr.json": "fr/weather.json" });
+  for (const key of Object.keys(reports)) {
+    eleventyConfig.addPassthroughCopy({ ["translations/" + key + ".fr.json"]: "fr/" + key + ".json" });
+  }
+  eleventyConfig.dataFilterSelectors.add("reportKey");
+  eleventyConfig.dataFilterSelectors.add("reportHash");
+  eleventyConfig.on("eleventy.after", ({ results, dir }) => {
+    const hashes = {};
+    for (const key of Object.keys(reports)) {
+      const result = results.find(page => page.data?.reportKey === key);
+      if (!result) throw Error("Missing article: " + key);
+      hashes[key] = result.data.reportHash;
+    }
+    writeFileSync(join(dir.output, "report-hashes.json"), JSON.stringify(hashes));
+  });
   // Copy CSS and JS to _site without processing
   eleventyConfig.addPassthroughCopy("src/css");
   // Keep Fontsource’s relative URLs intact and serve the OFL notices.

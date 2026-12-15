@@ -16,7 +16,7 @@ Your content here.
 
 - Set `authorship` to `human-written` for independent writing and research, or
   `ai-assisted` if AI helped with either. Omit it to leave the essay unclassified.
-  The Alberta Weather mirror stores this field in `src/posts/alberta-weather.11tydata.js`,
+  The mirrors set this field in `scripts/report-data.js`,
   so updates to the source README preserve the classification.
 - `layout` and `tags` are applied automatically.
 - `date` defaults to the file's first git commit date if omitted.
@@ -53,8 +53,8 @@ build time. The post index, archives, and topic pages share a title-only list.
 
 The language links connect each English page to its equivalent under `/fr/`.
 Eleventy builds both versions and both Atom feeds together. Edit interface
-translations in `translations/ui.fr.json`. The Alberta report uses
-`translations/weather.fr.json`, keyed by the exact original Markdown line.
+translations in `translations/ui.fr.json`. Each mirrored report uses
+`translations/<key>.fr.json`, keyed by the exact original Markdown line.
 Keep link destinations unchanged. When the upstream wording changes, the new
 English text appears with a notice until its translation is added. The browser
 refresh uses the same dictionary as the build.
@@ -62,3 +62,15 @@ refresh uses the same dictionary as the build.
 For another article, its Eleventy data can provide a `french` object with a
 plain-text `title` and rendered HTML `body`. Without that object the French
 page identifies the article as available in English only.
+
+
+## Mirrored research
+
+The four entries in `scripts/reports.js` set the public questions, URLs and source
+repositories. Only the top-level heading is replaced. The body comes from each
+main-branch README. For a reproducible local build set `REPORT_DIR` to a folder
+containing weather.md, police.md, csi.md and education.md. Individual paths such as
+`WEATHER_README` take precedence. Without a local copy the build downloads each file.
+GitHub Actions checks all four hashes every 15 minutes. When a README changes it
+publishes the same snapshots it checked. The browser also checks the current
+article when it opens and retains the static copy if the refresh fails.
