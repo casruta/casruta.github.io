@@ -53,6 +53,12 @@ describe("Blog build", () => {
         const fr = read("/fr" + file);
         assert.equal(en.querySelector("h1").textContent, report.title);
         assert.equal(fr.querySelector("h1").textContent, report.fr);
+        const outline = doc => [...doc.querySelectorAll(".post-content h2")].map(h => h.textContent.trim());
+        assert.deepEqual(outline(en), ["Abstract", "Key findings", "Introduction", "Data sources",
+          "Statistical methods", "Results", "Reproducibility", "Disclosures"]);
+        assert.deepEqual(outline(fr), ["Résumé", "Faits saillants", "Introduction", "Sources de données",
+          "Méthodes statistiques", "Résultats", "Reproductibilité", "Déclarations"]);
+        assert.doesNotMatch(fr.querySelector(".post-content").textContent, /Certains passages récemment modifiés/);
         const source = en.querySelector("[data-report-hash]");
         assert.equal(source.dataset.reportRepo, report.repo);
         assert.equal(source.dataset.reportKey, key);
@@ -229,7 +235,7 @@ describe("Blog build", () => {
       const html = readFileSync(join(SITE, "posts/alberta-weather/index.html"), "utf8");
       const { document } = new JSDOM(html).window;
       assert.equal(document.querySelectorAll("h1").length, 1);
-      assert.match(document.querySelector("[data-report-hash]").href, /Alberta-Weather-\/blob\/main\/README.md$/);
+      assert.match(document.querySelector("[data-report-hash]").href, /AB-WEATHER-CHANGE\/blob\/main\/README.md$/);
       const body = document.querySelector(".post-content");
       for (const image of body.querySelectorAll("img")) {
         assert.match(image.src, /^https:\/\//);

@@ -5,28 +5,28 @@ import { join } from "node:path";
 
 export const reports = {
   weather: {
-    repo: "Alberta-Weather-",
+    repo: "AB-WEATHER-CHANGE",
     slug: "alberta-weather",
     title: "How has Alberta’s climate changed?",
     fr: "Comment le climat de l’Alberta a-t-il changé?",
     hashtags: ["alberta", "climate", "weather"],
   },
   police: {
-    repo: "AB-Police-Spending",
+    repo: "AB-EPS-SPENDING",
     slug: "alberta-police-spending",
     title: "How does police spending relate to violent crime in Edmonton?",
     fr: "Quel est le lien entre les dépenses policières et les crimes violents à Edmonton?",
     hashtags: ["alberta", "crime", "spending"],
   },
   csi: {
-    repo: "CSI-Crime-Severity-Index-",
+    repo: "CRIME-SEVERITY-INDEX",
     slug: "crime-severity-index",
     title: "How has Canada’s Crime Severity Index changed?",
     fr: "Comment l’Indice de gravité de la criminalité a-t-il évolué au Canada?",
     hashtags: ["crime"],
   },
   education: {
-    repo: "AB-Population-Increase-vs-Education-Spending",
+    repo: "AB-EDUCATION-SPENDING",
     slug: "alberta-education-spending",
     title: "Has Alberta’s education spending kept pace with population growth?",
     fr: "Les dépenses en éducation de l’Alberta ont-elles suivi le rythme de la croissance démographique?",
@@ -38,7 +38,10 @@ export function readReport(key) {
   const path = process.env[key.toUpperCase() + "_README"];
   if (path) return readFileSync(path, "utf8");
   if (process.env.REPORT_DIR) return readFileSync(join(process.env.REPORT_DIR, key + ".md"), "utf8");
-  const url = "https://raw.githubusercontent.com/casruta/" + reports[key].repo + "/main/README.md";
+  // Fetch a fresh snapshot when several source reports land in one release.
+  const run = process.env.GITHUB_RUN_ID;
+  const suffix = run ? "?run=" + encodeURIComponent(run) : "";
+  const url = "https://raw.githubusercontent.com/casruta/" + reports[key].repo + "/main/README.md" + suffix;
   return execFileSync("curl", ["-fsSL", "--retry", "3", "--max-time", "30", url], { encoding: "utf8" });
 }
 

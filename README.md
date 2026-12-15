@@ -64,6 +64,10 @@ plain-text `title` and rendered HTML `body`. Without that object the French
 page identifies the article as available in English only.
 
 
+## Report structure
+
+The English research README supplies the article and its section order. Follow the [report standard](docs/analysis/PLAIN_LANGUAGE.md#data-report-structure). Translate each changed line and check both outlines with `npm test`. Keep the public slug when a repository changes its name.
+
 ## Mirrored research
 
 The four entries in `scripts/reports.js` set the public questions, URLs and source
