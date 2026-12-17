@@ -67,6 +67,15 @@ describe("Blog build", () => {
           assert.ok(text.replaceAll("\u00a0", " ").includes(term), term);
         }
         assert.doesNotMatch(text, /\$|net benefit|bénéfice net/i);
+        const flow = edition.querySelector("#introduction").previousElementSibling;
+        assert.ok(flow.matches("figure.approval-flow"));
+        assert.equal(flow.querySelectorAll("li").length, 5);
+        assert.match(flow.querySelector("figcaption").textContent, edition === doc ? /get approved/ : /approuvé/);
+        for (const link of flow.querySelectorAll("a")) {
+          assert.ok(edition.querySelector(link.hash + " > strong").textContent.includes(link.textContent));
+        }
+        assert.match(flow.textContent, /Northern Gateway/);
+        assert.match(flow.textContent, /Trans Mountain/);
         const stages = edition.querySelector("#introduction ~ table");
         const rows = [...stages.tBodies[0].rows];
         assert.deepEqual(rows.map(row => parseInt(row.cells[0].textContent, 10)), [6, 3, 3, 1, 1]);

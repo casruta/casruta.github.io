@@ -1,3 +1,5 @@
+import { markProjectCases, projectApproval } from "./project-approval.js";
+
 export function renderReport(markdownIt, text, repo, translations, directory = "") {
   const source = "https://github.com/casruta/" + repo + "/blob/main/" + directory;
   const raw = "https://raw.githubusercontent.com/casruta/" + repo + "/main/" + directory;
@@ -16,6 +18,7 @@ export function renderReport(markdownIt, text, repo, translations, directory = "
   const md = markdownIt({ html: false });
   const ids = new Set();
   md.core.ruler.after("inline", "github-links", ({ tokens }) => {
+    if (directory === "reports/projects/") markProjectCases(tokens, !!translations);
     for (const [i, token] of tokens.entries()) {
       if (token.type === "heading_open") {
         const slug = (headings.shift() || tokens[i+1].content).toLowerCase().trim()
@@ -45,6 +48,9 @@ export function renderReport(markdownIt, text, repo, translations, directory = "
   let body = md.render(text.slice(heading[0].length))
     .replace(/<p>&lt;details&gt;\s*&lt;summary&gt;([^<>]+)&lt;\/summary&gt;<\/p>/g, "<details><summary>$1</summary>")
     .replace(/<p>&lt;\/details&gt;<\/p>/g, "</details>");
+  if (directory === "reports/projects/") {
+    body = body.replace('<h2 id="introduction">', () => projectApproval(!!translations) + '<h2 id="introduction">');
+  }
   if (pending) body = "<p><em>Certains passages récemment modifiés sont encore en anglais.</em></p>" + body;
   return body;
 }
