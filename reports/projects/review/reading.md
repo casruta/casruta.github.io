@@ -28,3 +28,24 @@ The English readability scan flagged names and abbreviations, plus the long sent
 Of the 14 proposals that stopped, three lost existing approvals, six were refused during review and five were withdrawn or abandoned by their developers. At Northern Gateway, the court overturned approval and federal Cabinet then directed the National Energy Board to dismiss the application.
 
 A separate AI reader compared both language editions with the decisions for all nine cases. The revised table identifies the joint panel’s role as the Alberta Energy Regulator and specifies that federal ministers declined the Nunavut proposals at the time. The case histories cover subsequent decisions.
+
+## Attribution review, 17 December 2026
+
+The draft used “a group” twice in the paragraph above the responsibility table. The scan raised ten questions in the English article. I checked the revised English and French text against the case records. The English draft went from 3,702 to 3,937 whitespace-separated words including table and Markdown markers, excluding link destinations.
+
+An independent AI reader first read the openings alone and reported the following.
+
+> Of 17 selected Canadian disputes, 14 proposals stopped, but the clearest links between opposition and the outcome were two appeals and a vote. Indigenous bodies won relief or influenced nine of 12 decisions linked to objections, which doesn’t establish that they stopped nine projects or show how often opposition succeeds across Canada.
+
+The reader then identified the naturalists’ appeal, the Clyde River applicants’ appeal and Ontario Power Generation’s promise to honour the vote. The reader flagged lines 19 and 113 because the openings omitted Trans Mountain’s second approval and assigned the ruling to the applicants. On rereading the corrected version, the reader identified Trans Mountain as the project that regained approval and opened in 2024.
+
+| Passage | Record checked | Resolution |
+| --- | --- | --- |
+| Abstract and Énergie Saguenay | C007, C015, C024, C025, C029, R007 and R009 | Name Équiterre and Local 144, preserve the union’s conditions and make clear that neither government singled out a submission. |
+| Energy East, including the findings and counting method | D241, D242, D244, D247, D250, D292, D267 and D268 | Identify the parties to the motions. The new panel kept the application open. The companies explained their withdrawal separately. |
+| Responsibility for the 14 outcomes | C340, C345, A201, A212, A214, C226, C228 and C229 | Name the appellants, tribunal, court, voting Nation and utility in the paragraph itself. |
+| Northern Gateway, Trans Mountain and Keystone XL | A081, A083, A147, A163, A306, D127 and the linked presidential permit decision | Distinguish a court order from Cabinet’s direction, the Board’s dismissal, a second approval or a developer’s later termination. The 2018 injunction was lifted in 2019. |
+| Mary River and Coldwater | B188–B190, A196, A197 and L020 | Name the Inuit organizations cited by ministers. Separate the Band’s route preference from its position on the expansion. |
+| Disclosures | Selection of the 17 cases in the outcomes table | These disputed cases cannot establish a national frequency. |
+
+A second independent AI reviewer verified both editions against the supporting records. The reviewer confirmed the corrections for Trans Mountain, Northern Gateway, Keystone XL and the conditions on Local 144’s support. Both attribution scans passed. I checked the responsibility section at 375 and 1,280 pixels. Both editions retained all 14 rows and fit the screen. The source reader now quotes the revised Coldwater link label. The source destinations, underlying records and chart are unchanged.

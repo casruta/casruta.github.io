@@ -136,7 +136,23 @@ describe("Blog build", () => {
             "Tribunal de l’environnement de l’Ontario", "Cour suprême du Canada", "Cour d’appel fédérale", "Office national de l’énergie"]) {
           assert.ok(stages.textContent.includes(authority), authority);
         }
+        const attribution = edition.querySelector("#responsibility-for-the-14-outcomes + p");
+        const namesInContext = attribution.textContent.replaceAll("\u00a0", " ");
+        for (const actor of ["Prince Edward County Field Naturalists", "Clyde River",
+          "Nammautaq Hunters & Trappers Organization", "Jerry Natanine", "Ontario Power Generation",
+          ...(edition === doc
+            ? ["Environmental Review Tribunal", "Supreme Court of Canada", "Saugeen Ojibway Nation"]
+            : ["Tribunal de l’environnement de l’Ontario", "Cour suprême du Canada", "Nation ojibwée de Saugeen"])]) {
+          assert.ok(namesInContext.includes(actor), actor);
+        }
         const summary = edition.querySelector("#responsibility-for-the-14-outcomes + p + table");
+        const hearing = [...summary.tBodies[0].rows].find(row =>
+          row.cells[0].textContent.trim() === (edition === doc ? "Energy East" : "Énergie Est"));
+        for (const party of ["Stratégies Énergétiques", "Association québécoise de lutte contre la pollution atmosphérique",
+          "Transition Initiative Kenora", "TransCanada PipeLines Limited",
+          edition === doc ? "Energy East Pipeline Ltd." : "Oléoduc Énergie Est Ltée"]) {
+          assert.ok(hearing.cells[1].textContent.replaceAll("\u00a0", " ").includes(party), party);
+        }
         const listed = [...summary.tBodies[0].rows].map(row => row.cells[0].textContent.trim());
         assert.deepEqual(listed.sort(), names.flat().sort());
         for (const link of edition.querySelectorAll('.post-content a[href^="#"]')) {

@@ -192,7 +192,7 @@ Cabinet describes the overlapping shipping review and renewed consultation befor
 
 The regulator explains how Coldwater’s preference and risks to drinking water affected its choice of route.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#support-and-opposition) · [regulator chose the western route](<https://publications.gc.ca/collections/collection_2022/rec-cer/NE22-1-2021-2-eng.pdf#page=7>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#support-and-opposition) · [chose the western route](<https://publications.gc.ca/collections/collection_2022/rec-cer/NE22-1-2021-2-eng.pdf#page=7>)
 
 **A196** · Opening decision summary, balance of burdens and benefits, groundwater and preference, see also section 4.6.1 (PDF p. 7)
 
