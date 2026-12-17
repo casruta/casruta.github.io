@@ -11,6 +11,7 @@ We examined 27 Canadian project files from 4 November 2015 to 16 December 2026 a
 - In Alberta, the median wait for a ruling was 188 days longer when the regulator recorded an organized objection. Among files with a hearing notice, the gap fell to 10.5 days. Neither gap measures how much time objections added.
 - Eight of 17 selected project files contained both Indigenous objections and Indigenous support for at least one part of the proposal. Different groups could take different positions.
 - At an 8% discount rate, Northern Gateway’s sponsor projected a net benefit to Canada of $23.5 billion in 2012 dollars. Removing the assumed increase in oil prices turned that forecast into a net cost of $209 million at the same discount rate.
+- [Bill C-39](#bill-c-39) could shorten some federal reviews. At Trans Mountain, work on two issues overlapped, so finishing one sooner might have saved no time overall.
 
 ## Introduction
 
@@ -83,6 +84,16 @@ At Kincardine, Ontario Power Generation had agreed to respect the Saugeen Ojibwa
 The [sponsor’s 2012 study](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/832978#page=88) used an 8% discount rate to express future benefits and costs in 2012 Canadian dollars. The $23.742 billion difference between the first and last rows includes gains to producers and governments, less higher costs for refiners. At a 5% discount rate, even the case without a price increase showed a positive benefit of $1.632 billion. [Alternative assumptions](data/gateway.csv)
 
 The amount Enbridge recorded after cancellation answered a different question. After the court overturned approval and [Cabinet directed rejection](https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html), [Enbridge reduced the value of its investment](https://www.sec.gov/Archives/edgar/data/895728/000110465917010184/a16-23211_1ex99d6.htm) by $373 million before tax, allowing for recoveries from potential shippers. That accounting loss cannot establish which oil price forecast would have come true.
+
+### Bill C-39
+
+**A faster federal review would bring a project into service sooner only if that review held up the work.** The Carney government’s [Bill C-39, the *Building Canada Strong Act*](https://www.parl.ca/legisinfo/en/bill/45-1/c-39), received royal assent on 16 December 2026. Its federal pipeline provisions address a different process from the Alberta wind and solar rulings. The 188-day gap in Alberta gives us no estimate of how much time the law could save.
+
+The [text passed by the House](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-39/third-reading) sets deadlines for the regulator’s report on a new pipeline application. The deadline depends on the length of new right of way the pipeline requires. The minister can extend it by up to 90 days when necessary to meet the Crown’s duty to consult Indigenous peoples. [Timing rules and French text](methods.md#bill-c-39)
+
+Trans Mountain illustrates why the distinction matters. After the 2018 judgment, the National Energy Board spent 155 days reconsidering the effects of marine shipping. The federal government [reopened consultation with Indigenous groups](https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html) while that work was underway. Cabinet later extended its decision deadline to 18 June 2019 to allow more time for consultation. Even if the Board had finished a month earlier, Cabinet could still have needed until June 2019 to decide.
+
+At Kincardine, a shorter review would still have left Ontario Power Generation’s commitment to respect the Nation’s vote in place.
 
 ## Disclosures
 

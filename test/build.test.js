@@ -60,7 +60,15 @@ describe("Blog build", () => {
         assert.ok(files.includes(expected), expected);
       }
       for (const file of [...files, ...charts.map(img => img.src.slice(raw.length))]) {
-        assert.ok(existsSync(join(ROOT, "reports/projects", file)), file);
+        const [path, anchor] = file.split("#");
+        const target = join(ROOT, "reports/projects", path);
+        assert.ok(existsSync(target), file);
+        if (anchor) {
+          const headings = readFileSync(target, "utf8").split("\n")
+            .filter(line => /^#+ /.test(line))
+            .map(line => line.replace(/^#+ /, "").toLowerCase().replaceAll(" ", "-"));
+          assert.ok(headings.includes(anchor), file);
+        }
       }
 
       const fetch = t.mock.method(globalThis, "fetch", async () => new Response(
