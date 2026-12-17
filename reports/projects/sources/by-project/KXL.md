@@ -10,7 +10,7 @@ Crews had installed about 150 km of pipe in Canada by the end of 2020. President
 
 The court halted work pending additional environmental analysis, including oil market and spill risks.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [won a US court order halting work](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf#page=54>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [won a US court order halting work](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf#page=54>)
 
 **D121** · Doc. 218, pp. 1–2 and 51, Claim 1, economics, cumulative emissions, cultural resources and spill analysis
 
@@ -40,7 +40,7 @@ The court halted work pending additional environmental analysis, including oil m
 
 The appeals court dissolved the injunction after the original permit dispute became moot.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [lift that order](<https://climatecasechart.com/wp-content/uploads/case-documents/2019/20190606_docket-18-36068_order.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [lift that order](<https://climatecasechart.com/wp-content/uploads/case-documents/2019/20190606_docket-18-36068_order.pdf>)
 
 **D127** · Docket 18-36068, consolidated order, p. 4, dismissal for mootness, directions on judgments and injunctions
 
@@ -61,7 +61,7 @@ The appeals court dissolved the injunction after the original permit dispute bec
 
 TC Energy describes an 830,000 barrel per day pipeline from Alberta to Nebraska.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [1,947 km pipeline from Hardisty, Alberta, to Steele City, Nebraska](<https://www.tcenergy.com/announcements/2020/2020-03-31tc-energy-to-build-keystone-xl-pipeline/>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [1,947 km pipeline from Hardisty, Alberta, to Steele City, Nebraska](<https://www.tcenergy.com/announcements/2020/2020-03-31tc-energy-to-build-keystone-xl-pipeline/>)
 
 **D141** · Third paragraph, Hardisty to Steele City, expected in-service year and capacity
 
@@ -77,7 +77,7 @@ TC Energy describes an 830,000 barrel per day pipeline from Alberta to Nebraska.
 
 President Biden revoked the border permit on 20 January 2021.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [revoked the border permit](<https://www.govinfo.gov/content/pkg/FR-2021-01-25/pdf/2021-01765.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [revoked the border permit](<https://www.govinfo.gov/content/pkg/FR-2021-01-25/pdf/2021-01765.pdf>)
 
 **D153** · 86 FR 7041, Executive Order 13990, s. 6(a), January 20 revocation
 
@@ -102,7 +102,7 @@ President Biden revoked the border permit on 20 January 2021.
 
 The Canadian regulator reports that crews had already installed about 150 km of pipe.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [installed about 150 km of pipe in Canada](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [installed about 150 km of pipe in Canada](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>)
 
 **D158** · Canadian construction status at end of 2020, last project paragraph
 
@@ -118,7 +118,7 @@ The Canadian regulator reports that crews had already installed about 150 km of 
 
 TC Energy announced termination after consulting its partner, the Government of Alberta.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [terminated the project in June](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [terminated the project in June](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>)
 
 **D157** · Opening two paragraphs, consultation, termination and prior suspension
 

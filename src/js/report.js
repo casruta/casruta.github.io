@@ -54,7 +54,9 @@ export function renderReport(markdownIt, text, repo, translations, directory = "
       ? '<nav class="research-mobile" aria-label="Documents de recherche"><a href="data/">Données</a><a href="sources/">Sources</a></nav>'
       : '<nav class="research-mobile" aria-label="Research material"><a href="data/">Data</a><a href="sources/">Sources</a></nav>';
     body = body.replace('<h2 id="data-sources">', tools + '<h2 id="data-sources">');
-    // Keep existing bookmarks to the personal opening and the nine-case section working.
+    // Preserve bookmarks when the introduction and results headings change.
+    body = body.replace('<h3 id="three-withdrawals-and-two-cancellations">',
+      '$&<span id="five-developer-withdrawals"></span>');
     body = body.replace('<h2 id="introduction">', () =>
       projectApproval(!!translations) + '<h2 id="introduction"><span id="abstract"></span>');
     body = body.replace('<h3 id="two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals">',

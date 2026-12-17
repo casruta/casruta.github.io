@@ -10,7 +10,7 @@ The utility gave notice on 20 February that it would end its agreement with Kinc
 
 The review panel records Ontario Power Generation’s promise to obtain Saugeen Ojibway Nation consent.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [200,000 cubic metres of low- and intermediate-level radioactive waste](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=11>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [200,000 cubic metres of low- and intermediate-level radioactive waste](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=11>)
 
 **C208** · p. 302, August 2013 letter reported by the Nation and request in closing remarks (PDF p. 326)
 
@@ -33,7 +33,7 @@ The review panel records Ontario Power Generation’s promise to obtain Saugeen 
 
 The councils report 1,058 votes against the repository and 170 in favour.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [1,058 against the proposed site and 170 in favour](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Press-Release-Vote_Page_1-791x1024.jpg>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [1,058 against the proposed site and 170 in favour](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Press-Release-Vote_Page_1-791x1024.jpg>)
 
 **C224** · Release p. 1, opening definition of the two constituent First Nations
 
@@ -60,7 +60,7 @@ The councils report 1,058 votes against the repository and 170 in favour.
 
 The utility records the minister’s decision to terminate assessment at its request.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [ended the environmental assessment](<https://www.opg.com/documents/2020-annual-report/#page=45>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [ended the environmental assessment](<https://www.opg.com/documents/2020-annual-report/#page=45>)
 
 **C231** · MD&A, p. 43, Deep Geologic Repository for Low and Intermediate Level Waste, first paragraph, June 2020 (PDF p. 45)
 
@@ -85,7 +85,7 @@ The utility records the minister’s decision to terminate assessment at its req
 
 The municipal accounts connect the community vote to notice ending the host agreement.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [gave notice on 20 February](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [gave notice on 20 February](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
 
 **C228** · Note 19(a), p. 23, result and effect of the community vote (PDF p. 28)
 

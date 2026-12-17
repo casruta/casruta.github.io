@@ -145,12 +145,35 @@ def check_forecasts():
     assert values["No higher oil price", "5%"] == 1632
 
 
+def check_meaning(root, english):
+    from check_semantics import verify
+
+    translations = json.loads((root.parents[1] / "translations/projects.fr.json").read_text(encoding="utf8"))
+    french = "\n".join(translations[line] if line else "" for line in english.split("\n"))
+    drafts = {"en": english, "fr": french}
+    outcomes = indexed("outcomes", "project_id")
+    objections = {row["project_id"] for row in rows("actions")
+                  if row["stance"] in {"opposition", "objection"}}
+    assert objections == outcomes.keys(), "Check which projects drew objections"
+    stopped = sum(row["outcome"].endswith(" stopped") for row in outcomes.values())
+    for lang, projects, proposals in [
+        ("en", r"(?:Canadian )?(?:development )?projects", "proposals"),
+        ("fr", "projets", "propositions"),
+    ]:
+        finding = next(line for line in drafts[lang].splitlines() if line.startswith("- "))
+        assert re.findall(rf"\b(\d+)\s+{projects}\b", finding) == [str(len(outcomes))], lang
+        assert re.findall(rf"\b(\d+)\s+{proposals}\b", finding) == [str(stopped)], lang
+    verify(drafts, root / "review/lexicon.json", root / "sources/passages.csv",
+           root / "review/semantic-review.json")
+
+
 def check_publication():
     root = DATA.parent
     sys.path.insert(0, str(root.parents[1] / "docs/analysis/tools"))
     from check_editorial import check_editorial
     from check_structure import validate
 
+    check_meaning(root, (root / "README.md").read_text(encoding="utf8"))
     record = json.loads((root / "review.json").read_text(encoding="utf8"))
     for path, expected in record["reviewed_files"].items():
         assert hashlib.sha256((root / path).read_bytes()).hexdigest() == expected, path

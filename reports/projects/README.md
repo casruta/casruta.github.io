@@ -2,8 +2,8 @@
 
 ## Key findings
 
-- **Governments, regulators, courts, a tribunal and developers stopped 14 proposals across 17 disputes.** The Trans Mountain expansion and Coastal GasLink entered service. Northern Pulp closed its mill.
-- **Two appeals and one vote made the clearest difference.** The appeals stopped the Ostrander Point wind farm and the Clyde River survey. Ontario Power Generation withdrew its Kincardine proposal after the Saugeen Ojibway Nation voted against it.
+- **I examined 17 Canadian development projects that drew objections. Governments, regulators, courts, a tribunal and developers stopped 14 proposals.** The Trans Mountain expansion and Coastal GasLink entered service. Northern Pulp closed its mill.
+- **Two appeals and one vote had the clearest effect.** Ontario’s Environmental Review Tribunal revoked the Ostrander Point wind farm approval. The Supreme Court of Canada cancelled the Clyde River survey permit. Ontario Power Generation withdrew its Kincardine proposal as promised after the Saugeen Ojibway Nation voted against the site.
 - **[Bill C-39](#bill-c-39) sets deadlines for federal pipeline reviews.** Ottawa still has a duty to consult Indigenous peoples.
 
 ## Introduction
@@ -12,33 +12,33 @@
 
 I had a vague impression that environmental concerns often stalled projects. I pictured environmentalists working alongside Indigenous communities to press governments to reject proposals. That got me thinking, “Should the interests of the many outweigh the interests of the few?”
 
-**I examined 17 Canadian development disputes to find out who actually stopped projects and how.** I picked cases that drew objections and focused on decisions from November 2015 to December 2026. I compared what opponents asked for with what ministers, regulators, judges and developers decided. Then I checked how far each project got. These cases can’t tell me how often objections stop projects nationwide or how many Canadians supported either side.
+**I wanted to know which objections influenced a decision and who actually stopped a proposal.** For each of the 17 projects, I compared what opponents asked for with what ministers, regulators, judges and developers decided from November 2015 to December 2026. I checked which proposals won approval, where crews started construction and which facilities went into operation. These 17 projects can’t tell me how often objections stop development across Canada or how many Canadians supported either side.
 
 **The Ostrander Point wind farm and the Trans Mountain expansion both lost approval, but only Trans Mountain regained it.** The Prince Edward County Field Naturalists won their appeal against the Ostrander Point wind farm, and Ontario’s Environmental Review Tribunal revoked its approval. In the Trans Mountain case, the Federal Court of Appeal overturned the first approval after challenges by Tsleil-Waututh Nation and other applicants. Ottawa reviewed tanker traffic, resumed consultation and approved the expansion again. The expanded pipeline opened in 2024.
 
-**A proposal is the specific work a developer asked permission to do at a site or along a route.** At Mary River, the Mittimatalik Hunters and Trappers Organization opposed the proposed route of a new railway to carry iron ore. Federal ministers rejected the expansion. The existing mine kept operating. The capacities below describe what each design could handle at full scale.
+**A proposal is the specific work a developer asked permission to do at a site or along a route.** At Mary River, for example, Baffinland wanted to add a railway and a second dock to an iron ore mine. The Mittimatalik Hunters and Trappers Organization opposed the new railway and its route. Federal ministers rejected the expansion. The existing mine kept operating. The capacities below describe what each design could handle at full scale.
 
-**The point at which a plan stopped matters.** A review panel can recommend a decision to ministers. Some regulators can issue or refuse permits themselves. Even with approval, a developer may still need financing and other permits before crews start work. Keystone XL had pipe in the ground when it lost a US permit.
+**Governments and regulators refused six of the 14 proposals that ended. Two courts and a tribunal overturned three approvals. Developers withdrew or abandoned the other five proposals.** The table covers only proposals that ended, so it excludes the reversal of Trans Mountain’s first approval and the closure of Northern Pulp’s operating mill.
 
-| Stage and outcome | Proposals |
+| Stage and outcome | Who stopped each proposal |
 | --- | --- |
-| **6 refused at review.** Five mine plans and one gas terminal. | **British Columbia ministers** refused Ajax and Morrison. A joint panel acting as the **Alberta Energy Regulator** denied the Grassy Mountain mine applications. **Federal ministers** declined to approve Kiggavik and the Mary River expansion at the time. **Quebec’s cabinet** refused Énergie Saguenay. |
-| **3 lost approval.** Opponents successfully challenged an existing approval in each case. | **Ontario’s Environmental Review Tribunal** revoked approval for the Ostrander Point wind farm. **The Supreme Court of Canada** cancelled the Clyde River survey permit. **The Federal Court of Appeal** overturned Northern Gateway’s approval. **Federal Cabinet** then directed the **National Energy Board** to dismiss the pipeline application. |
-| **3 withdrawn during review.** The developers withdrew before a federal decision. | Kincardine waste repository, Energy East pipeline, Frontier oil sands mine |
-| **1 abandoned after approval.** The partners decided against building the terminal despite federal permission. | Pacific NorthWest LNG |
-| **1 partly built.** TC Energy ended the project after President Joe Biden revoked the border permit. | Keystone XL pipeline |
+| **6 refusals during review.** The proposals covered five mining projects and one gas terminal. | **British Columbia ministers** refused Ajax and Morrison. A joint panel acting as the **Alberta Energy Regulator** denied the Grassy Mountain mine applications. **Federal ministers** declined to approve Kiggavik and the Mary River expansion at the time. **Quebec’s cabinet** refused Énergie Saguenay. |
+| **3 overturned approvals.** None of the three proposals regained approval. | **Ontario’s Environmental Review Tribunal** revoked approval for the Ostrander Point wind farm. **The Supreme Court of Canada** cancelled the Clyde River survey permit. **The Federal Court of Appeal** overturned Northern Gateway’s approval. **Federal Cabinet** then directed the **National Energy Board** to dismiss the pipeline application. |
+| **3 withdrawals during review.** Developers withdrew their proposals before Ottawa ruled on them. | **Ontario Power Generation** withdrew its Kincardine waste repository proposal. **Energy East Pipeline Ltd. and TransCanada PipeLines Limited** withdrew their Energy East pipeline applications. **Teck** withdrew its Frontier oil sands mine proposal. |
+| **1 cancellation before construction.** Ottawa had approved the terminal. | **PETRONAS and its partners** decided against building Pacific NorthWest LNG. |
+| **1 cancellation during construction.** Crews had already installed about 150 km of pipe in Canada. | **TC Energy** ended Keystone XL after President Joe Biden revoked the border permit. |
 
-I traced [who stopped each proposal](#responsibility-for-the-14-outcomes) through [three overturned approvals](#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals), [six refusals](#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) and [three withdrawals and two cancellations](#five-developer-withdrawals). I also checked what happened to [two pipelines and a mill](#two-pipelines-and-a-mill).
+I traced [who stopped each proposal](#responsibility-for-the-14-outcomes) through [three overturned approvals](#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals), [six refusals](#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) and [three withdrawals and two cancellations](#three-withdrawals-and-two-cancellations). The other three projects involved [two pipelines and an operating mill](#two-pipelines-and-a-mill).
 
 ## Data sources
 
-I traced [210 actions](data/actions.csv) across [17 selected disputes](data/outcomes.csv). I compared what groups asked for in hearings, court filings and public statements with the reasons judges, regulators and developers gave for their decisions. The [source index](data/sources.csv) lists the documents and relevant passages.
+I traced [210 actions](data/actions.csv) by Indigenous participants, environmental groups and labour organizations across the [17 projects](data/outcomes.csv). I compared what they asked for in hearings, court filings and public statements with the reasons judges, regulators and developers gave for their decisions. The [source index](data/sources.csv) lists the documents and relevant passages.
 
-[Guide to the files](guide.md) · [Wider research brief](brief.pdf) · [Sources and calculations](methods.md)
+[Guide to the project records](guide.md) · [Wider research brief](brief.pdf) · [Sources and calculations](methods.md)
 
 ## Statistical methods
 
-**I counted each project once, regardless of how many decisions it involved.** I counted a request as successful if the decision maker granted it or expressly relied on evidence from the party making the request. I then checked whether that decision ended the project. For example, the National Energy Board restarted the Energy East review and kept the application open.
+**I counted each project once in the tally of outcomes.** I counted decisions separately because an objection can change a review without stopping a proposal. For Energy East, the panel members stepped down and the National Energy Board restarted the review. The applications stayed open until the developers withdrew them.
 
 ## Results
 
@@ -52,13 +52,13 @@ The naturalists challenged the permit and filed expert evidence on the risks to 
 
 The Hamlet of Clyde River, the Nammautaq Hunters & Trappers Organization and Jerry Natanine [appealed to the Supreme Court of Canada](https://www.scc-csc.ca/cases-dossiers/search-recherche/36692/). They argued that Canada had failed to consult Inuit adequately about the effects on their treaty rights to hunt and fish. On 26 July 2017, the Court agreed and [cancelled the survey authorization](https://publications.gc.ca/collections/collection_2018/csc-scc/JU1-1-2017-1-4.pdf#page=286). It had never authorized drilling.
 
-**The Federal Court of Appeal overturned Northern Gateway’s approval after a challenge by Gitxaala Nation, Haisla Nation, Gitga’at First Nation and other applicants. Federal Cabinet then rejected the project.** Enbridge planned [two pipelines](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/619887#page=13) between Bruderheim, Alberta, and a tanker terminal near Kitimat, British Columbia. One would carry 525,000 barrels of oil a day west for export. The other would bring 193,000 barrels a day of condensate, a light liquid used to dilute heavy oil, back east.
+**The Federal Court of Appeal overturned Northern Gateway’s approval after a challenge by Gitxaala Nation, Haisla Nation, Gitga’at First Nation and other applicants. Federal Cabinet then directed the National Energy Board to reject the application.** Enbridge planned [two pipelines](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/619887#page=13) between Bruderheim, Alberta, and a tanker terminal near Kitimat, British Columbia. One would carry 525,000 barrels of oil a day west for export. The other would bring 193,000 barrels a day of condensate, a light liquid used to dilute heavy oil, back east.
 
 Gitxaala Nation, Haisla Nation and Gitga’at First Nation challenged the approval alongside Unifor, Raincoast Conservation Foundation, Living Oceans Society and others. In June 2016, the Federal Court of Appeal [overturned the approval](https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf) because Canada had failed to consult Indigenous peoples adequately. Cabinet could have reopened consultation. It [directed rejection](https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html) instead, citing wildlife and tanker risks. The National Energy Board [dismissed the application](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529) on 6 December 2016.
 
 ### Ministers, Quebec’s cabinet and the Alberta Energy Regulator refused six proposals
 
-**The Stk’emlúpsemc te Secwépemc Nation’s own assessment helped persuade British Columbia to refuse Ajax.** KGHM Ajax proposed a [1,700-hectare open-pit copper and gold mine](https://news.gov.bc.ca/releases/2017ENV0072-002055) about 10 km southwest of Kamloops.
+**British Columbia cited the Stk’emlúpsemc te Secwépemc Nation’s assessment among its reasons for refusing Ajax.** KGHM Ajax proposed a [1,700-hectare open-pit copper and gold mine](https://news.gov.bc.ca/releases/2017ENV0072-002055) about 10 km southwest of Kamloops.
 
 The Nation assessed the impact on Pípsell and [withheld consent](https://projects.eao.gov.bc.ca/api/document/5a32ce707ac1060019ca0cf6/fetch). In December 2017, provincial ministers George Heyman and Michelle Mungall cited that assessment, cultural harm and other risks when they [refused the environmental assessment certificate](https://projects.eao.gov.bc.ca/api/document/5a32ceeb7ac1060019ca0d3c/fetch). [Ottawa also rejected the mine](https://www.canada.ca/en/natural-resources-canada/news/2018/06/government-of-canada-announces-decision-on-ajax-mine-project.html) in June 2018.
 
@@ -82,9 +82,9 @@ The Mittimatalik Hunters and Trappers Organization [opposed the railway and its 
 
 [Équiterre](https://voute.bape.gouv.qc.ca/dl/?id=00000175132) and the [faculty union at the Université du Québec à Montréal](https://voute.bape.gouv.qc.ca/dl/?id=00000175106) filed objections. [The Innu councils of Essipit, Mashteuiatsh and Pessamit](https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf) publicly opposed the project and wrote jointly to the province. [Local 144 of the pipe trades union](https://voute.bape.gouv.qc.ca/dl/?id=00000196918) backed construction. [Quebec’s cabinet refused authorization](https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf) in July 2021, citing climate impacts and risks to belugas among other concerns. [Ottawa followed](https://www.canada.ca/en/impact-assessment-agency/news/2022/02/government-of-canada-releases-the-final-decision-on-the-energie-saguenay-project.html) in February 2022. Neither government singled out one submission as decisive.
 
-### Five developer withdrawals
+### Three withdrawals and two cancellations
 
-**At Kincardine, Ontario Power Generation withdrew its proposal because members of the Saugeen Ojibway Nation voted against the site.** In the other four cases, the developers cited other reasons for ending their projects.
+**At Kincardine, Ontario Power Generation withdrew its proposal because members of the Saugeen Ojibway Nation voted against the site.** For the other four projects, the developers cited uncertainty about the review, the loss of a permit, policy concerns or market conditions.
 
 **The Kincardine vote concerned the proposed location of an underground nuclear waste repository.** Ontario Power Generation wanted to bury [200,000 cubic metres of low- and intermediate-level radioactive waste](https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=11) at the Bruce nuclear site in Ontario.
 
@@ -98,11 +98,11 @@ Stratégies Énergétiques and the Association québécoise de lutte contre la p
 
 The network, North Coast Rivers Alliance and others [won a US court order halting work](https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf#page=54) in 2018. A replacement permit led a court to [lift that order](https://climatecasechart.com/wp-content/uploads/case-documents/2019/20190606_docket-18-36068_order.pdf) in 2019. Crews had [installed about 150 km of pipe in Canada](https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html) by the end of 2020. President Joe Biden [revoked the border permit](https://www.govinfo.gov/content/pkg/FR-2021-01-25/pdf/2021-01765.pdf) in January 2021. TC Energy suspended construction that month and [terminated the project in June](https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/).
 
-**Teck withdrew the Frontier oil sands mine before federal Cabinet could rule.** Teck proposed [two open pits and a processing plant](https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf#page=13) 110 km north of Fort McMurray, Alberta. At full output they could produce about 260,000 barrels of bitumen a day.
+**Teck withdrew its proposal for the Frontier oil sands mine before federal Cabinet could rule.** Teck proposed [two open pits and a processing plant](https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf#page=13) 110 km north of Fort McMurray, Alberta. At full output they could produce about 260,000 barrels of bitumen a day.
 
 [Kátł’odeeche First Nation](https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf) raised risks to wildlife and Wood Buffalo National Park. The [Union of BC Indian Chiefs](https://www.ubcic.bc.ca/open_letter_ubcic_calls_on_canada_to_reject_the_teck_frontier_oil_sands_mine) wrote to the prime minister and environment minister urging rejection. Fort Chipewyan Métis Local 125 and Fort McMurray Métis Local 1935 [backed the mine](https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf). When Teck [withdrew in February 2020](https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project), it cited investor expectations and unresolved climate and resource policy.
 
-**The Gitanyow Hereditary Chiefs asked for wider consultation on Pacific NorthWest LNG. Ottawa approved the terminal after expanding that review.** The partners planned [a plant on Lelu Island in Port Edward, British Columbia](https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=14), to liquefy gas for export to Asia. It could produce up to 20.5 million tonnes a year at full capacity.
+**The Gitanyow Hereditary Chiefs asked for wider consultation on Pacific NorthWest LNG. Ottawa broadened the consultation and approved the terminal.** The partners planned [a plant on Lelu Island in Port Edward, British Columbia](https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=14), to liquefy gas for export to Asia. It could produce up to 20.5 million tonnes a year at full capacity.
 
 The chiefs were among those raising concerns about salmon and fishing rights. The federal agency [expanded consultation to communities upriver](https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=35). [Gitwilgyoots hereditary chief Yahaan](https://www.ubcic.bc.ca/petronas_skeenasalmon) challenged the consultation and urged rejection. Canada [approved the terminal with conditions](https://www.petronas.com/media/media-releases/press-statement-conditional-approval-government-canada-pnw-lng-project) in September 2016. In July 2017, [PETRONAS and its partners cancelled the project](https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project), citing prolonged low prices and changes in the industry.
 
@@ -116,7 +116,7 @@ Tsleil-Waututh Nation challenged the exclusion of tanker traffic from the assess
 
 In January 2020, hereditary chiefs [ordered pipeline workers off the territory](https://unistoten.camp/wetsuweten-hereditary-chiefs-evict-coastal-gaslink-from-territory/). In a separate court case, the Wet’suwet’en Treaty Office Society challenged a five-year extension of the environmental certificate. The Supreme Court of British Columbia [dismissed the petition](https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm) in April 2021. The pipeline [entered commercial service](https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/) in 2024.
 
-**Pictou Landing First Nation secured a fuller review of Northern Pulp’s wastewater plan. The mill later closed.** The operating mill in Abercrombie, Nova Scotia, made softwood pulp for tissue and paper. It proposed a new treatment plant and [a 15.5 km pipe to carry treated wastewater to the Northumberland Strait](https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/Registration-Docment-Section-1-7.pdf#page=37).
+**Pictou Landing First Nation secured a fuller review of Northern Pulp’s wastewater plan. Northern Pulp’s own schedule already put the replacement plant’s opening after the provincial deadline.** The operating mill in Abercrombie, Nova Scotia, made softwood pulp for tissue and paper. It proposed a new treatment plant and [a 15.5 km pipe to carry treated wastewater to the Northumberland Strait](https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/Registration-Docment-Section-1-7.pdf#page=37).
 
 Pictou Landing First Nation [asked for a full environmental assessment report](https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/comments-focus-report/Northern-Pulp-Comments-Received-Nova-Scotia-Mi'kmaq-Submissions.pdf#page=73) over fishing and land use concerns. [Unifor supported the replacement](https://www.unifor.org/news/all-news/unifor-maintains-support-northern-pulp-etf-proposal). In December 2019, the provincial environment minister [required the fuller report](https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/Northern-Pulp-Minister-Decision-December-17-2019.pdf). Nova Scotia [kept the January 2020 deadline](https://news.novascotia.ca/en/2019/12/20/boat-harbour-act-deadline-remains-place) for ending wastewater treatment at Boat Harbour. The mill stopped making pulp that month. Its own schedule already put replacement treatment beyond the deadline.
 
@@ -124,11 +124,11 @@ Pictou Landing First Nation [asked for a full environmental assessment report](h
 
 **I found the clearest links between opposition and the outcome in two appeals and one vote.** The Prince Edward County Field Naturalists appealed the Ostrander Point wind farm approval. Ontario’s Environmental Review Tribunal revoked it. The Hamlet of Clyde River, the Nammautaq Hunters & Trappers Organization and Jerry Natanine persuaded the Supreme Court of Canada to cancel the offshore survey permit. When the Saugeen Ojibway Nation voted against the Kincardine nuclear waste site, Ontario Power Generation withdrew its proposal as promised.
 
-| Projects | Who was responsible and why |
+| Proposal | Who objected and who decided |
 | --- | --- |
 | **Ostrander Point** | The Prince Edward County Field Naturalists presented evidence of risks to Blanding’s turtles. Ontario’s Environmental Review Tribunal found the proposed safeguards inadequate and revoked approval for all nine turbines. |
 | **Clyde River** | The Hamlet of Clyde River, the Nammautaq Hunters & Trappers Organization and Jerry Natanine persuaded the Supreme Court to cancel the survey permit over inadequate consultation. |
-| **Kincardine** | The Saugeen Ojibway Nation voted against the site. Ontario Power Generation withdrew as promised. |
+| **Kincardine** | The Saugeen Ojibway Nation voted against the site. Ontario Power Generation withdrew its proposal as promised. |
 | **Northern Gateway** | The Federal Court of Appeal overturned approval after challenges by Gitxaala Nation, Haisla Nation, Gitga’at First Nation and other applicants. The National Energy Board then dismissed the application on federal Cabinet’s instructions. |
 | **Ajax** | British Columbia cited the Stk’emlúpsemc te Secwépemc Nation’s assessment among its reasons for refusing the mine. |
 | **Grassy Mountain** | Alberta’s regulator denied the mine application after accepting evidence from the Alberta Wilderness Association and Grassy Mountain Group about risks to trout. |
@@ -138,12 +138,12 @@ Pictou Landing First Nation [asked for a full environmental assessment report](h
 | **Énergie Saguenay** | Équiterre and the Innu councils of Essipit, Mashteuiatsh and Pessamit opposed the terminal. Quebec’s cabinet and the federal government refused approval without identifying a decisive submission. |
 | **Energy East** | Stratégies Énergétiques, the Association québécoise de lutte contre la pollution atmosphérique and Transition Initiative Kenora challenged the hearing panel. Its members stepped down. Energy East Pipeline Ltd. and TransCanada PipeLines Limited later withdrew, citing uncertainty about the new review. |
 | **Keystone XL** | The Indigenous Environmental Network and North Coast Rivers Alliance were among the plaintiffs who won a court order halting work in 2018. An appeals court lifted it in 2019. TC Energy ended the project after President Biden revoked the border permit. |
-| **Frontier** | The Union of BC Indian Chiefs urged rejection. Teck withdrew before a federal ruling, citing investor expectations and policy uncertainty. |
+| **Frontier** | The Union of BC Indian Chiefs urged rejection. Teck withdrew its application before a federal ruling, citing investor expectations and policy uncertainty. |
 | **Pacific NorthWest LNG** | The Gitanyow Hereditary Chiefs sought wider consultation. Ottawa approved the terminal. PETRONAS and its partners cancelled it, citing low prices and industry changes. |
 
 ### Objections that influenced decisions
 
-**I linked 16 objections to 12 Canadian decisions across ten projects.** Four decisions changed how a review ran. Six dealt with permits or approvals. The other two were a recommendation and a developer’s notice of withdrawal. At Mary River alone, a decision to postpone a hearing, the board’s recommendation and the ministers’ refusal counted separately. [Requests and outcomes](data/participants.csv) · [Rulings and reasons](data/rulings-reviewed.csv)
+**I linked 16 objections to 12 Canadian decisions across ten projects.** I counted an objection if the decision maker granted the request, honoured a commitment to the objector or expressly relied on the objector’s evidence or argument. I counted each shared ruling once. Four decisions changed how a review ran. Six dealt with permits or approvals. The other two were a recommendation and a developer’s notice of withdrawal. At Mary River alone, a decision to postpone a hearing, the board’s recommendation and the ministers’ refusal counted separately. [Requests and outcomes](data/participants.csv) · [Rulings and reasons](data/rulings-reviewed.csv)
 
 Indigenous bodies secured relief or influenced the reasoning in nine of the 12 decisions. Environmental groups did so in five. The two categories overlap in the Trans Mountain judgment and the Mary River review board’s recommendation. No labour objection met all the criteria in this subset. Unifor shared the Northern Gateway court victory, for example, but applied in 2014. I required both the objection and the ruling to fall within the study period. [Alternative counts](data/decisions.csv)
 
@@ -151,11 +151,11 @@ Indigenous bodies secured relief or influenced the reasoning in nine of the 12 d
 
 **The Coldwater Indian Band supported a route for Trans Mountain while withholding support for the expansion.** The Band [favoured a western route](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4099855#page=10) to protect its drinking water. The Canada Energy Regulator’s Commission [chose the western route](https://publications.gc.ca/collections/collection_2022/rec-cer/NE22-1-2021-2-eng.pdf#page=7), 2.85 kilometres longer than the eastern option.
 
-![Among 17 disputed files, Indigenous participants raised objections in 15 and recorded support in eight. Environmental groups did so in 15 and zero, and labour groups in four and seven.](figures/positions.png)
+![Of 17 projects, Indigenous participants raised objections on 15 and expressed support on eight. Environmental groups raised objections on 15 and expressed support on none. Labour organizations raised objections on four and expressed support on seven.](figures/positions.png)
 
-**Figure 1. All eight files with recorded Indigenous support also contained an Indigenous objection.** Counts cover 17 selected disputes from November 2015 through December 2026. Support includes conditional backing and preferences about a single step. A file can include several organizations and positions at different times. Zero means I found no record. [Chart data](data/positions.csv) · [Project key](data/projects.csv)
+**Figure 1. All eight projects with recorded Indigenous support also drew at least one Indigenous objection.** The chart counts files, one for each of the 17 projects. I counted each project at most once per bar from 4 November 2015 to 16 December 2026. Different participants could object or express support at different times. Objections include requests for changes. Support includes conditional backing and preferences about a single step. Zero means I found no record. [Chart data](data/positions.csv) · [Project key](data/projects.csv)
 
-Requiring an organization to endorse the development itself in its own name narrowed the Indigenous count to four files. Labour organizations backed development in seven. Both counts include conditional endorsements. [Support definitions and counts](data/support.csv)
+Indigenous organizations endorsed four projects in their own name. Labour organizations endorsed seven. These counts include conditional support for the development itself and exclude preferences about a single step. [Support definitions and counts](data/support.csv)
 
 ### Bill C-39
 
@@ -171,4 +171,4 @@ The law allows exclusions from both time limits. The Commission must disclose an
 
 ## Disclosures
 
-I selected projects that drew objections. These 17 cases cannot tell me how often organized opposition stops development across Canada. AI agents helped collect records, check calculations and review classifications. The study has had no independent human peer review. [Review limits and supporting records](methods.md)
+I selected 17 Canadian development projects that drew objections. I can’t use them to estimate how often organized opposition stops development nationwide. AI agents helped collect records, check calculations and review classifications. The study has had no independent human peer review. [Review limits and supporting records](methods.md)

@@ -10,7 +10,7 @@ A new panel restarted the review and kept the applications open. Energy East Pip
 
 Transition Initiative Kenora asked panel members to step aside over concerns about bias.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [filed a separate motion](<https://ecojustice.ca/wp-content/uploads/2016/08/2016-08-22-Notice-of-Motion-re-Recusal-motion.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [filed a separate motion](<https://ecojustice.ca/wp-content/uploads/2016/08/2016-08-22-Notice-of-Motion-re-Recusal-motion.pdf>)
 
 **D242** · Motion p. 1, remedies A–C
 
@@ -30,9 +30,9 @@ Transition Initiative Kenora asked panel members to step aside over concerns abo
 
 The hearing panel stepped aside and suspended the hearing pending replacement.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [asked the hearing panel to step down](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [asked the hearing panel to step down](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [stepped down](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [stepped down](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>)
 
 **D241** · Ruling 28 p. 1, items 1–7
 
@@ -69,7 +69,7 @@ The hearing panel stepped aside and suspended the hearing pending replacement.
 
 The new panel voided earlier procedural decisions and restarted review while retaining the applications.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [restarted the review](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [restarted the review](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
 
 **D247** · Ruling 1 p. 1, preamble and footnote 1
 
@@ -115,7 +115,7 @@ The new panel voided earlier procedural decisions and restarted review while ret
 
 The applicants cited uncertainty over scope, time and cost when withdrawing their applications.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [withdrew on 5 October 2017](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [withdrew on 5 October 2017](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063>)
 
 **D267** · English p. 1, penultimate paragraph and jurisdiction
 
@@ -137,7 +137,7 @@ The applicants cited uncertainty over scope, time and cost when withdrawing thei
 
 The regulator confirms closure of the hearing record.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [4,500 km route](<https://www.cer-rec.gc.ca/en/applications-hearings/view-applications-projects/archive/energy-east/>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [4,500 km route](<https://www.cer-rec.gc.ca/en/applications-hearings/view-applications-projects/archive/energy-east/>)
 
 **D276** · Status, filing A86594
 

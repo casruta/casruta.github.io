@@ -1,12 +1,12 @@
 # A reader’s guide to the project files
 
-Start with the [article](README.md) for the stories or [outcomes.csv](data/outcomes.csv) for one row per dispute. The article and the table cover the same 17 cases. The [PDF brief](brief.pdf) summarizes the wider study.
+Start with the [article](README.md) for the stories or [outcomes.csv](data/outcomes.csv) for one row per project. The article and the table cover the same 17 projects. The [PDF brief](brief.pdf) summarizes the wider study.
 
 ## Three ways to check a claim
 
 | Question | File to open | What to look for |
 | --- | --- | --- |
-| What would the project have built or produced? | [Project outcomes](data/outcomes.csv) | Find the project name. Read `proposed_work`, `group_action` and `documented_result` together. The `stage` column tells you how far the plan got. |
+| What would the project have built or produced? | [Project outcomes](data/outcomes.csv) | Find the project name. Read `proposed_work`, `group_action` and `documented_result` together. The `stage` column shows whether the proposal ended during review, after approval or during construction, or whether the facility opened or closed. |
 | Who intervened, and how? | [Actions](data/actions.csv) | Filter the 210 entries by `project_id` or `actor`. An objection can concern one route, a permit condition or the whole development. |
 | What did a court, regulator or developer actually decide? | [Reviewed requests](data/participants.csv) and [decisions](data/rulings-reviewed.csv) | Match `event_id` across the two files. Several groups can share a ruling. These files cover the decisions examined in detail. |
 
@@ -22,7 +22,7 @@ Search for `OST` in the project outcomes. Ostrander Point was a plan for nine wi
 
 ## Why there are more files
 
-The [project list](data/projects.csv) includes ten additional comparisons. Select `lead` in the `selection` column for the 17 disputes. The [methods](methods.md) explain the selection rules and the separate study of 51 Alberta wind and solar rulings. The similarly named [rulings.csv](data/rulings.csv) belongs to that Alberta comparison.
+The [project list](data/projects.csv) includes ten additional comparisons. Select `lead` in the `selection` column for the 17 projects. The [methods](methods.md) explain the selection rules and the separate study of 51 Alberta wind and solar rulings. The similarly named [rulings.csv](data/rulings.csv) belongs to that Alberta comparison.
 
 The [chart data](data/positions.csv) count files where organizations supported or challenged a project. One project can appear in both columns. The [editorial review](review/reading.md) records what a reader understood, and [check.py](check.py) checks the published numbers and reviewed files.
 

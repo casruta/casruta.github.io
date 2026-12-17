@@ -10,11 +10,11 @@ When Teck withdrew in February 2020, it cited investor expectations and unresolv
 
 The panel documents the mine design, application history and differing community positions.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [two open pits and a processing plant](<https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf#page=13>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [two open pits and a processing plant](<https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf#page=13>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [Kátł’odeeche First Nation](<https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [Kátł’odeeche First Nation](<https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [backed the mine](<https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [backed the mine](<https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf>)
 
 **D442** · P. 7, table 3, terms of reference, original filing and commencement
 
@@ -229,7 +229,7 @@ The panel documents the mine design, application history and differing community
 
 The Union of BC Indian Chiefs asked the federal government to reject Frontier.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [Union of BC Indian Chiefs](<https://www.ubcic.bc.ca/open_letter_ubcic_calls_on_canada_to_reject_the_teck_frontier_oil_sands_mine>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [Union of BC Indian Chiefs](<https://www.ubcic.bc.ca/open_letter_ubcic_calls_on_canada_to_reject_the_teck_frontier_oil_sands_mine>)
 
 **D509** · Open letter to Prime Minister and Minister Wilkinson, closing paragraph
 
@@ -246,7 +246,7 @@ The Union of BC Indian Chiefs asked the federal government to reject Frontier.
 
 Teck withdrew its application and described investor concerns about climate and resource policy.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [withdrew in February 2020](<https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [withdrew in February 2020](<https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project>)
 
 **D517** · Letter to Minister Wilkinson, opening paragraph
 

@@ -27,8 +27,8 @@ const scopes = {
     "Une objection peut viser une seule condition ou un tracé sans remettre en cause tout le projet."),
   mechanisms: t("The evidence rating applies to the specific effect shown. A group can win a hearing and have no proven role in the final withdrawal.",
     "La cote concerne l’effet indiqué. Un groupe peut obtenir une audience sans que son rôle dans le retrait final soit établi."),
-  judgments: t("Selected rulings include earlier proceedings, U.S. orders and the Line 9 comparison outside the 17 cases. A procedural win can leave the ultimate decision open.",
-    "La sélection inclut des décisions antérieures, des ordonnances américaines et le cas comparatif de la canalisation 9, hors des 17 dossiers."),
+  judgments: t("Selected rulings include earlier proceedings, U.S. orders and the Line 9 comparison outside the 17 projects. A procedural win can leave the ultimate decision open.",
+    "La sélection inclut des décisions antérieures, des ordonnances américaines et le cas comparatif de la canalisation 9, hors des 17 projets. Une victoire sur un point de procédure peut laisser la décision finale en suspens."),
   approvals: t("Selected milestones include earlier proceedings. Dates show the available precision.",
     "Les étapes retenues incluent des procédures antérieures. La précision des dates varie selon les sources."),
   support: t("Includes conditional support and preferences about a single step or route.",
@@ -179,8 +179,8 @@ if (tables) {
   const built = tally("entered service"), closed = tally("operating mill closed");
   const stopped = tables.outcomes.length - built - closed;
   el("finding").textContent = t(
-    "Of the 17 disputes, " + stopped + " proposals stopped, two pipelines entered service and one operating mill closed. Choose a dataset to see what happened and who was involved.",
-    "Sur les 17 dossiers, " + stopped + " projets ont été arrêtés, deux pipelines ont été mis en service et une usine a fermé. Choisissez un tableau pour examiner les faits.");
+    "I examined " + tables.outcomes.length + " projects that drew objections. Governments, regulators, courts, a tribunal and developers stopped " + stopped + " proposals. Two pipelines entered service and one mill closed. Choose a dataset to see what happened and who was involved.",
+    "J’ai examiné " + tables.outcomes.length + " projets qui ont suscité des objections. Les gouvernements, les organismes de réglementation, les tribunaux et les promoteurs ont mis fin à " + stopped + " propositions. Deux pipelines sont entrés en service et une usine a fermé. Choisissez un tableau pour examiner les faits.");
   el("reviewed").textContent = t(
     "Checked " + reviewed + " · 943 references, including 803 case passages. Automated checks and separate AI reviews cannot establish causation on their own. No independent human peer review.",
     "Vérification du " + reviewed + " · 943 références, dont 803 extraits. Les contrôles automatisés et les examens distincts par IA ne prouvent pas à eux seuls un lien de causalité. Aucun examen indépendant par des pairs humains.");

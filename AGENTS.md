@@ -2,11 +2,15 @@
 
 ## Data analysis and charts
 
-For analysis tasks, use the [data analysis harness](docs/analysis/data-analysis-harness.md) and [Velocity chart guide](docs/analysis/DATA_VISUALIZATION_STYLE.md#aligned-bar-values) from [the reviewed revision](https://github.com/casruta/DATA-HARNESS/tree/d85c950cb32932ab9bc56b7a0edf5fde877ecbe1). Keep clean chart inputs separate from source data. Use Python for charts and align values under categories or in a right-hand column. Check the full image and a 375 px preview. Run `python -B docs/analysis/tools/check_release.py` with Matplotlib installed when changing the analysis tools.
+For analysis tasks, use the [data analysis harness](docs/analysis/data-analysis-harness.md) and [Velocity chart guide](docs/analysis/DATA_VISUALIZATION_STYLE.md#aligned-bar-values) from [the reviewed revision](https://github.com/casruta/DATA-HARNESS/tree/0d77a022b13f0c8a50429a21bc06d785c8f961bc). Keep clean chart inputs separate from source data. Use Python for charts and align values under categories or in a right-hand column. Check the full image and a 375 px preview. Run `python -B docs/analysis/tools/check_release.py` with Matplotlib installed when changing the analysis tools.
 
 Write in the [active voice](docs/analysis/PLAIN_LANGUAGE.md#active-voice) whenever possible in both languages. Ask “Who did what?” For a finding about a decision, read the opening alone and ask “Who made the decision?” Lead with those responsible and keep “I” for methods and limits. Keep the level of certainty the source supports. Run `python -B docs/analysis/tools/check_readability.py --check-attribution --check-active-voice reports/projects/README.md` on the Canadian projects draft. For other articles, substitute the draft path. When a passage says “a group”, ask “A group of who, or a group of what?” Check the names, actions and decision maker against the primary source in each edition before sign-off.
 
 The Alberta Weather post mirrors the upstream README. Keep its figure links, aspect ratios, captions and accessible table links intact. Make changes to its charts in the source repository and test the mirror with WEATHER_README set to the reviewed README path.
+
+## Review vocabulary and meaning
+
+For Bill C-39, read the [project lexicon](reports/projects/review/lexicon.json) before drafting. Compare source usage with `python -B docs/analysis/tools/build_lexicon.py reports/projects/review/lexicon.json reports/projects/sources/passages.csv`. Run `python -B docs/analysis/tools/check_semantics.py reports/projects/review/lexicon.json en reports/projects/README.md` and repeat with `fr` and the translated Markdown. Follow the [independent review](docs/analysis/SEMANTIC_REVIEW.md). Run `npm run verify:projects` for both editions. Recheck changed evidence and both readings before recording new hashes. For other articles, build a [lexicon](docs/analysis/LEXICON.md) from their own records.
 
 ## Review AI assistance
 

@@ -1,6 +1,6 @@
 # Verification of the Canadian project data
 
-Reviewed 17 December 2026. The nine tables contain 351 distinct records. Opposition and support repeat 184 action IDs as filtered views. The article covers 17 selected disputes, including 14 proposals that stopped, two pipelines that opened and one mill that closed. These cases cannot estimate a national rate.
+Reviewed 17 December 2026. The nine tables contain 351 distinct records. Opposition and support repeat 184 action IDs as filtered views. The article covers 17 selected projects, including 14 proposals that stopped, two pipelines that opened and one mill that closed. These cases cannot estimate a national rate.
 
 ## Checks on records
 
@@ -27,6 +27,6 @@ A separate reader checked both page titles against the English and French articl
 
 - A filing shows what a participant requested. A court order may reopen the process. A later government or company decision requires separate evidence.
 - Énergie Saguenay and Frontier have documented outcomes. The evidence does not establish that the named groups caused them.
-- Court records include earlier context, three U.S. rulings on Keystone XL and two Line 9 comparison rulings outside the 17 disputes. These selections cannot establish a judge’s general views.
+- Court records include earlier context, three U.S. rulings on Keystone XL and two Line 9 comparison rulings outside the 17 projects. These selections cannot establish a judge’s general views.
 - Legislative timing follows the House third-reading text used in the study. Royal assent and the order bringing the energy provisions into force are separate events.
 - The automated checks verify consistency and the presence of evidence. They cannot independently determine the meaning of legal reasons, resolve every disputed fact or replace a fresh review when sources change.

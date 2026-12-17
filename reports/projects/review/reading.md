@@ -85,3 +85,9 @@ The author moved the personal reflection and question into the introduction. The
 An independent AI reader checked the openings and both editions. The reader asked how I chose the 17 cases and how the three withdrawals in the table relate to the five developer decisions. I brought the selection limit into the introduction and distinguished the two later cancellations. A separate AI verifier checked [the outcomes](../data/outcomes.csv), [the two appeals and the vote](../data/clean/mechanisms.csv) and [the bill](../data/clean/legislation.csv). The review also clarified the dates of the decisions and the railway route at Mary River. The reader’s final interpretation follows.
 
 > In 17 Canadian disputes selected because they drew objections, 14 proposals ended through six refusals, three overturned approvals, three withdrawals during review and two later cancellations. Two appeals and one vote showed the clearest links between opposition and the outcome, but these cases cannot establish how often objections stop projects nationwide or how many Canadians supported either side.
+
+## Source vocabulary and paragraph logic
+
+An independent AI reader read the openings and then both editions. The reader caught a mismatch between the heading and the table. I separated three withdrawals during review from two later cancellations. A separate AI verifier checked the counts and source language, including the object of Teck’s withdrawal. Both reviewed the corrections. See the [wording comparison](semantic-changes.md) and [review record](semantic-review.json).
+
+> Of 17 projects that drew objections, 14 proposals ended. Two appeals and one community vote showed the clearest links between objections and those outcomes. Other objections changed how reviews ran, and faster federal reports may leave approval dates unchanged when consultation takes longer.

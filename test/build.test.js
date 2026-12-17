@@ -127,8 +127,13 @@ describe("Blog build", () => {
         const findings = edition.querySelectorAll("#key-findings + ul > li");
         assert.equal(findings.length, 3);
         assert.match(findings[0].textContent, edition === doc
-          ? /developers stopped 14 proposals across 17 disputes/
-          : /promoteurs ont mis fin à 14 projets sur 17 dossiers/);
+          ? /17 Canadian development projects that drew objections.*developers stopped 14 proposals/
+          : /17 projets de développement.*objections.*promoteurs ont mis fin à 14 propositions/);
+        const intro = motivation.nextElementSibling.nextElementSibling.textContent;
+        assert.match(intro, edition === doc
+          ? /won approval.*started construction.*went into operation/
+          : /autorisation.*travaux.*entrées en service/);
+        if (edition === doc) assert.match(motivation.nextElementSibling.textContent, /That got me thinking/);
         for (const name of ["Ostrander Point", "Clyde River", "Kincardine", "Ontario Power Generation"]) {
           assert.ok(findings[1].textContent.includes(name), name);
         }
@@ -166,6 +171,7 @@ describe("Blog build", () => {
           for (const name of names[index]) assert.ok(row.cells[1].textContent.includes(name), name);
         });
         const [appeals, refusals] = edition.querySelectorAll(".post-content h3");
+        assert.ok(edition.querySelector("#three-withdrawals-and-two-cancellations > #five-developer-withdrawals"));
         assert.equal(edition.querySelector("#nine-proposals-stopped-by-public-authorities").parentElement, appeals);
         assert.match(appeals.textContent, edition === doc ? /Environmental Review Tribunal/ : /Tribunal de l’environnement/);
         assert.match(refusals.textContent, edition === doc ? /Alberta Energy Regulator/ : /régulateur albertain/);

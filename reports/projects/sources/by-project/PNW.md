@@ -10,7 +10,7 @@ Canada approved the terminal with conditions in September 2016. In July 2017, PE
 
 Gitwilgyoots hereditary chief Yahaan and other leaders called for rejection of the terminal.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [Gitwilgyoots hereditary chief Yahaan](<https://www.ubcic.bc.ca/petronas_skeenasalmon>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [Gitwilgyoots hereditary chief Yahaan](<https://www.ubcic.bc.ca/petronas_skeenasalmon>)
 
 **D341** · Opening three paragraphs and quote attributed to Gitwilgyoots hereditary chief Yahaan
 
@@ -32,9 +32,9 @@ Gitwilgyoots hereditary chief Yahaan and other leaders called for rejection of t
 
 The assessment records design changes and extension of consultation to communities upriver.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [a plant on Lelu Island in Port Edward, British Columbia](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=14>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [a plant on Lelu Island in Port Edward, British Columbia](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=14>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [expanded consultation to communities upriver](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=35>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [expanded consultation to communities upriver](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=35>)
 
 **D312** · Section 2.2, printed p. 11, public comments, October 6 changes, camp and berths
 
@@ -93,7 +93,7 @@ The assessment records design changes and extension of consultation to communiti
 
 PETRONAS said it would review the conditions before deciding whether to invest.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [approved the terminal with conditions](<https://www.petronas.com/media/media-releases/press-statement-conditional-approval-government-canada-pnw-lng-project>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [approved the terminal with conditions](<https://www.petronas.com/media/media-releases/press-statement-conditional-approval-government-canada-pnw-lng-project>)
 
 **D349** · Response on September 28, 2016 to conditional approval
 
@@ -109,7 +109,7 @@ PETRONAS said it would review the conditions before deciding whether to invest.
 
 PETRONAS and its partners cited prolonged low prices and industry changes when declining to build.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#five-developer-withdrawals) · [PETRONAS and its partners cancelled the project](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [PETRONAS and its partners cancelled the project](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
 
 **D358** · Kuala Lumpur dateline, July 26 and first three paragraphs, decision and reasons
 
