@@ -2,9 +2,9 @@
 
 ## Abstract
 
-**In the 17 Canadian disputes I examined from November 2015 to December 2026, authorities or developers stopped 14 proposals.** These covered six mines, three pipelines, two gas terminals, a wind farm, a nuclear waste repository and an offshore survey. The two projects that entered service were the Trans Mountain expansion and Coastal GasLink. The Northern Pulp mill closed.
+**I examined 17 Canadian development disputes involving Indigenous nations, environmental groups and labour unions.** Some groups used court challenges, regulatory hearings and community votes to stop or change projects. Others backed construction. I traced each dispute to find out who was responsible when a project stopped.
 
-Indigenous nations, environmental groups and unions challenged projects in court and at hearings. In nine cases, courts, regulators or governments denied or cancelled permission to proceed. Developers abandoned five plans for reasons including a vote against a waste site, a revoked border permit and low gas prices.
+**Fourteen proposals were rejected, lost approval or were abandoned between November 2015 and December 2026.** They covered six mines, three pipelines, two gas terminals, a wind farm, a nuclear waste repository and an offshore survey. Two pipelines entered service (the Trans Mountain expansion and Coastal GasLink). The Northern Pulp mill closed.
 
 ## Key findings
 
@@ -16,7 +16,9 @@ Indigenous nations, environmental groups and unions challenged projects in court
 
 ## Introduction
 
-**A proposal is the specific work a developer asked permission to do at a site or along a route.** Of the 14 that stopped, 13 involved building or expanding six mines, three pipelines, two gas terminals, a wind farm and a nuclear waste repository. The other was the Clyde River survey. The capacities below describe what each design could handle at full scale. Actual production could differ.
+**To identify who stopped a project, I compared what groups requested with the reasons given for the final decision.** At Ostrander Point, the Prince Edward County Field Naturalists won an appeal that cancelled the wind farm’s approval. At Energy East, three groups won a fresh hearing. The companies later withdrew, but I found no evidence that the groups caused that withdrawal.
+
+**A proposal is the specific work a developer asked permission to do at a site or along a route.** At Mary River, the Mittimatalik Hunters and Trappers Organization opposed a new railway to carry iron ore. Federal ministers rejected the expansion. The existing mine kept operating. The capacities below describe what each design could handle at full scale.
 
 **The point at which a plan stopped matters.** A review panel can recommend a decision to ministers. Some regulators can issue or refuse permits themselves. Even with approval, a developer may still need financing and other permits before crews start work. Keystone XL had pipe in the ground when it lost a US permit.
 
@@ -28,7 +30,7 @@ Indigenous nations, environmental groups and unions challenged projects in court
 | **1 abandoned after approval.** The partners decided against building the terminal despite federal permission. | Pacific NorthWest LNG |
 | **1 partly built.** The developer stopped work after losing the US border permit. | Keystone XL pipeline |
 
-Jump to the [nine proposals stopped by public authorities](#nine-proposals-stopped-by-public-authorities), the [five developer withdrawals](#five-developer-withdrawals) or the [two pipelines and a mill](#two-pipelines-and-a-mill).
+Read the [summary of responsibility for each proposal](#responsibility-for-the-14-outcomes) or follow the evidence for the [nine public decisions](#nine-proposals-stopped-by-public-authorities), [five withdrawals](#five-developer-withdrawals) and [two pipelines and a mill](#two-pipelines-and-a-mill).
 
 ## Data sources
 
@@ -117,6 +119,27 @@ In January 2020, hereditary chiefs [ordered pipeline workers off the territory](
 **Pictou Landing First Nation secured a fuller review of Northern Pulp’s wastewater plan. The mill later closed.** The operating mill in Abercrombie, Nova Scotia, made softwood pulp for tissue and paper. It proposed a new treatment plant and [a 15.5 km pipe to carry treated wastewater to the Northumberland Strait](https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/Registration-Docment-Section-1-7.pdf#page=37).
 
 Pictou Landing First Nation [asked for a full environmental assessment report](https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/comments-focus-report/Northern-Pulp-Comments-Received-Nova-Scotia-Mi'kmaq-Submissions.pdf#page=73) over fishing and land use concerns. [Unifor supported the replacement](https://www.unifor.org/news/all-news/unifor-maintains-support-northern-pulp-etf-proposal). In December 2019, the provincial environment minister [required the fuller report](https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/Northern-Pulp-Minister-Decision-December-17-2019.pdf). Nova Scotia [kept the January 2020 deadline](https://news.novascotia.ca/en/2019/12/20/boat-harbour-act-deadline-remains-place) for ending wastewater treatment at Boat Harbour. The mill stopped making pulp that month. Its own schedule already put replacement treatment beyond the deadline.
+
+### Responsibility for the 14 outcomes
+
+**I found the clearest evidence that a group stopped a proposal at Ostrander Point, Clyde River and Kincardine.** Two appeals ended in orders cancelling approvals. At Kincardine, the developer honoured a community vote. Elsewhere, a group could influence a ruling while the final decision rested with someone else.
+
+| Projects | Who was responsible and why |
+| --- | --- |
+| **Ostrander Point** | The Prince Edward County Field Naturalists won the appeal that led Ontario’s tribunal to revoke the wind farm approval. |
+| **Clyde River** | The Hamlet, the Nammautaq Hunters & Trappers Organization and Jerry Natanine persuaded the Supreme Court to cancel the survey permit over inadequate consultation. |
+| **Kincardine** | The Saugeen Ojibway Nation voted against the site. Ontario Power Generation withdrew as promised. |
+| **Northern Gateway** | Gitxaala Nation, Haisla Nation, Gitga’at First Nation and others overturned the approval in court. Federal Cabinet then chose to reject the pipeline. |
+| **Ajax** | British Columbia cited the Stk’emlúpsemc te Secwépemc Nation’s assessment among its reasons for refusing the mine. |
+| **Grassy Mountain** | Alberta’s regulator denied the mine application after accepting evidence from the Alberta Wilderness Association and Grassy Mountain Group about risks to trout. |
+| **Mary River** | Federal ministers cited objections from the Qikiqtani Inuit Association and Nunavut Tunngavik Incorporated when refusing the expansion. |
+| **Morrison** | Lake Babine Nation secured a design change. British Columbia refused the mine over unresolved risks to fish and water. |
+| **Kiggavik** | The Baker Lake Hunters and Trappers Organization questioned how long the studies would remain valid. Federal ministers declined approval because the developer lacked a firm start date. |
+| **Énergie Saguenay** | Équiterre and three Innu councils opposed the terminal. Quebec and Ottawa rejected it without identifying a decisive submission. |
+| **Energy East** | Stratégies Énergétiques, the Association québécoise de lutte contre la pollution atmosphérique and Transition Initiative Kenora secured a fresh hearing. The companies cited uncertainty about the review when they withdrew. |
+| **Keystone XL** | The Indigenous Environmental Network and others won a temporary court order. TC Energy ended the project after President Biden revoked the border permit. |
+| **Frontier** | The Union of BC Indian Chiefs urged rejection. Teck withdrew before a federal ruling, citing investor expectations and policy uncertainty. |
+| **Pacific NorthWest LNG** | The Gitanyow Hereditary Chiefs sought wider consultation. Ottawa approved the terminal. PETRONAS and its partners cancelled it, citing low prices and industry changes. |
 
 ### Objections that influenced decisions
 

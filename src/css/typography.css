@@ -267,6 +267,12 @@ article:has([data-report-hash]) .post-content img,
   overflow-wrap: anywhere;
 }
 
+/* Keep project names whole beside the longer descriptions of each decision. */
+.prose #responsibility-for-the-14-outcomes + p + table :is(th, td):first-child {
+  width: 26%;
+  overflow-wrap: normal;
+}
+
 .prose th, .prose td {
   padding: 0.45em clamp(0.25em, 1vw, 0.7em);
   text-align: start;

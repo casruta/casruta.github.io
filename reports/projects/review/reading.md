@@ -2,18 +2,18 @@
 
 The [initial reading](draft-reading.txt) identified a gap between the question and the project labels. The revised article pairs each physical plan with a named intervention and the outcome. It separates decisions made by authorities from withdrawals by developers. The [file guide](../guide.md) follows one case from its original approval through the appeal to the final order.
 
-A separate AI reader reviewed the [opening sentences](openings.txt), the full article and the revised abstract. The reader also checked the federal assessment for Pacific NorthWest LNG. The article links to PDF page 35, which contains printed page 22.
+A separate AI reader reviewed the [opening sentences](openings.txt), the full article and the revised abstract. The reader compared the 14 entries in the responsibility table with the project histories. The revision distinguishes groups that supported construction from those that contested it and names the reason ministers declined to approve Kiggavik. A previous reader also checked the federal assessment for Pacific NorthWest LNG. The article links to PDF page 35, which contains printed page 22.
 
 ## Reader’s assessment
 
 Outline
-The article follows challenges by Indigenous nations, environmental groups and unions across 17 disputes in which authorities stopped nine proposals, developers abandoned five, two pipelines opened and one mill closed.
+Among 17 disputes, the clearest links between a group’s action and a stopped proposal were the successful appeals at Ostrander Point and Clyde River and the vote at Kincardine that Ontario Power Generation had promised to respect.
 
 Figure 1
-All eight files with recorded Indigenous support also contained an Indigenous objection, and support could mean preferring a route, so the chart cannot tell me that eight Indigenous organizations endorsed entire projects.
+All eight cases with recorded Indigenous support also included Indigenous objections, and some support concerned a route or another part of a proposal.
 
 Review
-I read the openings first, then the article and its revised abstract. The abstract explains who challenged projects, how they intervened and what happened to all 17. Each case identifies the participants, proposed work, action and result. The findings distinguish the Saugeen Ojibway Nation’s vote, which Ontario Power Generation promised to honour, from the motions at Energy East, which secured a fresh hearing. The record does not establish that those motions caused the withdrawal. The Pacific NorthWest LNG link now opens at the agency’s account of wider consultation. Bill C-39 leaves the duty to consult in place.
+I read the openings first and checked all 14 rows against the case narratives. Nine proposals ended through public decisions and five through developer withdrawals. The article distinguishes the court victory at Northern Gateway from Cabinet’s later refusal and the new hearing at Energy East from the companies’ withdrawal. The abstract recognizes supporters, the introduction explains how requests were compared with stated reasons, and the Kiggavik row identifies why ministers declined approval. I found no unsupported attribution of a final project stop in the table.
 
 ## Checks
 
@@ -21,4 +21,4 @@ The three descriptions in each row of the [outcomes table](../data/outcomes.csv)
 
 The article retains the chart of participant positions. Its original inputs and image are unchanged. The Alberta timing comparison and the Northern Gateway financial scenarios remain in the wider study. The 74 external targets in the article responded when checked on 17 December 2026. Availability can change.
 
-The English readability scan flagged names and abbreviations, plus the long sentence describing Kiggavik. The description retains the location, mine design, unit and form of the product. The English and French editions preserve the published key findings. The site tests check link order, the stage table and the singular author voice in both languages. There has been no independent human peer review.
+The English readability scan flagged names and abbreviations, plus the long sentence describing Kiggavik. The description retains the location, mine design, unit and form of the product. The English and French editions preserve the published key findings. The site tests check link order, the stage table, all 14 names in the responsibility table and the singular author voice in both languages. There has been no independent human peer review.

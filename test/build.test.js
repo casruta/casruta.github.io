@@ -76,6 +76,9 @@ describe("Blog build", () => {
         rows.forEach((row, index) => {
           for (const name of names[index]) assert.ok(row.cells[1].textContent.includes(name), name);
         });
+        const summary = edition.querySelector("#responsibility-for-the-14-outcomes + p + table");
+        const listed = [...summary.tBodies[0].rows].map(row => row.cells[0].textContent.trim());
+        assert.deepEqual(listed.sort(), names.flat().sort());
         for (const link of edition.querySelectorAll('.post-content a[href^="#"]')) {
           assert.ok(edition.getElementById(link.hash.slice(1)), link.hash);
         }

@@ -1,6 +1,6 @@
 {
   "reviewed_files": {
-    "README.md": "ad2ebbba43c0669e61485e5cc6d3612c9fee2b42984d86cceb579ffab6b9a051",
+    "README.md": "ebb12199a65221faa3add2b543a50c6fee8e5a623997a0f01f0e31d2544e7a15",
     "brief.pdf": "a78ca085e9ff27de89da709ac636f9f43c898381cd074276a437b309372864a8",
     "data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "data/costs.csv": "8d7f50bf3bc23abd11ee43cfdad6cfa1cad3e52036ec2253a695c74f5b67b61d",
@@ -23,16 +23,16 @@
     "guide.md": "964c07bebbc4449a706043b09fc7a2e36564345d82fa83a741a9e0cb60864804",
     "methods.md": "3e1bdc0dafea3d8169f5b0ac9004ac91f8ddfcf0e4b498788e08b7c31ee03b4b",
     "review/draft-reading.txt": "f1c383ed70f995bf94708a35340023b867036c563d9f8225d582248bb166bc30",
-    "review/openings.txt": "a374bb34c5cf2db9afa6895ec07b7dffc87a9db185422d8b60d4a63d62db2bfa",
-    "review/reading.md": "9315a2f260826e79d95199526ad614f0e0dda5d5a3bd36e882964c68408da610"
+    "review/openings.txt": "83080f557498246dff2a101d1da9219b0967ec2355ec81a60acb0e7afb35d40f",
+    "review/reading.md": "c21a305fe472dea598f3914d3bee121270227521d06d81efa19bb678c9498111"
   },
   "editorial": {
-    "report_sha256": "ad2ebbba43c0669e61485e5cc6d3612c9fee2b42984d86cceb579ffab6b9a051",
+    "report_sha256": "ebb12199a65221faa3add2b543a50c6fee8e5a623997a0f01f0e31d2544e7a15",
     "record": "review/reading.md",
     "decision": "pass",
     "point_first": {
       "outline": "review/openings.txt",
-      "reading": "The article follows challenges by Indigenous nations, environmental groups and unions across 17 disputes in which authorities stopped nine proposals, developers abandoned five, two pipelines opened and one mill closed.",
+      "reading": "Among 17 disputes, the clearest links between a group’s action and a stopped proposal were the successful appeals at Ostrander Point and Clyde River and the vote at Kincardine that Ontario Power Generation had promised to respect.",
       "decision": "pass"
     },
     "figures": {
@@ -41,7 +41,7 @@
         "unit": "files",
         "subject": "Indigenous support",
         "comparison": "Indigenous objection",
-        "reading": "All eight files with recorded Indigenous support also contained an Indigenous objection, and support could mean preferring a route, so the chart cannot tell me that eight Indigenous organizations endorsed entire projects."
+        "reading": "All eight cases with recorded Indigenous support also included Indigenous objections, and some support concerned a route or another part of a proposal."
       }
     }
   }
