@@ -56,6 +56,24 @@ describe("Blog build", () => {
       const french = read("/fr/posts/canadian-development-projects/index.html");
       assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
       assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
+      for (const edition of [doc, french]) {
+        const stages = edition.querySelector("#introduction ~ table");
+        const rows = [...stages.tBodies[0].rows];
+        assert.deepEqual(rows.map(row => parseInt(row.cells[0].textContent, 10)), [6, 3, 3, 1, 1]);
+        const names = [
+          ["Ajax", "Morrison", "Grassy Mountain", "Kiggavik", "Mary River", "Énergie Saguenay"],
+          ["Ostrander Point", "Clyde River", "Northern Gateway"],
+          ["Kincardine", edition === doc ? "Energy East" : "Énergie Est", "Frontier"],
+          ["Pacific NorthWest LNG"],
+          ["Keystone XL"],
+        ];
+        rows.forEach((row, index) => {
+          for (const name of names[index]) assert.ok(row.cells[1].textContent.includes(name), name);
+        });
+        for (const link of edition.querySelectorAll('.post-content a[href^="#"]')) {
+          assert.ok(edition.getElementById(link.hash.slice(1)), link.hash);
+        }
+      }
       french.defaultView.close();
       const raw = "https://raw.githubusercontent.com/casruta/casruta.github.io/main/reports/projects/";
       const source = "https://github.com/casruta/casruta.github.io/blob/main/reports/projects/";

@@ -68,6 +68,25 @@ def check_cases():
         assert "2015-11-04" <= r["event_date"] <= "2026-12-16"
     assert Counter(r["outcome"] for r in outcomes.values()) == {
         "regulator stopped": 9, "sponsor stopped": 5, "operating": 2, "facility closure": 1}
+    stage_groups = {
+        "refused at review": ("regulator stopped", {"AJX", "MOR", "GRM", "KIG", "MR2", "SAG"}),
+        "approval overturned": ("regulator stopped", {"OST", "CLY", "NG"}),
+        "withdrawn during review": ("sponsor stopped", {"KIN", "EAS", "FRO"}),
+        "abandoned after approval": ("sponsor stopped", {"PNW"}),
+        "partly built": ("sponsor stopped", {"KXL"}),
+        "entered service": ("operating", {"TMX", "CGL"}),
+        "operating mill closed": ("facility closure", {"NPU"}),
+    }
+    assert {r["stage"] for r in outcomes.values()} == stage_groups.keys()
+    for stage, (outcome, ids) in stage_groups.items():
+        assert {key for key, r in outcomes.items() if r["stage"] == stage} == ids
+        assert all(outcomes[key]["outcome"] == outcome for key in ids)
+    stopped = [projects[k] for k, r in outcomes.items() if r["outcome"].endswith(" stopped")]
+    assert Counter(r["sector"] for r in stopped) == {
+        "Mining": 5, "Oil sands": 1, "Pipeline": 3, "LNG": 2,
+        "Renewables": 1, "Nuclear waste": 1, "Exploration": 1}
+    assert {r["project_id"] for r in stopped if r["kind"] == "exploration"} == {"CLY"}
+    assert "D158" in outcomes["KXL"]["sources"].split("|")
     actions = indexed("actions", "record_id")
     assert len(actions) == 210
     assert all(r["actor"] and r["objective"] and r["project_id"] in leads for r in actions.values())
