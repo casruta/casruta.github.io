@@ -49,6 +49,7 @@ describe("Blog build", () => {
 
     it("keeps the Canadian project charts, data and refresh in the article directory", async t => {
       const doc = read("/posts/canadian-development-projects/index.html");
+      assert.equal(doc.querySelector("time").dateTime, "2026-12-17");
       const raw = "https://raw.githubusercontent.com/casruta/casruta.github.io/main/reports/projects/";
       const source = "https://github.com/casruta/casruta.github.io/blob/main/reports/projects/";
       const charts = [...doc.querySelectorAll(".post-content img")];
