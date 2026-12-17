@@ -60,7 +60,7 @@
         Casruta
       </a>
       <nav class="tabs" aria-label="Site sections">
-        <a href="/" {% if page.url == "/" %}class="tab-active" aria-current="page"{% elif section or isPost %}class="tab-active" aria-current="location"{% endif %}>Posts</a>
+        <a href="/" {% if page.url == "/" %}class="tab-active" aria-current="page"{% elif section or isPost or researchPage %}class="tab-active" aria-current="location"{% endif %}>Posts</a>
         <a href="/archive/" {% if page.url == "/archive/" %}class="tab-active" aria-current="page"{% endif %}>Archive</a>
         <a href="/about/" {% if page.url == "/about/" %}class="tab-active" aria-current="page"{% endif %}>About</a>
       </nav>

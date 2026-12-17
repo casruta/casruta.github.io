@@ -101,7 +101,7 @@ html:lang(fr) .tabs a {
   text-transform: uppercase;
 }
 
-:is(.tabs, .essay-nav) a:is(:hover, :focus-visible, [aria-current]) {
+:is(.tabs, .essay-nav, .research-mobile) a:is(:hover, :focus-visible, [aria-current]) {
   color: var(--ink);
 }
 
@@ -133,7 +133,7 @@ html:lang(fr) .tabs a {
   margin-block-end: 1.4em;
 }
 
-.essay-nav a {
+:is(.essay-nav, .research-mobile) a {
   display: grid;
   place-items: center;
   min-height: 44px;
@@ -141,7 +141,7 @@ html:lang(fr) .tabs a {
   color: var(--muted);
 }
 
-.essay-nav a[aria-current] {
+:is(.essay-nav, .research-mobile) a[aria-current] {
   border: 1px solid currentColor;
   background: var(--wash);
 }
@@ -268,7 +268,7 @@ html:lang(fr) .tabs a {
   display: none;
 }
 
-.post-filter::placeholder {
+:is(.post-filter, .research input)::placeholder {
   color: var(--muted);
   opacity: 1;
 }

@@ -142,7 +142,8 @@ describe("Blog build", () => {
           assert.equal(page.documentElement.lang, language ? "fr" : "en");
           assert.equal(page.querySelectorAll(".research-nav").length, 1);
           assert.ok(page.querySelector('link[href^="/css/research.css"]'));
-          assert.ok(page.querySelector(".masthead"));
+          assert.ok(page.querySelector('.masthead .tabs a[aria-current="location"]'));
+          assert.ok(page.querySelector('link[href^="/css/tokens.css"]'));
           assert.equal(page.querySelectorAll(".research-mobile a").length, 2);
           assert.equal(page.querySelector(".research-nav a[aria-current]").textContent,
             page === sources ? "Sources" : language ? "Données" : "Data");

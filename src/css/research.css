@@ -11,7 +11,7 @@
 .research :is(.record-meta, .result-tools, #filters, #scope, details summary, #more) {
   font: 0.9em/1.4 var(--font-label);
 }
-.research #scope, .record-meta { color: var(--muted); }
+.research #scope, .research .record-meta { color: var(--muted); }
 .research #scope:empty { display: none; }
 .research .research-guide { margin-block: 1em; }
 .research details[open] > summary { margin-block-end: 0.55em; }
@@ -49,7 +49,7 @@
 .research #results table { font-size: 0.86em; margin-top: 0; line-height: 1.45; }
 .research #results th:first-child { width: 24%; }
 .research #results th:last-child { width: 21%; }
-.research #results tbody th { font-weight: 400; border-block-start: 1px solid var(--rule); border-block-end: none; }
+.research #results tbody th { font-weight: 400; border-block-end: none; }
 .research #results :is(th, td) { padding-block: 0.8em; }
 .research .row-title { display: block; }
 .research .qualification { font-style: italic; margin-top: 0.45em; }
@@ -71,12 +71,16 @@
 .research .source-entry details { margin-top: 0.45em; }
 .research .page-link { display: block; font-family: var(--font-label); }
 .research .source-entry blockquote { margin: 0.5em 0; padding-left: 0.9em; border-left: 2px solid var(--rule-strong); }
+@media (width > 900px) {
+  .research #results tbody th { border-block-start: 1px solid var(--rule); }
+}
 @media (max-width: 900px) {
   .research #results :is(table,tbody,tr,th,td) { display: block; }
   .research #results thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .research #results th:first-child { width: auto; }
   .research #results :is(th,td) { padding: 0.3em 0.5em; border: none; }
-  .research #results tr { border-top: 1px solid var(--rule); padding: 0.6em 0; }
+  .research #results tr { padding: 0.6em 0; }
+  .research #results tr + tr { border-top: 1px solid var(--rule); }
   .research #results table { font-size: 1em; }
   .research #filters { grid-template-columns: minmax(0,1fr); }
 }
@@ -89,13 +93,9 @@
   }
   .research-mobile a {
     flex: 1;
-    display: grid;
-    place-items: center;
-    min-height: 44px;
     border: 1px dotted var(--rule-strong);
     text-decoration: none;
     font-variant-caps: small-caps;
     font-weight: 600;
   }
-  .research-mobile [aria-current] { background: var(--wash); border-style: solid; }
 }
