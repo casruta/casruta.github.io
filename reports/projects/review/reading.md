@@ -69,3 +69,11 @@ The independent AI reader reread the openings and both abstracts.
 The reader flagged a possible ambiguity about the three reversals. The independent AI verifier checked [the outcomes](../data/outcomes.csv) and distinguished those three cases from Trans Mountain, which won renewed approval. The count covers proposals, including Mary River’s expansion and Northern Gateway’s two pipelines as one proposal. At Northern Gateway, Cabinet chose rejection after the court overturned the approval.
 
 The verifier also checked Local 144’s brief (DM1984, pages 2 and 18, records R007 and R009). I corrected line 5 in both editions to describe support and a request for environmental safeguards, as recorded in [the support table](../data/clean/support.csv). The brief does not establish that the union made its support conditional.
+
+## Why the author asked the question
+
+At the author’s request, the abstract opens with a personal observation about voters, a prior impression and a question about competing interests. The author supplied those observations. The study did not poll voters or classify the parties as a majority or minority.
+
+An independent AI reader reviewed the openings, then the two abstracts. The reader asked whether the selected disputes could establish how often environmental objections stalled projects nationally. A separate AI verifier checked the scope and the evidence for the outcomes. Both editions now state the limits on frequency and public support. The [17 outcomes](../data/outcomes.csv) and the findings remain unchanged. The reader’s final interpretation follows.
+
+> The author’s initial impression prompted a review of 17 selected Canadian development disputes. Fourteen proposals stopped through six refusals, three overturned approvals and five withdrawals or abandonments. In the other three disputes, two pipelines entered service and a mill closed. The clearest links between opposition and outcomes came from two appeals and one vote. Both abstracts explain that these cases cannot establish how often environmental objections stalled projects nationwide or how many Canadians supported or opposed each proposal.

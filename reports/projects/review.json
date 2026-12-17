@@ -1,6 +1,6 @@
 {
   "reviewed_files": {
-    "README.md": "4eed9c58dec7a6e682cefec4a2bd880576a10af207cb5967c87c73c4a8584cba",
+    "README.md": "db8e183ca75c92c3182184ca7475133b7fa488e71c3615f2543b118855e2ad46",
     "brief.pdf": "a78ca085e9ff27de89da709ac636f9f43c898381cd074276a437b309372864a8",
     "data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "data/costs.csv": "8d7f50bf3bc23abd11ee43cfdad6cfa1cad3e52036ec2253a695c74f5b67b61d",
@@ -23,16 +23,16 @@
     "guide.md": "964c07bebbc4449a706043b09fc7a2e36564345d82fa83a741a9e0cb60864804",
     "methods.md": "3e1bdc0dafea3d8169f5b0ac9004ac91f8ddfcf0e4b498788e08b7c31ee03b4b",
     "review/draft-reading.txt": "f1c383ed70f995bf94708a35340023b867036c563d9f8225d582248bb166bc30",
-    "review/openings.txt": "085eb373e30d1f163f02297f5da179518e3714ab9dab6194ba520a10c4c9ed7d",
-    "review/reading.md": "fc9344d55cf03b8b04924b3293056eeab2986652e372f44a3f2f6a99b6c687a0"
+    "review/openings.txt": "2ba45406984ceaf228ddf0785c2125405e925eb0e7005c0322c7dc28f4fae37e",
+    "review/reading.md": "c920c0943989c498f588cb5a9238c8c5fa3f7477652fe388170bf866fd4f4206"
   },
   "editorial": {
-    "report_sha256": "4eed9c58dec7a6e682cefec4a2bd880576a10af207cb5967c87c73c4a8584cba",
+    "report_sha256": "db8e183ca75c92c3182184ca7475133b7fa488e71c3615f2543b118855e2ad46",
     "record": "review/reading.md",
     "decision": "pass",
     "point_first": {
       "outline": "review/openings.txt",
-      "reading": "Across 17 selected Canadian development disputes, the study traces who stopped 14 proposals and how opponents influenced those decisions, while the other three disputes involved two pipelines that entered service and an operating mill that closed.",
+      "reading": "The author’s initial impression prompted a review of 17 selected Canadian development disputes. Fourteen proposals stopped through six refusals, three overturned approvals and five withdrawals or abandonments. In the other three disputes, two pipelines entered service and a mill closed. The clearest links between opposition and outcomes came from two appeals and one vote. Both abstracts explain that these cases cannot establish how often environmental objections stalled projects nationwide or how many Canadians supported or opposed each proposal.",
       "decision": "pass"
     },
     "figures": {

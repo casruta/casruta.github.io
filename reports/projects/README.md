@@ -2,7 +2,11 @@
 
 ## Abstract
 
-**I examined 17 Canadian development disputes to find out who stopped projects and how.** I traced legal challenges, regulatory hearings and votes such as the Saugeen Ojibway Nation’s rejection of a nuclear waste site. At Énergie Saguenay, Équiterre opposed the gas terminal and Local 144 of the pipe trades union backed construction and called for environmental safeguards. Quebec and Ottawa rejected the terminal. Neither identified a single submission as decisive.
+**An unexpected point of agreement piqued my interest in Bill C-39.** I noticed that many voters on both the left and the right worried about giving Ottawa more power to decide which projects go ahead.
+
+I had a vague impression that environmental concerns often stalled projects. I pictured environmentalists working alongside Indigenous communities to press governments to reject proposals. That got me thinking, “Should the interests of the many outweigh the interests of the few?”
+
+**I examined 17 Canadian development disputes to find out who actually stopped projects and how.** I could trace decisions through court rulings, regulatory hearings and community votes. These cases couldn’t tell me how often environmental objections stalled projects across Canada or how many Canadians supported or opposed each proposal.
 
 **Between November 2015 and December 2026, governments, regulators, courts, a tribunal and developers stopped 14 proposed projects.** Federal ministers, British Columbia ministers, Quebec’s cabinet and the Alberta Energy Regulator refused six proposals. In three other cases, the Supreme Court of Canada, the Federal Court of Appeal and Ontario’s Environmental Review Tribunal each overturned one approval. Developers withdrew or abandoned the remaining five proposals. The 14 proposals covered six mining projects, three pipeline projects, two gas terminals, a wind farm, a nuclear waste repository and an offshore survey. In the other three disputes, the Trans Mountain expansion and Coastal GasLink entered service, and Northern Pulp closed its mill.
 

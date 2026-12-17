@@ -115,7 +115,13 @@ describe("Blog build", () => {
       assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
       assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
       for (const edition of [doc, french]) {
-        const outcome = edition.querySelector("#abstract + p + p");
+        const motivation = edition.querySelector("#abstract + p");
+        assert.match(motivation.textContent, edition === doc
+          ? /voters on both the left and the right/ : /à gauche comme à droite/);
+        assert.match(motivation.nextElementSibling.textContent, edition === doc
+          ? /Should the interests of the many outweigh the interests of the few\?/
+          : /Les intérêts du plus grand nombre devraient-ils l’emporter sur ceux de quelques-uns\s*\?/);
+        const outcome = edition.querySelector("#key-findings").previousElementSibling;
         const opening = outcome.querySelector("strong").textContent;
         assert.match(opening, edition === doc
           ? /governments.*developers stopped 14/
