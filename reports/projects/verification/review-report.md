@@ -1,0 +1,28 @@
+# Verification of the Canadian project data
+
+Reviewed 17 December 2026. The nine tables contain 351 distinct records. Opposition and support repeat 184 action IDs as filtered views. The article covers 17 selected disputes, including 14 proposals that stopped, two pipelines that opened and one mill that closed. These cases cannot estimate a national rate.
+
+## Checks on records
+
+| Coverage | Check |
+| --- | --- |
+| 803 case passages | The archive matched 781 excerpts after text normalization, 21 by optical character recognition and one by comparing the cells of the original table. |
+| 136 Alberta files | All file hashes matched. Checks also located paragraph markers in 52 files and amounts in two orders. The remaining 82 received file integrity checks. |
+| Four parliamentary records | Both languages matched the recorded assent date and the specified legislative phrases in the House text. |
+| 53 additional references | Checked 32 judicial passages, 16 decision passages and five project passages against the original records. |
+
+The 943 references map to 474 library entries. Several passages can share a document. Two Supreme Court judgments share a single volume. A file hash identifies a particular copy. It does not prove that a claim is true or guarantee that a publisher will keep a URL accessible.
+
+## Independent AI review
+
+Separate AI reviewers checked the original register, the article’s principal counts, all 17 project descriptions, 18 interventions, 67 dated events, seven legislative entries and 15 selected judgments. They compared the action subsets with the 210 recorded actions. The judicial review checked panel membership, written reasons, dissents, remedies and subsequent events. Two scanned signatures were inspected visually. The source review checked all 803 passage references against the research register, screened the 333 document introductions and checked selected descriptions against full texts. This was not independent human peer review.
+
+The review corrected the Energy East filing date, clarified the remedy in the Keystone XL appeal and added a direct reference for the Morrison refusal. The discrepancy register records other corrections, including an unresolved difference between the printed Sweetgrass notice year and its registry date. The entry discloses both and the comparison follows the registry. No material finding relies on resolving that difference.
+
+## Scope and limits
+
+- A filing shows what a participant requested. A court order may reopen the process. A later government or company decision requires separate evidence.
+- Énergie Saguenay and Frontier have documented outcomes. The evidence does not establish that the named groups caused them.
+- Court records include earlier context, three U.S. rulings on Keystone XL and two Line 9 comparison rulings outside the 17 disputes. These selections cannot establish a judge’s general views.
+- Legislative timing follows the House third-reading text used in the study. Royal assent and the order bringing the energy provisions into force are separate events.
+- The automated checks verify consistency and the presence of evidence. They cannot independently determine the meaning of legal reasons, resolve every disputed fact or replace a fresh review when sources change.

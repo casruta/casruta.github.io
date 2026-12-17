@@ -7,9 +7,6 @@ layout: base.njk
     {% if subtitle %}
       <p class="post-subtitle">{{ subtitle }}</p>
     {% endif %}
-    {% if reportKey == "projects" %}
-      <p class="post-subtitle"><a href="{{ page.url }}sources/" hreflang="en">Browse the source library</a></p>
-    {% endif %}
     {% if reportSource %}
       <p class="post-subtitle"><a href="{{ reportSource }}" data-report-hash="{{ reportHash }}" data-report-key="{{ reportKey }}" data-report-repo="{{ reportRepo }}" data-report-directory="{{ reportDirectory }}">Read the original README on GitHub</a></p>
     {% endif %}

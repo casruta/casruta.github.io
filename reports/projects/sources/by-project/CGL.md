@@ -112,7 +112,7 @@ The company reported mechanical completion in November 2023.
 
 [TC Energy Corporation](<https://www.tcenergy.com/announcements/2026/2026-09-29-coastal-gaslink-phase-2-to-proceed-following-lng-canada-final-investment-decision/>) · 2026-09-29
 
-TC Energy describes current gas flows and a proposed second phase.
+TC Energy reports current gas flows and announces that Coastal GasLink Phase 2 will proceed.
 
 **D046** · Second paragraph on current flows, before compressor expansion
 

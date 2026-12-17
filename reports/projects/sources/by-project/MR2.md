@@ -345,7 +345,7 @@ Baffinland identified Route 3 as its preferred railway alignment.
 
 [Mittimatalik Hunters and Trappers Organization](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=332141&applicationid=124701>) · 2020-12-17
 
-Mittimatalik hunters asked the board to consider vaccine availability when scheduling proceedings.
+Mittimatalik hunters sought a postponement until vaccines were widely available and travel and gathering restrictions lifted.
 
 **B181** · PDF p. 1, Notice of motion, request 1(a)
 

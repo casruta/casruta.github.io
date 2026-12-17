@@ -22,7 +22,7 @@ The authorization covers about 16,173 km of two-dimensional seismic surveying.
 
 ## A201 · Clyde River (Hamlet) v. Petroleum Geo-Services Inc., 2017 SCC 40, [2017] 1 S.C.R. 1069
 
-[Supreme Court of Canada](<https://publications.gc.ca/collections/collection_2018/csc-scc/JU1-1-2017-1-4.pdf>) · 2017-10-30
+[Supreme Court of Canada](<https://publications.gc.ca/collections/collection_2018/csc-scc/JU1-1-2017-1-4.pdf>) · 2017-07-26 (amended 2017-10-30)
 
 The Supreme Court explains why consultation fell short at Clyde River. The same volume contains the contrasting Line 9 judgment.
 
@@ -92,7 +92,7 @@ The docket tracks the appeal from permission to proceed to cancellation of the s
 
 [Federal Court of Appeal](<https://publications.gc.ca/collections/collection_2016/cmf-fja/JU1-2-1-2016-3-2.pdf>) · 2015-08-17
 
-The Federal Court of Appeal dismissed the challenge to seismic testing. The Supreme Court later reversed that result.
+The Federal Court of Appeal dismissed the challenge to seismic testing.
 
 **A206** · paras. 12–16 and 18–27, municipal corporation, harvesters’ organization and standing (PDF p. 29)
 

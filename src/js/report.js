@@ -49,6 +49,11 @@ export function renderReport(markdownIt, text, repo, translations, directory = "
     .replace(/<p>&lt;details&gt;\s*&lt;summary&gt;([^<>]+)&lt;\/summary&gt;<\/p>/g, "<details><summary>$1</summary>")
     .replace(/<p>&lt;\/details&gt;<\/p>/g, "</details>");
   if (directory === "reports/projects/") {
+    // Relative URLs keep the article and its research pages in the same language.
+    const tools = translations
+      ? '<nav class="research-mobile" aria-label="Documents de recherche"><a href="data/">Données</a><a href="sources/">Sources</a></nav>'
+      : '<nav class="research-mobile" aria-label="Research material"><a href="data/">Data</a><a href="sources/">Sources</a></nav>';
+    body = body.replace('<h2 id="data-sources">', tools + '<h2 id="data-sources">');
     body = body.replace('<h2 id="introduction">', () => projectApproval(!!translations) + '<h2 id="introduction">');
   }
   if (pending) body = "<p><em>Certains passages récemment modifiés sont encore en anglais.</em></p>" + body;

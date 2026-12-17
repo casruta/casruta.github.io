@@ -747,11 +747,11 @@ The Commission announced a hearing for Saamis Solar.
 
 - [Alberta comparison · 27788](../../data/notices.csv) · 27788-F0081 — Additional hearing notice. The comparison uses the first recorded notice.
 
-## 28641-F0011 · Valhalla Solar · Notice of application
+## 28641-F0011 · Viking Solar Project (Valhalla Solar) · Notice of application
 
 [Alberta Utilities Commission](<https://prd-api-efiling20.auc.ab.ca/Anonymous/DownloadPublicDocumentAsync/803802>) · 2024-03-18
 
-The Commission gave public notice of the Valhalla Solar application.
+The application notice uses Viking Solar Project. The decision calls it Valhalla Solar Farm.
 
 **28641-F0011** · Proceeding 28641
 
@@ -1334,7 +1334,7 @@ The Commission announced a hearing for Sweetgrass Solar and Energy Storage.
 
 **Use in the analysis**
 
-- [Alberta comparison · 29372](../../data/notices.csv) · 29372-F0047 — First hearing notice for the timing comparison. The underlying records disagree on the hearing notice date.
+- [Alberta comparison · 29372](../../data/notices.csv) · 29372-F0047 — First hearing notice for the timing comparison. The index gives 10 January 2025. Page 3 of the notice gives 10 January 2024. The comparison uses the index date.
 
 ## 29712-F0005 · Stettler Solar and Storage · Notice of application
 

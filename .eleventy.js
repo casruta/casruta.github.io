@@ -21,7 +21,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget("translations/");
   eleventyConfig.addWatchTarget("reports/");
   eleventyConfig.addPassthroughCopy({
-    "reports/projects/sources/index.html": "posts/canadian-development-projects/sources/index.html",
+    "reports/projects/data/clean/*.csv": "posts/canadian-development-projects/data/",
+    "reports/projects/verification/review-report.md": "posts/canadian-development-projects/data/review-report.md",
+    "reports/projects/verification/claims.csv": "posts/canadian-development-projects/data/claims.csv",
+    "reports/projects/data/supporting/*.csv": "posts/canadian-development-projects/data/",
+    "reports/projects/verification/receipts.csv": "posts/canadian-development-projects/data/receipts.csv",
   });
   for (const key of Object.keys(reports)) {
     eleventyConfig.addPassthroughCopy({ ["translations/" + key + ".fr.json"]: "fr/" + key + ".json" });

@@ -44,6 +44,9 @@
     <link rel="stylesheet" href="/css/tokens.css?v={{ build }}" />
     <link rel="stylesheet" href="/css/typography.css?v={{ build }}" />
     <link rel="stylesheet" href="/css/style.css?v={{ build }}" />
+    {% if reportKey == "projects" or researchPage %}
+      <link rel="stylesheet" href="/css/research.css?v={{ build }}" />
+    {% endif %}
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>

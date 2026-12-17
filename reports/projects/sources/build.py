@@ -79,7 +79,7 @@ def cases():
             for _, label, name, line, key, text in use[code]:
                 item = links.setdefault((name, line), [label, name, line, key, text, []])
                 item[-1].append(code)
-        yield dict(pid=pid, title=title, publisher=r['publisher'], date=r['release'] or 'Undated',
+        yield dict(pid=pid, title=title, publisher=r['publisher'], date=('2017-07-26 (amended 2017-10-30)' if '2017 SCC 40' in title else r['release'] or 'Undated'),
                    url=r['url'], intro=intro, parts=parts, uses=list(links.values()),
                    sha=sha, retrieved=r['retrieved'])
 
@@ -117,11 +117,14 @@ def alberta():
             note = ('First hearing notice for the timing comparison.' if notice['first_hearing_notice'] == r['date']
                     else 'Additional hearing notice. The comparison uses the first recorded notice.')
             if notice['hearing_date_conflict'] == '1':
-                note += ' The underlying records disagree on the hearing notice date.'
+                note += ' The index gives 10 January 2025. Page 3 of the notice gives 10 January 2024. The comparison uses the index date.'
         else:
             assert r['document_type'] == 'Notice of application'
             intro = f"The Commission gave public notice of the {ruling['plant']} application."
             note = 'The timing comparison counts calendar days from the application notice to the initial decision.'
+            if key == '28641-F0011':
+                title = 'Viking Solar Project (Valhalla Solar) · Notice of application'
+                intro = 'The application notice uses Viking Solar Project. The decision calls it Valhalla Solar Farm.'
         n = line if table == 'documents' else next(i for i, row in enumerate(rows(table), 2) if row['initial_file'] == pid)
         yield dict(pid='AB', title=title, publisher='Alberta Utilities Commission', date=r['date'],
                    url=r['url'], intro=intro, parts=[[key, where, '']],

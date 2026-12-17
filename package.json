@@ -5,6 +5,9 @@
   "description": "A minimal Eleventy blog",
   "scripts": {
     "start": "eleventy --serve",
+    "verify:projects": "python3 -B reports/projects/verification/validation.py",
+    "prebuild": "npm run verify:projects",
+    "pretest": "npm run verify:projects",
     "build": "eleventy",
     "test": "node --test test/*.test.js"
   },

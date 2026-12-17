@@ -56,11 +56,11 @@ describe("Blog build", () => {
       const french = read("/fr/posts/canadian-development-projects/index.html");
       assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
       assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
-      const library = "/posts/canadian-development-projects/sources/";
-      assert.equal(readFileSync(join(SITE, library, "index.html"), "utf8"),
-        readFileSync(join(ROOT, "reports/projects/sources/index.html"), "utf8"));
       for (const edition of [doc, french]) {
-        assert.equal(edition.querySelector(".post-header a[hreflang=en]").getAttribute("href"), library);
+        const base = (edition === doc ? "" : "/fr") + "/posts/canadian-development-projects/";
+        assert.deepEqual([...edition.querySelectorAll(".research-nav a")].map(a => a.href),
+          [base + "data/", base + "sources/"]);
+        assert.equal(edition.querySelector("#data-sources").previousElementSibling.className, "research-mobile");
         const text = edition.querySelector(".post-content").textContent;
         for (const term of ["Transition Initiative Kenora", "Raincoast Conservation Foundation",
           "Grassy Mountain Group", "110 km", "670 km", "Kincardine", "Northern Pulp"]) {
@@ -124,11 +124,58 @@ describe("Blog build", () => {
       globalThis.document = doc;
       try {
         await refreshReport();
-        assert.equal(fetch.mock.calls[0].arguments[0], raw + "README.md");
+        // Never refresh the article independently of the reviewed site bundle.
+        assert.equal(fetch.mock.calls.length, 0);
       } finally {
         delete globalThis.document;
         doc.defaultView.close();
       }
+    });
+
+    it("connects each clean record to sources in the matching language and project", () => {
+      const slug = "/posts/canadian-development-projects/";
+      for (const language of ["", "/fr"]) {
+        const base = language + slug;
+        const data = read(base + "data/index.html");
+        const sources = read(base + "sources/index.html");
+        for (const page of [data, sources]) {
+          assert.equal(page.documentElement.lang, language ? "fr" : "en");
+          assert.equal(page.querySelectorAll(".research-nav").length, 1);
+          assert.ok(page.querySelector('link[href^="/css/research.css"]'));
+          assert.ok(page.querySelector(".masthead"));
+          assert.equal(page.querySelectorAll(".research-mobile a").length, 2);
+          assert.equal(page.querySelector(".research-nav a[aria-current]").textContent,
+            page === sources ? "Sources" : language ? "Données" : "Data");
+          assert.equal(page.querySelector(".research-mobile a[aria-current]").textContent,
+            page.querySelector(".research-nav a[aria-current]").textContent);
+        }
+        const payload = doc => JSON.parse(doc.getElementById("research-payload").textContent);
+        const { tables } = payload(data);
+        const { records } = payload(sources);
+        assert.equal(payload(data).records, undefined);
+        assert.equal(records.length, 474);
+        const refs = new Map(records.flatMap(r => r.parts.map(([code]) => [code, r])));
+        assert.equal(refs.size, 943);
+        assert.equal(Object.keys(tables).length, 9);
+        for (const [key, rows] of Object.entries(tables)) {
+          assert.equal(readFileSync(join(SITE, slug, "data", key + ".csv"), "utf8"),
+            readFileSync(join(ROOT, "reports/projects/data/clean", key + ".csv"), "utf8"));
+          for (const row of rows) {
+            for (const code of row.sources.split("|")) {
+              const ref = refs.get(code);
+              assert.equal(ref.pid, row.project_id);
+              assert.ok(ref.checks[code]);
+              assert.ok(ref.related[key].includes(row.id));
+            }
+          }
+        }
+        for (const a of data.querySelectorAll("a[download][href]")) {
+          assert.ok(existsSync(join(SITE, a.getAttribute("href"))));
+        }
+        sources.defaultView.close();
+        data.defaultView.close();
+      }
+      assert.equal(read("/posts/alberta-weather/index.html").querySelector(".research-nav"), null);
     });
 
     for (const [key, report] of Object.entries(reports)) {

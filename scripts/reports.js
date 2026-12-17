@@ -44,6 +44,7 @@ export const reports = {
 
 export function readReport(key) {
   const path = process.env[key.toUpperCase() + "_README"];
+  if (key === "projects") return readFileSync(join(reports[key].directory, "README.md"), "utf8");
   if (path) return readFileSync(path, "utf8");
   if (process.env.REPORT_DIR) return readFileSync(join(process.env.REPORT_DIR, key + ".md"), "utf8");
   const { directory } = reports[key];
