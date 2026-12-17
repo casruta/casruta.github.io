@@ -115,6 +115,16 @@ describe("Blog build", () => {
       assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
       assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
       for (const edition of [doc, french]) {
+        const outcome = edition.querySelector("#abstract + p + p");
+        const opening = outcome.querySelector("strong").textContent;
+        assert.match(opening, edition === doc
+          ? /governments.*developers stopped 14/
+          : /gouvernements.*promoteurs ont mis fin à 14/);
+        for (const actor of ["Alberta Energy Regulator", ...(edition === doc
+          ? ["Supreme Court of Canada", "Federal Court of Appeal", "Environmental Review Tribunal"]
+          : ["Cour suprême du Canada", "Cour d’appel fédérale", "Tribunal de l’environnement"])]) {
+          assert.ok(outcome.textContent.includes(actor), actor);
+        }
         const base = (edition === doc ? "" : "/fr") + "/posts/canadian-development-projects/";
         assert.deepEqual([...edition.querySelectorAll(".research-nav a")].map(a => a.href),
           [base + "data/", base + "sources/"]);

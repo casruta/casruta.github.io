@@ -57,3 +57,15 @@ An independent AI reader read the new openings first.
 > Of 17 selected Canadian development disputes, 14 proposals stopped through overturned approvals, refusals or withdrawals, with the clearest links to opposition in two appeals and one vote, and Bill C-39 could shorten some federal reviews while allowing exclusions and preserving the duty to consult.
 
 The reader then identified who refused six proposals, who overturned three approvals and who withdrew or abandoned five proposals. A separate AI verifier confirmed the breakdown in [the 17 outcomes](../data/outcomes.csv) and checked [the timing rules](../data/clean/legislation.csv), records L04–L07. Both editions now distinguish the Commission’s duty to disclose exclusions and extensions from the minister’s power to extend a deadline for consultation.
+
+## Who made the decision?
+
+At line 7, “I identified” described the researcher's work. Readers needed the next sentence to learn who acted. The new opening names the decision makers by type. Both editions give the institutions and the six refusals, three overturned approvals and five developer decisions immediately afterward.
+
+The independent AI reader reread the openings and both abstracts.
+
+> Across 17 selected Canadian development disputes, the study traces who stopped 14 proposals and how opponents influenced those decisions, while the other three disputes involved two pipelines that entered service and an operating mill that closed.
+
+The reader flagged a possible ambiguity about the three reversals. The independent AI verifier checked [the outcomes](../data/outcomes.csv) and distinguished those three cases from Trans Mountain, which won renewed approval. The count covers proposals, including Mary River’s expansion and Northern Gateway’s two pipelines as one proposal. At Northern Gateway, Cabinet chose rejection after the court overturned the approval.
+
+The verifier also checked Local 144’s brief (DM1984, pages 2 and 18, records R007 and R009). I corrected line 5 in both editions to describe support and a request for environmental safeguards, as recorded in [the support table](../data/clean/support.csv). The brief does not establish that the union made its support conditional.

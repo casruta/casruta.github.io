@@ -23,7 +23,7 @@
     }
   },
   "files": {
-    "reports/projects/README.md": "47aa287975c33ee14ee0e2b8b5fd616aa0732b9451f7205f52372e8b34818a8c",
+    "reports/projects/README.md": "4eed9c58dec7a6e682cefec4a2bd880576a10af207cb5967c87c73c4a8584cba",
     "reports/projects/check.py": "5455eb17b2b0ff8958d009e8c0221ad0a8d1b7a4b6ecd9d5f37e25dd81e34244",
     "reports/projects/data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "reports/projects/data/clean/approvals.csv": "52cfbe494df419eb2dbd56cf32424ab69991a75687cb201d1df9e91c95bf1c68",
@@ -55,7 +55,7 @@
     "reports/projects/data/time.csv": "f3daa1f6e87084ac4f2c960b38427b17bd945c0550ef163c71335e0fc0f19df8",
     "reports/projects/guide.md": "964c07bebbc4449a706043b09fc7a2e36564345d82fa83a741a9e0cb60864804",
     "reports/projects/methods.md": "3e1bdc0dafea3d8169f5b0ac9004ac91f8ddfcf0e4b498788e08b7c31ee03b4b",
-    "reports/projects/review.json": "979ed932db96edb893c3ee2fe3d9a0abb911f546e7120a18e9db5819f4be085d",
+    "reports/projects/review.json": "a496ad90fa8e9f1cc99814401a1a5ff3328a4d75498fa803695be5666caa94d2",
     "reports/projects/sources/build.py": "e986eac9589ddf83184ade994df14b07f8378562c1ddb98aacadf7b1bba65cab",
     "reports/projects/sources/introductions.csv": "d9835a33f7906696b1a6bb5205bd85c4437491b0301cf8f2b9ee52afbb708acd",
     "reports/projects/sources/passages.csv": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb",
@@ -71,7 +71,7 @@
     "src/js/project-approval.js": "a96868cf8d76c36cfd22b00b91401075de625450fbd2faaf176f580bc858aa76",
     "src/js/research.js": "cc64acb00c7f19a8a45dec85cd69f7f2b8f1e609bdc43fd0ab57d78a5a7c0639",
     "src/research.njk": "258d393f366c250857fe1f02de1e824098121fa2d5282c820abbf1ef51f10935",
-    "translations/projects.fr.json": "40d8f2d97601ab712cdff9e416eb8c962bd7cbbee90a57da279d2bac4ace3b10",
+    "translations/projects.fr.json": "9b21283f7b1cf8fcb0f28a32792b14fb7c36450bdde1c469d956e9ce9662db9a",
     "translations/ui.fr.json#research": "309ebf65aec99dabb88d92e7a27a67be4ecc87de9a37ee6212ccf9a1e5ef37fe"
   },
   "editorial_review": {
