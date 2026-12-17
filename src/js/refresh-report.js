@@ -1,8 +1,8 @@
 import { renderReport } from "./report.js";
 
 export async function refreshReport() {
-  const { reportKey, reportRepo, reportHash } = document.querySelector("[data-report-hash]").dataset;
-  const raw = "https://raw.githubusercontent.com/casruta/" + reportRepo + "/main/";
+  const { reportKey, reportRepo, reportHash, reportDirectory = "" } = document.querySelector("[data-report-hash]").dataset;
+  const raw = "https://raw.githubusercontent.com/casruta/" + reportRepo + "/main/" + reportDirectory;
   const response = await fetch(raw + "README.md", {
     cache: "no-cache", credentials: "omit", signal: AbortSignal.timeout(3500)
   });
@@ -14,7 +14,7 @@ export async function refreshReport() {
   await import("./markdown-it.min.js");
   const french = document.documentElement.lang === "fr";
   const translations = french ? await (await fetch("/fr/" + reportKey + ".json")).json() : null;
-  const body = renderReport(window.markdownit, text, reportRepo, translations);
+  const body = renderReport(window.markdownit, text, reportRepo, translations, reportDirectory);
   const content = document.querySelector(".post-content");
   content.innerHTML = body;
   const minutes = Math.max(1, Math.round(content.textContent.trim().split(/\s+/).length / 200));

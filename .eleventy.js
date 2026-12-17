@@ -19,6 +19,7 @@ export default function (eleventyConfig) {
   eleventyConfig.dataFilterSelectors.add("french");
   eleventyConfig.on("eleventy.after", buildFrench);
   eleventyConfig.addWatchTarget("translations/");
+  eleventyConfig.addWatchTarget("reports/");
   for (const key of Object.keys(reports)) {
     eleventyConfig.addPassthroughCopy({ ["translations/" + key + ".fr.json"]: "fr/" + key + ".json" });
   }

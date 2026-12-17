@@ -1,4 +1,5 @@
-import { reports } from "../scripts/reports.js";
+import { reports, readReport } from "../scripts/reports.js";
+import { refreshReport } from "../src/js/refresh-report.js";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { execSync } from "node:child_process";
@@ -46,6 +47,34 @@ describe("Blog build", () => {
       }
     });
 
+    it("keeps the Canadian project charts, data and refresh in the article directory", async t => {
+      const doc = read("/posts/canadian-development-projects/index.html");
+      const raw = "https://raw.githubusercontent.com/casruta/casruta.github.io/main/reports/projects/";
+      const source = "https://github.com/casruta/casruta.github.io/blob/main/reports/projects/";
+      const charts = [...doc.querySelectorAll(".post-content img")];
+      assert.deepEqual(charts.map(img => img.src), [raw + "figures/time.png", raw + "figures/positions.png"]);
+      const files = [...doc.querySelectorAll(".post-content a")].map(a => a.href)
+        .filter(url => url.startsWith(source)).map(url => url.slice(source.length));
+      for (const expected of ["brief.pdf", "methods.md", "data/time.csv", "data/positions.csv"]) {
+        assert.ok(files.includes(expected), expected);
+      }
+      for (const file of [...files, ...charts.map(img => img.src.slice(raw.length))]) {
+        assert.ok(existsSync(join(ROOT, "reports/projects", file)), file);
+      }
+
+      const fetch = t.mock.method(globalThis, "fetch", async () => new Response(
+        readReport("projects")
+      ));
+      globalThis.document = doc;
+      try {
+        await refreshReport();
+        assert.equal(fetch.mock.calls[0].arguments[0], raw + "README.md");
+      } finally {
+        delete globalThis.document;
+        doc.defaultView.close();
+      }
+    });
+
     for (const [key, report] of Object.entries(reports)) {
       it("mirrors both editions of " + key + " and keeps the source links", () => {
         const file = "/posts/" + report.slug + "/index.html";
@@ -62,7 +91,8 @@ describe("Blog build", () => {
         const source = en.querySelector("[data-report-hash]");
         assert.equal(source.dataset.reportRepo, report.repo);
         assert.equal(source.dataset.reportKey, key);
-        assert.equal(source.href, "https://github.com/casruta/" + report.repo + "/blob/main/README.md");
+        assert.equal(source.dataset.reportDirectory, report.directory || "");
+        assert.equal(source.href, "https://github.com/casruta/" + report.repo + "/blob/main/" + (report.directory || "") + "README.md");
         assert.equal(JSON.parse(readFileSync(join(SITE, "report-hashes.json")))[key], source.dataset.reportHash);
         assert.match(fr.querySelector(".read-time").textContent, /min de lecture/);
         for (const [selector, attr] of [["a", "href"], ["img", "src"], ["h2, h3", "id"]]) {

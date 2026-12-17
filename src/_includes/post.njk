@@ -8,7 +8,7 @@ layout: base.njk
       <p class="post-subtitle">{{ subtitle }}</p>
     {% endif %}
     {% if reportSource %}
-      <p class="post-subtitle"><a href="{{ reportSource }}" data-report-hash="{{ reportHash }}" data-report-key="{{ reportKey }}" data-report-repo="{{ reportRepo }}">Read the original README on GitHub</a></p>
+      <p class="post-subtitle"><a href="{{ reportSource }}" data-report-hash="{{ reportHash }}" data-report-key="{{ reportKey }}" data-report-repo="{{ reportRepo }}" data-report-directory="{{ reportDirectory }}">Read the original README on GitHub</a></p>
     {% endif %}
     <div class="post-meta">
       <span>By {{ site.author }}</span>

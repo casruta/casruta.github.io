@@ -70,11 +70,17 @@ The English research README supplies the article and its section order. Follow t
 
 ## Mirrored research
 
-The four entries in `scripts/reports.js` set the public questions, URLs and source
-repositories. Only the top-level heading is replaced. The body comes from each
-main-branch README. For a reproducible local build set `REPORT_DIR` to a folder
-containing weather.md, police.md, csi.md and education.md. Individual paths such as
-`WEATHER_README` take precedence. Without a local copy the build downloads each file.
-GitHub Actions checks all four hashes every 15 minutes. When a README changes it
-publishes the same snapshots it checked. The browser also checks the current
-article when it opens and retains the static copy if the refresh fails.
+The five entries in `scripts/reports.js` set the public questions, URLs and source
+repositories. Only the top-level heading is replaced. Four reports come from
+external main-branch READMEs. The [Canadian development projects article](reports/projects/README.md)
+and its supporting files live here. For this entry, `directory` sets the folder
+for the local build, GitHub links, images and browser refresh. Keep the trailing
+slash. Check the published extracts with `python3 reports/projects/check.py`.
+
+For a reproducible local build set `REPORT_DIR` to a folder containing weather.md,
+police.md, csi.md, education.md and projects.md. Individual paths such as
+`WEATHER_README` take precedence. Without overrides the build downloads the
+external reports and reads the local article directly. GitHub Actions checks
+all five hashes every 15 minutes. When a README changes it publishes the same
+snapshots it checked. The browser also checks the current article when it opens
+and retains the static copy if the refresh fails.

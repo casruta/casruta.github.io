@@ -11,6 +11,14 @@ export const reports = {
     fr: "Comment le climat de l’Alberta a-t-il changé?",
     hashtags: ["alberta", "climate", "weather"],
   },
+  projects: {
+    repo: "casruta.github.io",
+    directory: "reports/projects/",
+    slug: "canadian-development-projects",
+    title: "How did organized opposition change Canadian development projects?",
+    fr: "Comment l’opposition organisée a-t-elle influencé les projets de développement au Canada?",
+    hashtags: ["alberta", "canada", "energy"],
+  },
   police: {
     repo: "AB-EPS-SPENDING",
     slug: "alberta-police-spending",
@@ -38,6 +46,8 @@ export function readReport(key) {
   const path = process.env[key.toUpperCase() + "_README"];
   if (path) return readFileSync(path, "utf8");
   if (process.env.REPORT_DIR) return readFileSync(join(process.env.REPORT_DIR, key + ".md"), "utf8");
+  const { directory } = reports[key];
+  if (directory) return readFileSync(join(directory, "README.md"), "utf8");
   // Fetch a fresh snapshot when several source reports land in one release.
   const run = process.env.GITHUB_RUN_ID;
   const suffix = run ? "?run=" + encodeURIComponent(run) : "";

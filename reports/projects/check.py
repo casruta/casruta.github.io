@@ -1,0 +1,104 @@
+"""Recount the article's comparisons from the published extracts. No downloads."""
+import csv
+from datetime import date
+from decimal import Decimal
+from pathlib import Path
+from statistics import median
+
+DATA = Path(__file__).parent / "data"
+
+
+def rows(name):
+    with (DATA / (name + ".csv")).open(encoding="utf8", newline="") as stream:
+        return list(csv.DictReader(stream))
+
+
+def indexed(name, key):
+    records = rows(name)
+    result = {r[key]: r for r in records}
+    assert len(result) == len(records), name
+    return result
+
+
+def check_alberta():
+    rulings = indexed("rulings", "initial_file")
+    notices = indexed("notices", "initial_file")
+    assert len(rulings) == 51 and rulings.keys() == notices.keys()
+    assert sum(r["target"] == "yes" for r in rulings.values()) == 3
+    for key, r in rulings.items():
+        n = notices[key]
+        assert (r["issued"], r["organized"], r["outcome"]) == (
+            n["issuance"], n["request"], n["decision"])
+    for year, expected in [(False, [(15, 1), (19, 3)]), (True, [(9, 3), (7, 0)])]:
+        for group, counts in zip(("yes", "no"), expected):
+            subset = [r for r in rulings.values()
+                      if (r["year"] == "2025") == year and r["organized"] == group]
+            assert (len(subset), sum(r["outcome"] == "refusal" for r in subset)) == counts
+
+    results = {}
+    for row in rows("time"):
+        paired = row["group"] == "both notice types"
+        group = row["request"]
+        waits = [(date.fromisoformat(r["issuance"]) - date.fromisoformat(r["application_notice"])).days
+                 for r in notices.values() if r["request"] == group and r["application_notice"]
+                 and (not paired or r["first_hearing_notice"])]
+        assert len(waits) == int(row["application_notice_n"])
+        assert median(waits) == float(row["application_notice_median_days"])
+        results[paired, group] = len(waits), median(waits)
+    assert results == {(False, "yes"): (21, 322), (False, "no"): (23, 134),
+                       (True, "yes"): (20, 322.5), (True, "no"): (5, 312)}
+    payments = [Decimal(r["signed_cad"]) for r in rows("costs")
+                if r["beneficiary"] == "Indigenous" and r["initial_file"] == "27885"]
+    assert len(payments) == 2 and sum(payments) == Decimal("86441.39")
+
+
+def check_cases():
+    projects = indexed("projects", "project_id")
+    leads = {k for k, r in projects.items() if r["selection"] == "lead"}
+    assert len(projects) == 27 and len(leads) == 17
+    actions = indexed("actions", "record_id")
+    for row in rows("positions"):
+        group = [r for r in actions.values() if r["actor_class"] == row["actor_class"]]
+        adverse = {r["project_id"] for r in group if r["stance"] in ("opposition", "objection")}
+        backing = {r["project_id"] for r in group if r["stance"] in ("support", "conditional_support")}
+        assert adverse | backing <= leads
+        assert len(adverse) == int(row["adverse_files"])
+        assert len(backing) == int(row["favourable_files"])
+        assert len(adverse & backing) == int(row["both_files"])
+        if row["actor_class"] == "Indigenous":
+            assert len(adverse & backing) == 8
+    reviews = indexed("reviews", "item")
+    assert len(reviews) == 68 and len({r["project_id"] for r in reviews.values()}) == 19
+    assert sum(r["first"] == r["second"] for r in reviews.values()) == 55
+    participants = rows("participants")
+    for r in participants:
+        assert reviews[r["item"]]["reviewed_grade"] == r["grade"]
+        assert r["grade"] in ("direct", "substantial")
+    selected = [r for r in participants if r["position"] in ("opposition", "objection")
+                and "2015-11-04" <= r["action_date"] <= "2026-12-16"
+                and "2015-11-04" <= r["decision_date"] <= "2026-12-16"
+                and r["authority"] == "Canada" and r["treatment"] == "qualified"]
+    assert len(selected) == 16 and len({r["event_id"] for r in selected}) == 12
+    assert len({r["project_id"] for r in selected}) == 10
+    sources = indexed("sources", "source_id")
+    for table in ("reviews", "actions", "participants", "gateway"):
+        for record in rows(table):
+            assert set(record["sources"].split("|")) <= sources.keys()
+
+
+def check_forecasts():
+    values = {(r["scenario"], r["rate"]): int(r["npv_2012_million_cad"]) for r in rows("gateway")}
+    assert values["Base", "8%"] == 23533
+    assert values["No higher oil price", "8%"] == -209
+    assert values["Base", "8%"] - values["No higher oil price", "8%"] == 17851 + 9367 - 3476
+    assert values["Half price effect for five years", "8%"] == 3651
+    assert values["No higher oil price", "5%"] == 1632
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Run without -O so assertions are enabled.")
+    check_alberta()
+    check_cases()
+    check_forecasts()
+    print("Verified the Canadian projects article against the published extracts.")

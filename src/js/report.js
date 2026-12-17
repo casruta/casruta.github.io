@@ -1,6 +1,6 @@
-export function renderReport(markdownIt, text, repo, translations) {
-  const source = "https://github.com/casruta/" + repo + "/blob/main/";
-  const raw = "https://raw.githubusercontent.com/casruta/" + repo + "/main/";
+export function renderReport(markdownIt, text, repo, translations, directory = "") {
+  const source = "https://github.com/casruta/" + repo + "/blob/main/" + directory;
+  const raw = "https://raw.githubusercontent.com/casruta/" + repo + "/main/" + directory;
   // Keep the same deep links in both languages. Only translate exact source matches.
   const headings = Array.from(text.matchAll(/^#{2,6} +(.+)$/gm), match => match[1]);
   let pending = false;
