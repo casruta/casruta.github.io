@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {% include "theme.njk" %}
     <title>{{ title }} | casruta</title>
 
     {# ── SEO + social cards ── #}
@@ -50,10 +51,15 @@
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <nav class="languages" aria-label="Language / Langue">
-      <a lang="en" hreflang="en" href="{{ page.url }}" aria-current="page">English</a>
-      <a lang="fr" hreflang="fr" href="/fr{{ page.url }}">Français</a>
-    </nav>
+    <div class="preferences">
+      <button type="button" id="theme-toggle" role="switch" aria-checked="true" hidden>
+        <span aria-hidden="true"></span>Dark mode
+      </button>
+      <nav class="languages" aria-label="Language / Langue">
+        <a lang="en" hreflang="en" href="{{ page.url }}" aria-current="page">English</a>
+        <a lang="fr" hreflang="fr" href="/fr{{ page.url }}">Français</a>
+      </nav>
+    </div>
     <header class="masthead">
       <a class="site-badge" href="/">
         <img class="badge-icon" src="/masthead-icon.png" alt="" width="28" height="28" loading="eager" onerror="this.remove()" />

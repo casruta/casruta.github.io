@@ -44,6 +44,10 @@ and [public stylesheets](https://github.com/gwern/gwern.net/tree/master/css).
 - `src/css/typography.css` styles headings, links, and Markdown inside `.prose`, including tables, figures, code, and footnotes.
 - `src/css/style.css` styles the site shell, essay index, and reading controls.
 
+Pages open in dark mode. The switch beside the language links saves the reader’s
+choice under `casruta-theme` in local storage for both editions. When storage
+is unavailable, the switch still works on the current page. Print uses light colours.
+
 Load the files in that order. Apply `.prose` to long-form content. The typography
 works with generated or hand-written HTML. Eleventy also copies the self-hosted
 Source Serif 4, Source Sans 3, and IBM Plex Mono font files from Fontsource at

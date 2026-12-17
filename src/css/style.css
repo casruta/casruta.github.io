@@ -1,5 +1,5 @@
 /* Site shell and navigation */
-.languages, .masthead, .reading-layout, .site-footer {
+.preferences, .masthead, .reading-layout, .site-footer {
   width: calc(min(var(--page-width), 100%) - 2 * var(--gutter));
   margin-inline: auto;
 }
@@ -8,15 +8,66 @@
   margin-block: 1.75em 3rem;
 }
 
+.preferences {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  font: 0.95rem/1.4 var(--font-label);
+}
+
+#theme-toggle {
+  background: transparent;
+  color: var(--accent);
+  border: 0;
+  padding: 0 0.5rem 0 0;
+  font: inherit;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+#theme-toggle span {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 0.45rem;
+  width: 2rem;
+  padding: 2px;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+}
+
+#theme-toggle span::before {
+  content: "";
+  display: block;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+#theme-toggle[aria-checked="true"] span {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+#theme-toggle[aria-checked="true"] span::before {
+  margin-inline-start: auto;
+}
+
+@media print {
+  .preferences { display: none; }
+}
+
 .languages {
   display: flex;
-  justify-content: flex-end;
-  font: 0.95rem/1.4 var(--font-label);
-  padding-top: 0.4rem;
+  margin-inline-start: auto;
 }
 
 .languages a {
-  padding: 0.35rem 0.65rem;
+  display: grid;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 0.65rem;
 }
 
 .languages a:last-child {

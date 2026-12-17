@@ -1,6 +1,6 @@
 /* Values from Gwern.net’s published colors and initial styles. */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --paper: #fff;
   --ink: #000;
   --accent: #333;
@@ -47,8 +47,9 @@
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
     --paper: #161616;
     --ink: #f1f1f1;
     --accent: #dcdcdc;

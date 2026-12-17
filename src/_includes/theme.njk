@@ -1,0 +1,38 @@
+<meta name="color-scheme" content="dark" />
+<script id="theme-init">
+  // Restore the reader's choice before the first stylesheet loads.
+  (() => {
+    const key = 'casruta-theme';
+    const root = document.documentElement;
+    const scheme = document.querySelector('meta[name="color-scheme"]');
+    let toggle;
+
+    function apply(value) {
+      const theme = value === 'light' ? 'light' : 'dark';
+      root.dataset.theme = theme;
+      scheme.content = theme;
+      if (toggle) toggle.setAttribute('aria-checked', String(theme === 'dark'));
+    }
+
+    function restore() {
+      try { apply(localStorage.getItem(key)); } catch { /* Storage may be disabled. */ }
+    }
+
+    restore();
+    document.addEventListener('DOMContentLoaded', () => {
+      toggle = document.getElementById('theme-toggle');
+      apply(root.dataset.theme);
+      toggle.addEventListener('click', () => {
+        apply(root.dataset.theme === 'dark' ? 'light' : 'dark');
+        try { localStorage.setItem(key, root.dataset.theme); } catch { /* Keep this page usable. */ }
+      });
+      toggle.hidden = false;
+    });
+    window.addEventListener('storage', event => {
+      if (event.key === key || event.key === null) restore();
+    });
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) restore();
+    });
+  })();
+</script>

@@ -19,6 +19,42 @@ function build() {
 describe("Blog build", () => {
   before(() => build());
 
+  it("defaults to dark and restores the same reader preference in either language", async () => {
+    const key = "casruta-theme";
+    for (const [file, saved, label, initial] of [
+      ["index.html", null, "Dark mode", "dark"],
+      ["fr/posts/canadian-development-projects/index.html", "light", "Mode sombre", "light"],
+      ["posts/canadian-development-projects/sources/index.html", "invalid", "Dark mode", "dark"],
+    ]) {
+      const html = readFileSync(join(SITE, file), "utf8");
+      const { window } = new JSDOM(html, { url: "https://casruta.github.io/", runScripts: "outside-only" });
+      try {
+        const { document, localStorage } = window;
+        const toggle = document.querySelector('#theme-toggle[role="switch"]');
+        const init = document.querySelector("head #theme-init");
+        assert.ok(init.compareDocumentPosition(document.querySelector('link[rel="stylesheet"]')) &
+          window.Node.DOCUMENT_POSITION_FOLLOWING);
+        assert.equal(toggle.textContent.trim(), label);
+        assert.equal(toggle.hidden, true);
+        assert.equal(document.documentElement.dataset.theme, "dark");
+        if (saved) localStorage.setItem(key, saved);
+        window.eval(init.textContent);
+        assert.equal(document.documentElement.dataset.theme, initial);
+        await new Promise(resolve => document.addEventListener("DOMContentLoaded", resolve));
+        assert.equal(toggle.hidden, false);
+        for (const mode of [initial, initial === "dark" ? "light" : "dark"]) {
+          assert.equal(document.documentElement.dataset.theme, mode);
+          assert.equal(document.querySelector('meta[name="color-scheme"]').content, mode);
+          assert.equal(toggle.getAttribute("aria-checked"), String(mode === "dark"));
+          toggle.click();
+          assert.equal(localStorage.getItem(key), mode === "dark" ? "light" : "dark");
+        }
+      } finally {
+        window.close();
+      }
+    }
+  });
+
   it("shows one shared essay menu on every page, including empty sections", () => {
     for (const path of ["index.html", "human-written/index.html", "ai-assisted/index.html",
       "archive/index.html", "about/index.html", "posts/alberta-weather/index.html", "404.html"]) {
