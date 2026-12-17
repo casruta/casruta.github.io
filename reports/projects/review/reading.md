@@ -1,29 +1,24 @@
-# Editorial review of the 17 disputes
+# Review of the 17 disputes
 
-The [first reader report](draft-reading.txt) found a gap between the opening sentences and the question. Project labels alone left the outcome unclear. The revision names the authority or sponsor and describes the result of each dispute. The header counts distinguish project outcomes from the review of particular requests. The expense figures distinguish an interim award from the remaining balance.
+The [initial reading](draft-reading.txt) identified a gap between the question and the project labels. The revised article pairs each physical plan with a named intervention and the outcome. It separates decisions made by authorities from withdrawals by developers. The [file guide](../guide.md) follows one case from its original approval through the appeal to the final order.
 
-The stage table distinguishes the 13 construction or expansion plans from the survey. I checked the five rows against the project identifiers in the outcome records. The review of Keystone XL uses the end of 2020 for the length of pipe installed. The Kincardine record distinguishes the January vote from the June end of the assessment. A separate French-language AI reader checked the new passages for clarity and consistency with the English edition.
+A separate AI reader reviewed the [opening sentences](openings.txt), the full article and the revised abstract. The reader also checked the federal assessment for Pacific NorthWest LNG. The article links to PDF page 35, which contains printed page 22.
 
-A separate AI reader checked the [revised openings](openings.txt) and the full English article. This review addresses comprehension and internal consistency. The source checks and ruling counts are separate. No human peer review is claimed.
-
-## Final reading
+## Reader’s assessment
 
 Outline
-In 17 selected disputes, authorities refused six submitted plans and cancelled three approvals, developers withdrew three plans during review, abandoned one after approval and terminated one under construction, two pipelines opened and one operating mill closed.
+The article follows challenges by Indigenous nations, environmental groups and unions across 17 disputes in which authorities stopped nine proposals, developers abandoned five, two pipelines opened and one mill closed.
 
 Figure 1
-For the 44 Alberta wind and solar files with a dated application notice and clear objection status, the median wait was 188 days longer with a recorded objection, but the gap narrowed to 10.5 days among the 25 with hearing notices, leaving the added time caused by objections unknown.
-
-Figure 2
-All eight of the 17 files with documented Indigenous support for some part of a proposal also recorded an Indigenous objection, and only four had an Indigenous body endorse the development itself in its own name.
+All eight files with recorded Indigenous support also contained an Indigenous objection, and support could mean preferring a route, so the chart cannot tell me that eight Indigenous organizations endorsed entire projects.
 
 Review
-I read the openings before the full text. The fourteen stopped versions comprise thirteen construction or expansion proposals and one seismic survey. Approval does not mean construction began. Keystone XL had pipe in the ground, and the Mary River refusal left the original mine operating. Bill C-39 distinguishes a completeness check, a report on the application and, for at least 300 km of new right of way, a separate Cabinet decision. Neither report deadline predicts an opening date. The figures, counts and distinctions are internally consistent. I found no material issue for a new reader.
+I read the openings first, then the article and its revised abstract. The abstract explains who challenged projects, how they intervened and what happened to all 17. Each case identifies the participants, proposed work, action and result. The findings distinguish the Saugeen Ojibway Nation’s vote, which Ontario Power Generation promised to honour, from the motions at Energy East, which secured a fresh hearing. The record does not establish that those motions caused the withdrawal. The Pacific NorthWest LNG link now opens at the agency’s account of wider consultation. Bill C-39 leaves the duty to consult in place.
 
-## Additional checks
+## Checks
 
-The two figures retain the study’s checked chart files and numerical inputs. The English readability scan flagged proper names, geographic abbreviations, liquefied natural gas and AI. The project and company names retain their official forms. The study discloses AI assistance. English and French author voice and matching link destinations are checked in the site tests.
+The three descriptions in each row of the [outcomes table](../data/outcomes.csv) match the article. The project checks verify the 17 identifiers, stage totals, sector counts, participant records, source identifiers and figure inputs. They cannot establish whether an opponent caused a cancellation. That assessment depends on the underlying evidence.
 
-The source review covered one dated outcome per project and identified which requests changed a hearing, a permit, a recommendation or a sponsor’s choice. The site check found 64 distinct external destinations in the article. All responded on 17 December 2026. Publisher availability can change.
+The article retains the chart of participant positions. Its original inputs and image are unchanged. The Alberta timing comparison and the Northern Gateway financial scenarios remain in the wider study. The 74 external targets in the article responded when checked on 17 December 2026. Availability can change.
 
-Run `python3 reports/projects/check.py` from the blog root to repeat the article checks. The [review record](../review.json) covers the extracts, figures, methods, article and first-sentence reading. The independent reader's comments apply to this edition only. After a substantive edit, reassess the affected passages before updating the record.
+The English readability scan flagged names and abbreviations, plus the long sentence describing Kiggavik. The description retains the location, mine design, unit and form of the product. The English and French editions preserve the published key findings. The site tests check link order, the stage table and the singular author voice in both languages. There has been no independent human peer review.

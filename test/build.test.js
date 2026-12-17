@@ -47,7 +47,7 @@ describe("Blog build", () => {
       }
     });
 
-    it("keeps the Canadian project charts, data and refresh in the article directory", async t => {
+    it("checks the Canadian project stages, group actions, evidence and chart", async t => {
       const doc = read("/posts/canadian-development-projects/index.html");
       assert.equal(doc.querySelector("time").dateTime, "2026-12-17");
       const body = doc.querySelector(".post-content").textContent;
@@ -57,6 +57,12 @@ describe("Blog build", () => {
       assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
       assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
       for (const edition of [doc, french]) {
+        const text = edition.querySelector(".post-content").textContent;
+        for (const term of ["Transition Initiative Kenora", "Raincoast Conservation Foundation",
+          "Grassy Mountain Group", "110 km", "670 km", "Kincardine", "Northern Pulp"]) {
+          assert.ok(text.replaceAll("\u00a0", " ").includes(term), term);
+        }
+        assert.doesNotMatch(text, /\$|net benefit|bénéfice net/i);
         const stages = edition.querySelector("#introduction ~ table");
         const rows = [...stages.tBodies[0].rows];
         assert.deepEqual(rows.map(row => parseInt(row.cells[0].textContent, 10)), [6, 3, 3, 1, 1]);
@@ -78,10 +84,10 @@ describe("Blog build", () => {
       const raw = "https://raw.githubusercontent.com/casruta/casruta.github.io/main/reports/projects/";
       const source = "https://github.com/casruta/casruta.github.io/blob/main/reports/projects/";
       const charts = [...doc.querySelectorAll(".post-content img")];
-      assert.deepEqual(charts.map(img => img.src), [raw + "figures/time.png", raw + "figures/positions.png"]);
+      assert.deepEqual(charts.map(img => img.src), [raw + "figures/positions.png"]);
       const files = [...doc.querySelectorAll(".post-content a")].map(a => a.href)
         .filter(url => url.startsWith(source)).map(url => url.slice(source.length));
-      for (const expected of ["brief.pdf", "methods.md", "data/time.csv", "data/positions.csv", "data/outcomes.csv", "data/rulings-reviewed.csv"]) {
+      for (const expected of ["brief.pdf", "guide.md", "methods.md", "data/actions.csv", "data/positions.csv", "data/outcomes.csv", "data/rulings-reviewed.csv"]) {
         assert.ok(files.includes(expected), expected);
       }
       for (const file of [...files, ...charts.map(img => img.src.slice(raw.length))]) {

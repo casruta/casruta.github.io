@@ -4,7 +4,7 @@ The [article](README.md) draws on the Canadian major projects research pilot, ed
 
 ## Who did what
 
-The [17 outcomes](data/outcomes.csv) give one row per original dispute. Each row identifies selected participants, the authority or operator, a dated event and links to source identifiers. The date describes the event in that row. For example, the Coastal GasLink date marks the start of commercial tolls. It does not date the first gas flow.
+The [file guide](guide.md) walks through one case from proposal to tribunal order. The [17 outcomes](data/outcomes.csv) give one row per original dispute. Each row identifies selected participants, the authority or operator, a dated event and links to source identifiers. The last three columns give the physical plan, intervention and documented result in the article’s words. The dates in the table refer to the events described in the event column. Some accounts include events before the observation window to explain the sequence. For example, the Coastal GasLink date marks the start of commercial tolls. It does not date the first gas flow.
 
 I classified a proposal by the step that stopped that version. A federal direction and the resulting dismissal count together. A sponsor that formally ended its project after a permit loss, as TC Energy did for Keystone XL, counts as a withdrawal. Northern Pulp was an existing operation. The two operating pipelines and that mill account for the difference between 17 disputes and 14 stopped proposals.
 
@@ -18,7 +18,7 @@ The [reviewed decisions](data/rulings-reviewed.csv) answer a separate question a
 
 [Project names and selection](data/projects.csv) identify the 17 original disputes as `lead`. The other ten comprise a companion case, four registry draws, a reserve and four additional comparisons. They illustrate alternative explanations, including changes in market conditions. The 27 files have different histories and selection rules. They cannot supply the denominator for a national cancellation rate.
 
-The [source index](data/sources.csv) contains links, dates, page or paragraph references and SHA-256 checksums of the editions used for the selected case records. Match each identifier in a `sources` column to `source_id`. A vertical bar separates multiple references. Several passages can come from one document. The two charts use the original Python exports from the pilot. Their numerical inputs are [waiting times](data/time.csv) and [recorded positions](data/positions.csv).
+The [source index](data/sources.csv) contains links, dates, page or paragraph references and SHA-256 checksums of the editions used for the selected case records. Match each identifier in a `sources` column to `source_id`. A vertical bar separates multiple references. Several passages can come from one document. The article uses the original Python chart of participant positions. The Alberta timing chart remains available in the research files. Their numerical inputs are [waiting times](data/time.csv) and [recorded positions](data/positions.csv).
 
 ## Alberta
 
@@ -70,4 +70,4 @@ Parliament records royal assent on 16 December 2026 for the [Building Canada Str
 
 Run `python3 reports/projects/check.py` from the blog root using the Python standard library. The check reconstructs the stage and sector counts, medians from dates, refusal counts, position overlaps, review counts, awards and forecast comparisons. The underlying pilot separately checked original documents and calculations. I used its audited extracts because the question concerns specific dated decisions. A regression on these selected files would leave project complexity, missing applications and unequal follow-up unresolved.
 
-The [editorial review](review/reading.md) records the updated checks. A separate reading of the opening sentences prompted explicit distinctions between a route preference and project endorsement, between an approval and a later cost order, and between elapsed time and added delay. Both figures were inspected at full size and 375 pixels. The blog’s tests check both language editions, citations and feeds. The checks do not constitute independent human legal or economic review.
+The [editorial review](review/reading.md) records the updated checks. A separate reader checked the distinction between securing a hearing, overturning an approval and ending a project. The chart was inspected at full size and 375 pixels. The blog’s tests check both language editions, citations and feeds. The checks do not constitute independent human legal or economic review.

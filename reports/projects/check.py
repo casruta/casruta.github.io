@@ -3,6 +3,7 @@ import csv
 from collections import Counter
 import hashlib
 import json
+import re
 import sys
 from datetime import date
 from decimal import Decimal
@@ -62,8 +63,12 @@ def check_cases():
     assert len(projects) == 27 and len(leads) == 17
     outcomes = indexed("outcomes", "project_id")
     assert outcomes.keys() == leads
+    article = (DATA.parent / "README.md").read_text(encoding="utf8")
+    plain = re.sub(r"\[([^]]+)\]\([^)]+\)", r"\1", article)
     for key, r in outcomes.items():
         assert (r["project"], r["outcome"]) == (projects[key]["short_name"], projects[key]["case_status"])
+        for column in ("proposed_work", "group_action", "documented_result"):
+            assert r[column] and plain.count(r[column]) == 1, (key, column)
         assert r["selected_participants"] and r["decision_maker_or_operator"] and r["event"]
         assert "2015-11-04" <= r["event_date"] <= "2026-12-16"
     assert Counter(r["outcome"] for r in outcomes.values()) == {
