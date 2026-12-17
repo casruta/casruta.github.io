@@ -20,6 +20,9 @@ export default function (eleventyConfig) {
   eleventyConfig.on("eleventy.after", buildFrench);
   eleventyConfig.addWatchTarget("translations/");
   eleventyConfig.addWatchTarget("reports/");
+  eleventyConfig.addPassthroughCopy({
+    "reports/projects/sources/index.html": "posts/canadian-development-projects/sources/index.html",
+  });
   for (const key of Object.keys(reports)) {
     eleventyConfig.addPassthroughCopy({ ["translations/" + key + ".fr.json"]: "fr/" + key + ".json" });
   }

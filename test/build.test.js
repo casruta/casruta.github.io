@@ -56,7 +56,11 @@ describe("Blog build", () => {
       const french = read("/fr/posts/canadian-development-projects/index.html");
       assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
       assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
+      const library = "/posts/canadian-development-projects/sources/";
+      assert.equal(readFileSync(join(SITE, library, "index.html"), "utf8"),
+        readFileSync(join(ROOT, "reports/projects/sources/index.html"), "utf8"));
       for (const edition of [doc, french]) {
+        assert.equal(edition.querySelector(".post-header a[hreflang=en]").getAttribute("href"), library);
         const text = edition.querySelector(".post-content").textContent;
         for (const term of ["Transition Initiative Kenora", "Raincoast Conservation Foundation",
           "Grassy Mountain Group", "110 km", "670 km", "Kincardine", "Northern Pulp"]) {

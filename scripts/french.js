@@ -33,7 +33,7 @@ function translatePage(page, labels, report) {
   doc.querySelector('.languages [lang="en"]').removeAttribute("aria-current");
   doc.querySelector('.languages [lang="fr"]').setAttribute("aria-current", "page");
   for (const link of doc.querySelectorAll('a[href^="/"], link[type="application/atom+xml"]')) {
-    if (!link.closest(".languages, .post-content")) link.href = "/fr" + link.getAttribute("href");
+    if (link.hreflang !== "en" && !link.closest(".languages, .post-content")) link.href = "/fr" + link.getAttribute("href");
   }
   const article = doc.querySelector(".post-content");
   if (article) {
