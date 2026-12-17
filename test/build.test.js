@@ -2,8 +2,9 @@ import { reports, readReport } from "../scripts/reports.js";
 import { refreshReport } from "../src/js/refresh-report.js";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert/strict";
-import { execSync } from "node:child_process";
-import { readFileSync, writeFileSync, unlinkSync, existsSync } from "node:fs";
+import { execFileSync, execSync } from "node:child_process";
+import { readFileSync, writeFileSync, unlinkSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
@@ -67,6 +68,27 @@ describe("Blog build", () => {
 
   describe("English and French editions", () => {
     const read = file => new JSDOM(readFileSync(join(SITE, file), "utf8")).window.document;
+
+    it("checks attribution and single-author voice in every published research article", t => {
+      const dir = mkdtempSync(join(tmpdir(), "article-review-"));
+      t.after(() => rmSync(dir, { recursive: true, force: true }));
+      for (const [key, { slug }] of Object.entries(reports)) {
+        for (const lang of ["en", "fr"]) {
+          const doc = read((lang === "fr" ? "/fr" : "") + "/posts/" + slug + "/index.html");
+          const article = doc.querySelector(".post-content");
+          const file = join(dir, key + "." + lang + ".md");
+          const prose = [...article.querySelectorAll("h2,h3,p,li,tr,figcaption,img")]
+            .map(el => el.alt || el.textContent.trim()).join("\n\n");
+          doc.defaultView.close();
+          assert.ok(prose.length, file);
+          assert.doesNotMatch(prose, /Certains passages récemment modifiés sont encore en anglais/, file);
+          assert.doesNotMatch(prose, lang === "fr" ? /\b(nous|notre|nos)\b/i : /\b(We|we|Our|our|ourselves|us)\b/, file);
+          writeFileSync(file, prose);
+          execFileSync("python3", ["-B", "docs/analysis/tools/check_readability.py", "--check-attribution", "--check-active-voice", file],
+            { cwd: ROOT, stdio: "inherit" });
+        }
+      }
+    });
 
     it("switches to the equivalent page and keeps navigation in French", () => {
       for (const route of ["/", "/archive/", "/about/", "/404.html", "/ai-assisted/",

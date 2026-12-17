@@ -1,5 +1,5 @@
 5. I examined 17 Canadian development disputes to find out who stopped projects and how.
-7. Fourteen proposals were rejected, lost approval or were abandoned between November 2015 and December 2026.
+7. I identified 14 proposals that stopped between November 2015 and December 2026.
 11. At Kincardine, Ontario Power Generation had promised to respect the Saugeen Ojibway Nation’s vote.
 12. The Federal Court of Appeal overturned the Northern Gateway pipeline approval.
 13. Stratégies Énergétiques, the Association québécoise de lutte contre la pollution atmosphérique and Transition Initiative Kenora challenged the impartiality of the Energy East hearing panel.
@@ -55,6 +55,6 @@
 164. Canada still has a duty to consult Indigenous peoples under the new federal review deadlines.
 166. The law sets deadlines for reviewing applications for pipeline certificates.
 168. For less than 300 km of new right of way, the Commission has up to 300 days to publish a report giving its decision.
-170. Some periods can be excluded.
+170. The law allows exclusions from both time limits.
 172. At Trans Mountain, two parts of the response to the court ruling ran at the same time.
 176. I selected projects that drew objections.

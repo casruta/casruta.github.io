@@ -49,3 +49,11 @@ The reader then identified the naturalists’ appeal, the Clyde River applicants
 | Disclosures | Selection of the 17 cases in the outcomes table | These disputed cases cannot establish a national frequency. |
 
 A second independent AI reviewer verified both editions against the supporting records. The reviewer confirmed the corrections for Trans Mountain, Northern Gateway, Keystone XL and the conditions on Local 144’s support. Both attribution scans passed. I checked the responsibility section at 375 and 1,280 pixels. Both editions retained all 14 rows and fit the screen. The source reader now quotes the revised Coldwater link label. The source destinations, underlying records and chart are unchanged.
+
+## Active voice review
+
+An independent AI reader read the new openings first.
+
+> Of 17 selected Canadian development disputes, 14 proposals stopped through overturned approvals, refusals or withdrawals, with the clearest links to opposition in two appeals and one vote, and Bill C-39 could shorten some federal reviews while allowing exclusions and preserving the duty to consult.
+
+The reader then identified who refused six proposals, who overturned three approvals and who withdrew or abandoned five proposals. A separate AI verifier confirmed the breakdown in [the 17 outcomes](../data/outcomes.csv) and checked [the timing rules](../data/clean/legislation.csv), records L04–L07. Both editions now distinguish the Commission’s duty to disclose exclusions and extensions from the minister’s power to extend a deadline for consultation.

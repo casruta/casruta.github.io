@@ -4,7 +4,7 @@
 
 **I examined 17 Canadian development disputes to find out who stopped projects and how.** I traced legal challenges, regulatory hearings and votes such as the Saugeen Ojibway Nation’s rejection of a nuclear waste site. At Énergie Saguenay, Équiterre opposed the gas terminal and Local 144 of the pipe trades union backed construction subject to environmental safeguards. Neither Quebec nor Ottawa identified a single submission as decisive.
 
-**Fourteen proposals were rejected, lost approval or were abandoned between November 2015 and December 2026.** They covered six mines, three pipelines, two gas terminals, a wind farm, a nuclear waste repository and an offshore survey. Two pipelines entered service (the Trans Mountain expansion and Coastal GasLink). The Northern Pulp mill closed.
+**I identified 14 proposals that stopped between November 2015 and December 2026.** Governments and regulators refused six, courts and a tribunal overturned three approvals, and developers withdrew or abandoned five proposals. The 14 proposals covered six mines, three pipelines, two gas terminals, a wind farm, a nuclear waste repository and an offshore survey. Two pipelines entered service (the Trans Mountain expansion and Coastal GasLink). The Northern Pulp mill closed.
 
 ## Key findings
 
@@ -167,7 +167,7 @@ Requiring an organization to endorse the development itself in its own name narr
 
 For less than 300 km of new right of way, the Commission has up to 300 days to publish a report giving its decision. For 300 km or more, it has up to 180 days to send its report to the minister. In that case, federal Cabinet decides whether to approve the pipeline.
 
-Some periods can be excluded. The minister can add up to 90 days for required consultation with Indigenous peoples. A separate order sets the date these rules take effect. [Timing rules and French text](methods.md#bill-c-39)
+The law allows exclusions from both time limits. The Commission must disclose any exclusions and extensions. The minister can add up to 90 days for required consultation with Indigenous peoples. A separate order sets the date these rules take effect. [Timing rules and French text](methods.md#bill-c-39)
 
 **At Trans Mountain, two parts of the response to the court ruling ran at the same time.** The National Energy Board spent 155 days reconsidering marine shipping. Ottawa [reopened consultation with Indigenous groups](https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html) while that work was underway. Cabinet extended its decision deadline to 18 June 2019 to allow more time for consultation. Finishing the shipping report earlier could still have left the approval date unchanged.
 
