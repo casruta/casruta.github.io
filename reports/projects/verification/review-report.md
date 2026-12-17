@@ -19,6 +19,8 @@ Separate AI reviewers checked the original register, the article’s principal c
 
 The review corrected the Energy East filing date, clarified the remedy in the Keystone XL appeal and added a direct reference for the Morrison refusal. The discrepancy register records other corrections, including an unresolved difference between the printed Sweetgrass notice year and its registry date. The entry discloses both and the comparison follows the registry. No material finding relies on resolving that difference.
 
+The bilingual heading and introduction review traced three overturned approvals and six refusals to the original decisions. The reviewer checked Ostrander Point (C345), Clyde River (A214), Northern Gateway (A039, A081, A083), Ajax (B305), Morrison (B720), Grassy Mountain (B028), Kiggavik (B573), Mary River (B187) and Énergie Saguenay (C025). The counts and underlying records are unchanged.
+
 ## Scope and limits
 
 - A filing shows what a participant requested. A court order may reopen the process. A later government or company decision requires separate evidence.

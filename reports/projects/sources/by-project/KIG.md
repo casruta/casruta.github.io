@@ -10,7 +10,7 @@ Ministers agreed in July 2016 and left the door open to a new application with a
 
 AREVA projected annual output of 3,200 to 3,800 tonnes of uranium.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [3,200 to 3,800 tonnes of uranium a year](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=278658&applicationid=123967#page=5>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [3,200 to 3,800 tonnes of uranium a year](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=278658&applicationid=123967#page=5>)
 
 **B325** · PDF p. 5, Project Fact Sheet, mill
 
@@ -30,7 +30,7 @@ AREVA projected annual output of 3,200 to 3,800 tonnes of uranium.
 
 The board examined whether evidence would still be current by the time uranium mining began.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [warned that environmental studies could be out of date](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967#page=43>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [warned that environmental studies could be out of date](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967#page=43>)
 
 **B348** · PDF p. 43, §1.8, submissions framing start-date issue
 
@@ -85,7 +85,7 @@ The board examined whether evidence would still be current by the time uranium m
 
 Ministers accepted the board’s recommendation against proceeding without a firmer construction schedule.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [Ministers agreed](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=304213&applicationid=123967>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [Ministers agreed](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=304213&applicationid=123967>)
 
 **B572** · PDF p. 1, Operative paragraph
 

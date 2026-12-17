@@ -8,7 +8,7 @@
 19. To identify who stopped a project, I compared what groups requested with the reasons given for the final decision.
 21. A proposal is the specific work a developer asked permission to do at a site or along a route.
 23. The point at which a plan stopped matters.
-33. Read the summary of responsibility for each proposal or follow the evidence for the nine public decisions, five withdrawals and two pipelines and a mill.
+33. Read the summary of responsibility for each proposal or follow the evidence for the three overturned approvals, six refusals, five withdrawals and two pipelines and a mill.
 37. I traced 210 actions across 17 selected disputes.
 43. I counted each project once, even when several groups won separate rulings.
 49. The Prince Edward County Field Naturalists won the appeal that stopped Ostrander Point.
@@ -17,44 +17,44 @@
 55. The Hamlet of Clyde River, the Nammautaq Hunters & Trappers Organization and Jerry Natanine appealed to the Supreme Court of Canada.
 57. First Nations and other applicants overturned Northern Gateway’s approval.
 59. Gitxaala Nation, Haisla Nation and Gitga’at First Nation challenged the approval alongside Unifor, Raincoast Conservation Foundation, Living Oceans Society and others.
-61. The Stk’emlúpsemc te Secwépemc Nation’s own assessment helped persuade British Columbia to refuse Ajax.
-63. The Nation assessed the impact on Pípsell and withheld consent.
-65. Lake Babine Nation secured a design change at Morrison.
-67. Before the study period, the Nation persuaded the company to move a planned pile of excavated material.
-69. The Alberta Wilderness Association and the Grassy Mountain Group persuaded the review panel that the mine developer understated risks to trout.
-71. The groups presented evidence on the combined effects of development on westslope cutthroat trout.
-73. Federal ministers declined to approve Kiggavik because the uranium developer lacked a firm start date.
-75. At the hearing, the Baker Lake Hunters and Trappers Organization warned that environmental studies could be out of date before construction began.
-77. Inuit organizations helped stop the Mary River expansion.
-79. The Mittimatalik Hunters and Trappers Organization opposed the railway and its route over risks to caribou and asked the review board to recommend refusal.
-81. Quebec and Ottawa rejected Énergie Saguenay after public hearings and written objections.
-83. Équiterre and the faculty union at the Université du Québec à Montréal filed objections.
-87. At Kincardine, I could trace the withdrawal directly to a community vote.
-89. The Saugeen Ojibway Nation’s vote ended plans for an underground nuclear waste repository at Kincardine.
-91. The utility had promised to respect the Nation’s decision.
-93. Three groups helped force a fresh hearing for Energy East.
-95. Stratégies Énergétiques and the Association québécoise de lutte contre la pollution atmosphérique asked the hearing panel to step down over undisclosed meetings.
-97. The Indigenous Environmental Network and its fellow plaintiffs won a temporary halt to Keystone XL.
-99. The network, North Coast Rivers Alliance and others won a US court order halting work in 2018.
-101. Teck withdrew the Frontier oil sands mine before federal Cabinet could rule.
-103. Kátł’odeeche First Nation raised risks to wildlife and Wood Buffalo National Park.
-105. The Gitanyow Hereditary Chiefs asked for wider consultation on Pacific NorthWest LNG.
-107. The chiefs were among those raising concerns about salmon and fishing rights.
-111. Tsleil-Waututh Nation and other applicants overturned Trans Mountain’s approval.
-113. Tsleil-Waututh Nation challenged the exclusion of tanker traffic from the assessment.
-115. Wet’suwet’en hereditary chiefs issued an eviction notice.
-117. In January 2020, hereditary chiefs ordered pipeline workers off the territory.
-119. Pictou Landing First Nation secured a fuller review of Northern Pulp’s wastewater plan.
-121. Pictou Landing First Nation asked for a full environmental assessment report over fishing and land use concerns.
-125. I found the clearest evidence that a group stopped a proposal at Ostrander Point, Clyde River and Kincardine.
-146. I linked 16 objections to 12 Canadian decisions across ten projects.
-148. Indigenous bodies secured relief or influenced the reasoning in nine of the 12 decisions.
-152. A group could favour one route without endorsing the project.
-156. All eight files with recorded Indigenous support also contained an Indigenous objection.
-158. Requiring an organization to endorse the development itself in its own name narrowed the Indigenous count to four files.
-162. Canada still has a duty to consult Indigenous peoples under the new federal review deadlines.
-164. The law sets deadlines for reviewing applications for pipeline certificates.
-166. For less than 300 km of new right of way, the Commission has up to 300 days to publish a report giving its decision.
-168. Some periods can be excluded.
-170. At Trans Mountain, two parts of the response to the court ruling ran at the same time.
-174. I selected disputed proposals, so these cases cannot establish how often a group stops a Canadian project.
+63. The Stk’emlúpsemc te Secwépemc Nation’s own assessment helped persuade British Columbia to refuse Ajax.
+65. The Nation assessed the impact on Pípsell and withheld consent.
+67. Lake Babine Nation secured a design change at Morrison.
+69. Before the study period, the Nation persuaded the company to move a planned pile of excavated material.
+71. The Alberta Wilderness Association and the Grassy Mountain Group persuaded the review panel that the mine developer understated risks to trout.
+73. The groups presented evidence on the combined effects of development on westslope cutthroat trout.
+75. Federal ministers declined to approve Kiggavik because the uranium developer lacked a firm start date.
+77. At the hearing, the Baker Lake Hunters and Trappers Organization warned that environmental studies could be out of date before construction began.
+79. Inuit organizations helped stop the Mary River expansion.
+81. The Mittimatalik Hunters and Trappers Organization opposed the railway and its route over risks to caribou and asked the review board to recommend refusal.
+83. Quebec and Ottawa rejected Énergie Saguenay after public hearings and written objections.
+85. Équiterre and the faculty union at the Université du Québec à Montréal filed objections.
+89. At Kincardine, I could trace the withdrawal directly to a community vote.
+91. The Saugeen Ojibway Nation’s vote ended plans for an underground nuclear waste repository at Kincardine.
+93. The utility had promised to respect the Nation’s decision.
+95. Three groups helped force a fresh hearing for Energy East.
+97. Stratégies Énergétiques and the Association québécoise de lutte contre la pollution atmosphérique asked the hearing panel to step down over undisclosed meetings.
+99. The Indigenous Environmental Network and its fellow plaintiffs won a temporary halt to Keystone XL.
+101. The network, North Coast Rivers Alliance and others won a US court order halting work in 2018.
+103. Teck withdrew the Frontier oil sands mine before federal Cabinet could rule.
+105. Kátł’odeeche First Nation raised risks to wildlife and Wood Buffalo National Park.
+107. The Gitanyow Hereditary Chiefs asked for wider consultation on Pacific NorthWest LNG.
+109. The chiefs were among those raising concerns about salmon and fishing rights.
+113. Tsleil-Waututh Nation and other applicants overturned Trans Mountain’s approval.
+115. Tsleil-Waututh Nation challenged the exclusion of tanker traffic from the assessment.
+117. Wet’suwet’en hereditary chiefs issued an eviction notice.
+119. In January 2020, hereditary chiefs ordered pipeline workers off the territory.
+121. Pictou Landing First Nation secured a fuller review of Northern Pulp’s wastewater plan.
+123. Pictou Landing First Nation asked for a full environmental assessment report over fishing and land use concerns.
+127. I found the clearest evidence that a group stopped a proposal at Ostrander Point, Clyde River and Kincardine.
+148. I linked 16 objections to 12 Canadian decisions across ten projects.
+150. Indigenous bodies secured relief or influenced the reasoning in nine of the 12 decisions.
+154. A group could favour one route without endorsing the project.
+158. All eight files with recorded Indigenous support also contained an Indigenous objection.
+160. Requiring an organization to endorse the development itself in its own name narrowed the Indigenous count to four files.
+164. Canada still has a duty to consult Indigenous peoples under the new federal review deadlines.
+166. The law sets deadlines for reviewing applications for pipeline certificates.
+168. For less than 300 km of new right of way, the Commission has up to 300 days to publish a report giving its decision.
+170. Some periods can be excluded.
+172. At Trans Mountain, two parts of the response to the court ruling ran at the same time.
+176. I selected disputed proposals, so these cases cannot establish how often a group stops a Canadian project.

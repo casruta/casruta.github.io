@@ -22,3 +22,9 @@ The three descriptions in each row of the [outcomes table](../data/outcomes.csv)
 The article retains the chart of participant positions. Its original inputs and image are unchanged. The Alberta timing comparison and the Northern Gateway financial scenarios remain in the wider study. The 74 external targets in the article responded when checked on 17 December 2026. Availability can change.
 
 The English readability scan flagged names and abbreviations, plus the long sentence describing Kiggavik. The description retains the location, mine design, unit and form of the product. The English and French editions preserve the published key findings. The site tests check link order, the stage table, all 14 names in the responsibility table and the singular author voice in both languages. There has been no independent human peer review.
+
+## Review of the decision makers
+
+Of the 14 proposals that stopped, three lost existing approvals, six were refused during review and five were withdrawn or abandoned by their developers. At Northern Gateway, the court overturned approval and federal Cabinet then directed the National Energy Board to dismiss the application.
+
+A separate AI reader compared both language editions with the decisions for all nine cases. The revised table identifies the joint panel’s role as the Alberta Energy Regulator and specifies that federal ministers declined the Nunavut proposals at the time. The case histories cover subsequent decisions.

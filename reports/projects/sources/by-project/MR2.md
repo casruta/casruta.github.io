@@ -10,7 +10,7 @@ Federal ministers cited Inuit organizations’ views when they refused Phase 2 o
 
 Mittimatalik hunters asked the board to recommend against proceeding at that time.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [asked the review board to recommend refusal](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337609&applicationid=124701#page=5>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [asked the review board to recommend refusal](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337609&applicationid=124701#page=5>)
 
 **B215** · PDF p. 5, Para. 10, consultation
 
@@ -27,11 +27,11 @@ Mittimatalik hunters asked the board to recommend against proceeding at that tim
 
 The review board weighed community evidence and recommended against proceeding with Phase 2.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [110 km railway to Milne Port and a second ore dock](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=50>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [110 km railway to Milne Port and a second ore dock](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=50>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [opposed the railway and its route](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=163>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [opposed the railway and its route](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=163>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [did so](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=291>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [did so](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=291>)
 
 **B145** · PDF p. 228, North Railway Design, printed p. 189
 
@@ -146,7 +146,7 @@ The review board weighed community evidence and recommended against proceeding w
 
 Ministers accepted the recommendation against Phase 2 and retained the existing project certificate terms.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [Federal ministers cited Inuit organizations’ views](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=342156&applicationid=124701>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [Federal ministers cited Inuit organizations’ views](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=342156&applicationid=124701>)
 
 **B186** · PDF p. 1, Jurisdiction under the agreement and legislation
 
@@ -191,7 +191,7 @@ Ministers accepted the recommendation against Phase 2 and retained the existing 
 
 A site visit confirmed ongoing extraction and processing at the existing Mary River mine.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [kept operating](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=363595&applicationid=125767#page=6>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [kept operating](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=363595&applicationid=125767#page=6>)
 
 **B621** · PDF p. 6, §2, existing activities
 

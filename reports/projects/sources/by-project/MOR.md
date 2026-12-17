@@ -10,9 +10,9 @@ In February 2022, ministers refused the certificate again because risks to fish 
 
 The assessment describes a planned average of 130,000 tonnes of concentrate per year.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [an open pit and processing plant beside Morrison Lake](<https://projects.eao.gov.bc.ca/api/document/5888e594817b85ae43cf7b4f/fetch#page=17>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [an open pit and processing plant beside Morrison Lake](<https://projects.eao.gov.bc.ca/api/document/5888e594817b85ae43cf7b4f/fetch#page=17>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [move a planned pile of excavated material](<https://projects.eao.gov.bc.ca/api/document/5888e594817b85ae43cf7b4f/fetch#page=172>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [move a planned pile of excavated material](<https://projects.eao.gov.bc.ca/api/document/5888e594817b85ae43cf7b4f/fetch#page=172>)
 
 **B387** · PDF p. 17, Section 2.3, printed p. 15, output
 
@@ -32,7 +32,7 @@ The assessment describes a planned average of 130,000 tonnes of concentrate per 
 
 The court found the developer had been denied a fair opportunity to respond and required reconsideration.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [court challenge to the first refusal](<https://www.bccourts.ca/jdb-txt/SC/13/22/2013BCSC2258.htm>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [court challenge to the first refusal](<https://www.bccourts.ca/jdb-txt/SC/13/22/2013BCSC2258.htm>)
 
 **B438** · Para. 150, lost opportunity
 
@@ -48,7 +48,7 @@ The court found the developer had been denied a fair opportunity to respond and 
 
 Lake Babine Nation asked the province to end the additional assessment.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [asked ministers for current evidence on wild salmon](<https://projects.eao.gov.bc.ca/api/document/60c7c7e873b1f100220e879e/fetch>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [asked ministers for current evidence on wild salmon](<https://projects.eao.gov.bc.ca/api/document/60c7c7e873b1f100220e879e/fetch>)
 
 **B695** · PDF p. 1, Request on continuation
 
@@ -70,7 +70,7 @@ Lake Babine Nation asked the province to end the additional assessment.
 
 Ministers again refused the certificate, citing risks to water and fish.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [refused the certificate again](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=4>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [refused the certificate again](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=4>)
 
 **B720** · PDF p. 1, Operative conclusion, section 17(3)(c)
 

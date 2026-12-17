@@ -23,7 +23,7 @@
     }
   },
   "files": {
-    "reports/projects/README.md": "969df4d9404f24fb5a62c273c66ac85630002829580ca6adb40d7babc07e8969",
+    "reports/projects/README.md": "cb1cee3e8cc2191262d4e9a3f97a1c45daf5cd3a9ef30c1607bafedee8eba848",
     "reports/projects/check.py": "5455eb17b2b0ff8958d009e8c0221ad0a8d1b7a4b6ecd9d5f37e25dd81e34244",
     "reports/projects/data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "reports/projects/data/clean/approvals.csv": "52cfbe494df419eb2dbd56cf32424ab69991a75687cb201d1df9e91c95bf1c68",
@@ -55,7 +55,7 @@
     "reports/projects/data/time.csv": "f3daa1f6e87084ac4f2c960b38427b17bd945c0550ef163c71335e0fc0f19df8",
     "reports/projects/guide.md": "964c07bebbc4449a706043b09fc7a2e36564345d82fa83a741a9e0cb60864804",
     "reports/projects/methods.md": "3e1bdc0dafea3d8169f5b0ac9004ac91f8ddfcf0e4b498788e08b7c31ee03b4b",
-    "reports/projects/review.json": "e3eca7227e88ae8b8de64f119280326f34eee2d44aeed246f1f3c5408ccc2b87",
+    "reports/projects/review.json": "e0ce86a3b4d97d0c5fde871d7b63d132b73a61912dd9b9b40be312cfa93136db",
     "reports/projects/sources/build.py": "204e3a97877a24b49d5a773f6a88896a387606352a6f7edf882ac3c00ed4edf4",
     "reports/projects/sources/introductions.csv": "d9835a33f7906696b1a6bb5205bd85c4437491b0301cf8f2b9ee52afbb708acd",
     "reports/projects/sources/passages.csv": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb",
@@ -65,13 +65,18 @@
     "reports/projects/verification/derive.py": "6c17b24d78749ca332d446fbbc51c08c87ba4713d5cd5c4abb22c93435a780c0",
     "reports/projects/verification/discrepancies.csv": "d6480689f3152bf549a3bce378cc2ac5a7f04ab84df75adbcb716d9d5c75d3d3",
     "reports/projects/verification/receipts.csv": "78862cba7880dfb4b4edd42f6acf1939e471a5dea9b31b35adca9a88d5f8eb11",
-    "reports/projects/verification/review-report.md": "3e78720ec1f9d71e62a755e663a44f4053dce4e035c00ac3886174a30c7414d0",
+    "reports/projects/verification/review-report.md": "31d0173ffcd1fea152dddae10174886d3ee421364021d6140f02b2d62ce9b26a",
     "reports/projects/verification/validation.py": "56a7cf614cdc0120f8d000711d53fdaede396b578c32bd721d5a160e0eda97c3",
     "reports/projects/verification/web.py": "13cd47a3da05165c7f9bd7c7f7cd336bbc38c6fae1c5effdb327fefd4846bb0a",
     "src/js/project-approval.js": "a96868cf8d76c36cfd22b00b91401075de625450fbd2faaf176f580bc858aa76",
     "src/js/research.js": "2a0b268dd51a105312a598b3dc9838883ebba038834b60f659354ddbf926b88d",
     "src/research.njk": "595246aebaf2e833948e6a0545939726c9de2c45c185f43d8bb8a9d7d56f8603",
-    "translations/projects.fr.json": "fefeef4173166a9e839b4700fd539142f866d031f14353956a7dc02e133f4412",
+    "translations/projects.fr.json": "ff9102ae09a097094b8d79773eec300b1a4fcc8eaea1c519f6c1c0778d55689c",
     "translations/ui.fr.json#research": "885552e1c49cc260ac5ad25e7b0e24c95868d30057538c1e50534360f47a5e7c"
+  },
+  "editorial_review": {
+    "reviewer": "authority_review",
+    "result": "pass",
+    "scope": "Opening sentences and bilingual attribution of three overturned approvals and six refusals, checked against original decisions."
   }
 }

@@ -10,7 +10,7 @@ Cabinet could have reopened consultation. It directed rejection instead, citing 
 
 The application specifies design capacity for the proposed oil and condensate pipelines.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [two pipelines](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/619887#page=13>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [two pipelines](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/619887#page=13>)
 
 **A010** · Section 1.1, oil export and condensate import design (PDF p. 13)
 
@@ -30,7 +30,7 @@ The application specifies design capacity for the proposed oil and condensate pi
 
 The court found consultation inadequate, set aside federal approval and sent the matter back to Cabinet.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [overturned the approval](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [overturned the approval](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf>)
 
 **A025** · paras. 1–8, consolidation and administrative law (PDF p. 73)
 
@@ -112,7 +112,7 @@ The court found consultation inadequate, set aside federal approval and sent the
 
 The Board confirmed dismissal of the application and ended work on the project.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [dismissed the application](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [dismissed the application](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529>)
 
 **A083** · pp. 1–2, dismissal, cessation of Board activities and superseding decision statement (PDF p. 1)
 
@@ -137,7 +137,7 @@ The Board confirmed dismissal of the application and ended work on the project.
 
 Cabinet directed the Board to dismiss Northern Gateway’s application after the court set aside the earlier approval.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [directed rejection](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [directed rejection](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>)
 
 **A017** · Canada Gazette, Part I, vol. 150, December 10, first recital and explanatory note, Background
 

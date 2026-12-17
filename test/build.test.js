@@ -89,6 +89,17 @@ describe("Blog build", () => {
         rows.forEach((row, index) => {
           for (const name of names[index]) assert.ok(row.cells[1].textContent.includes(name), name);
         });
+        const [appeals, refusals] = edition.querySelectorAll(".post-content h3");
+        assert.equal(edition.querySelector("#nine-proposals-stopped-by-public-authorities").parentElement, appeals);
+        assert.match(appeals.textContent, edition === doc ? /Environmental Review Tribunal/ : /Tribunal de l’environnement/);
+        assert.match(refusals.textContent, edition === doc ? /Alberta Energy Regulator/ : /régulateur albertain/);
+        for (const authority of edition === doc
+          ? ["British Columbia ministers", "Alberta Energy Regulator", "Federal ministers", "Quebec’s cabinet",
+            "Ontario’s Environmental Review Tribunal", "Supreme Court of Canada", "Federal Court of Appeal", "National Energy Board"]
+          : ["ministres de la Colombie-Britannique", "Alberta Energy Regulator", "ministres fédéraux", "Conseil des ministres du Québec",
+            "Tribunal de l’environnement de l’Ontario", "Cour suprême du Canada", "Cour d’appel fédérale", "Office national de l’énergie"]) {
+          assert.ok(stages.textContent.includes(authority), authority);
+        }
         const summary = edition.querySelector("#responsibility-for-the-14-outcomes + p + table");
         const listed = [...summary.tBodies[0].rows].map(row => row.cells[0].textContent.trim());
         assert.deepEqual(listed.sort(), names.flat().sort());

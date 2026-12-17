@@ -10,7 +10,7 @@ On 6 June 2016, Ontario’s Environmental Review Tribunal found the proposed roa
 
 The approval covers nine wind turbines with a combined capacity of 22.5 megawatts.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [nine turbines rated at 22.5 megawatts in total](<https://gileadpower.com/pdf/REA-Ostrander-Point.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [nine turbines rated at 22.5 megawatts in total](<https://gileadpower.com/pdf/REA-Ostrander-Point.pdf>)
 
 **C308** · Heading and opening scope, effective approval and nameplate (PDF p. 1)
 
@@ -26,7 +26,7 @@ The approval covers nine wind turbines with a combined capacity of 22.5 megawatt
 
 The tribunal describes the proposed site and 5.4 km of new access roads.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [5.4 km of new access roads](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201307/13002%20d1%20%281%29.pdf#page=4>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [5.4 km of new access roads](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201307/13002%20d1%20%281%29.pdf#page=4>)
 
 **C311** · ¶¶1–4, Crown land and project footprint (PDF p. 4)
 
@@ -42,7 +42,7 @@ The tribunal describes the proposed site and 5.4 km of new access roads.
 
 The tribunal considered proposed safeguards and revoked approval for the wind farm.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [revoked approval for all nine turbines](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=48>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [revoked approval for all nine turbines](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=48>)
 
 **C337** · ¶9, participant status and scope of industry letter (PDF p. 4)
 

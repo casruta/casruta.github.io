@@ -10,7 +10,7 @@ In December 2017, provincial ministers George Heyman and Michelle Mungall cited 
 
 The Nation withheld consent for the mine at Pípsell.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [withheld consent](<https://projects.eao.gov.bc.ca/api/document/5a32ce707ac1060019ca0cf6/fetch>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [withheld consent](<https://projects.eao.gov.bc.ca/api/document/5a32ce707ac1060019ca0cf6/fetch>)
 
 **B300** · PDF p. 1, Opening, decision
 
@@ -35,7 +35,7 @@ The Nation withheld consent for the mine at Pípsell.
 
 B.C. ministers explain why the mine’s effects on culture and rights weighed against a certificate.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [refused the environmental assessment certificate](<https://projects.eao.gov.bc.ca/api/document/5a32ceeb7ac1060019ca0d3c/fetch>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [refused the environmental assessment certificate](<https://projects.eao.gov.bc.ca/api/document/5a32ceeb7ac1060019ca0d3c/fetch>)
 
 **B305** · PDF p. 1, Operative finding, s. 17(3)(c)
 
@@ -64,7 +64,7 @@ B.C. ministers explain why the mine’s effects on culture and rights weighed ag
 
 The province summarizes the adverse effects behind its decision to deny a certificate.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [1,700-hectare open-pit copper and gold mine](<https://news.gov.bc.ca/releases/2017ENV0072-002055>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [1,700-hectare open-pit copper and gold mine](<https://news.gov.bc.ca/releases/2017ENV0072-002055>)
 
 **B511** · Findings, magnitude
 
@@ -100,7 +100,7 @@ The province summarizes the adverse effects behind its decision to deny a certif
 
 Ottawa announced rejection of the mine over significant adverse effects.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [Ottawa also rejected the mine](<https://www.canada.ca/en/natural-resources-canada/news/2018/06/government-of-canada-announces-decision-on-ajax-mine-project.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [Ottawa also rejected the mine](<https://www.canada.ca/en/natural-resources-canada/news/2018/06/government-of-canada-announces-decision-on-ajax-mine-project.html>)
 
 **B520** · Announcement, rejection
 

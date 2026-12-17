@@ -24,13 +24,13 @@
 
 | Stage and outcome | Proposals |
 | --- | --- |
-| **6 refused at review.** Authorities rejected five mine plans and a gas terminal. | Ajax, Morrison, Grassy Mountain and Kiggavik mines, Mary River mine expansion, Énergie Saguenay gas terminal |
-| **3 lost approval.** A court or tribunal cancelled an authorization. Cabinet later rejected Northern Gateway. | Ostrander Point wind farm, Clyde River survey, Northern Gateway pipeline |
+| **6 refused at review.** Five mine plans and one gas terminal. | **British Columbia ministers** refused Ajax and Morrison. A joint panel acting as the **Alberta Energy Regulator** denied the Grassy Mountain mine applications. **Federal ministers** declined to approve Kiggavik and the Mary River expansion at the time. **Quebec’s cabinet** refused Énergie Saguenay. |
+| **3 lost approval.** Opponents successfully challenged an existing approval in each case. | **Ontario’s Environmental Review Tribunal** revoked approval for the Ostrander Point wind farm. **The Supreme Court of Canada** cancelled the Clyde River survey permit. **The Federal Court of Appeal** overturned Northern Gateway’s approval. **Federal Cabinet** then directed the **National Energy Board** to dismiss the pipeline application. |
 | **3 withdrawn during review.** The developers withdrew before a federal decision. | Kincardine waste repository, Energy East pipeline, Frontier oil sands mine |
 | **1 abandoned after approval.** The partners decided against building the terminal despite federal permission. | Pacific NorthWest LNG |
 | **1 partly built.** The developer stopped work after losing the US border permit. | Keystone XL pipeline |
 
-Read the [summary of responsibility for each proposal](#responsibility-for-the-14-outcomes) or follow the evidence for the [nine public decisions](#nine-proposals-stopped-by-public-authorities), [five withdrawals](#five-developer-withdrawals) and [two pipelines and a mill](#two-pipelines-and-a-mill).
+Read the [summary of responsibility for each proposal](#responsibility-for-the-14-outcomes) or follow the evidence for the [three overturned approvals](#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals), [six refusals](#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals), [five withdrawals](#five-developer-withdrawals) and [two pipelines and a mill](#two-pipelines-and-a-mill).
 
 ## Data sources
 
@@ -44,7 +44,7 @@ I traced [210 actions](data/actions.csv) across [17 selected disputes](data/outc
 
 ## Results
 
-### Nine proposals stopped by public authorities
+### Two courts and Ontario’s Environmental Review Tribunal overturned three approvals
 
 **The Prince Edward County Field Naturalists won the appeal that stopped Ostrander Point.** The wind farm in Prince Edward County, Ontario, would have generated electricity with [nine turbines rated at 22.5 megawatts in total](https://gileadpower.com/pdf/REA-Ostrander-Point.pdf). It needed [5.4 km of new access roads](https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201307/13002%20d1%20%281%29.pdf#page=4).
 
@@ -57,6 +57,8 @@ The Hamlet of Clyde River, the Nammautaq Hunters & Trappers Organization and Jer
 **First Nations and other applicants overturned Northern Gateway’s approval. Federal Cabinet then rejected the project.** Enbridge planned [two pipelines](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/619887#page=13) between Bruderheim, Alberta, and a tanker terminal near Kitimat, British Columbia. One would carry 525,000 barrels of oil a day west for export. The other would bring 193,000 barrels a day of condensate, a light liquid used to dilute heavy oil, back east.
 
 Gitxaala Nation, Haisla Nation and Gitga’at First Nation challenged the approval alongside Unifor, Raincoast Conservation Foundation, Living Oceans Society and others. In June 2016, the Federal Court of Appeal [overturned the approval](https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf) because Canada had failed to consult Indigenous peoples adequately. Cabinet could have reopened consultation. It [directed rejection](https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html) instead, citing wildlife and tanker risks. The National Energy Board [dismissed the application](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529) on 6 December 2016.
+
+### Ministers, Quebec’s cabinet and the Alberta Energy Regulator refused six proposals
 
 **The Stk’emlúpsemc te Secwépemc Nation’s own assessment helped persuade British Columbia to refuse Ajax.** KGHM Ajax proposed a [1,700-hectare open-pit copper and gold mine](https://news.gov.bc.ca/releases/2017ENV0072-002055) about 10 km southwest of Kamloops.
 

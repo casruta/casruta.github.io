@@ -10,11 +10,11 @@ Acting as the Alberta Energy Regulator, the panel denied the mine applications o
 
 The panel denied the mine applications and explained how evidence about water quality and trout informed its decision.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [up to 4.5 million tonnes of coal a year for steelmaking](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=9>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [up to 4.5 million tonnes of coal a year for steelmaking](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=9>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [accepted their argument](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=317>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [accepted their argument](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=317>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [denied the mine applications](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=648>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [denied the mine applications](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=648>)
 
 **B009** · PDF p. 31, paras. 40–41, oral hearing and close
 
@@ -180,7 +180,7 @@ The panel denied the mine applications and explained how evidence about water qu
 
 The regulator approved exploration subject to conditions. Mining would require separate authority.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [2025 approval](<https://static.aer.ca/prd/documents/decisions/2025/2025-ABAER-006.pdf#page=5>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [2025 approval](<https://static.aer.ca/prd/documents/decisions/2025/2025-ABAER-006.pdf#page=5>)
 
 **B056** · PDF p. 5, paras. 1, 3–4 and 184, scope and conditional authorization
 

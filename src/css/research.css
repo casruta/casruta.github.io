@@ -7,6 +7,11 @@
   color: var(--muted);
 }
 .research-mobile { display: none; }
+/* Keep stage names intact beside the longer descriptions of each decision. */
+.post-content #introduction ~ table:first-of-type :is(th, td):first-child {
+  width: 32%;
+  overflow-wrap: normal;
+}
 .research .post-header { margin-bottom: 1.25em; }
 .research :is(.record-meta, .result-tools, #filters, #scope, details summary, #more) {
   font: 0.9em/1.4 var(--font-label);

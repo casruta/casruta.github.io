@@ -10,7 +10,7 @@ Quebec’s cabinet refused authorization in July 2021, citing climate impacts an
 
 Équiterre submitted its objections to GNL Québec.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [Équiterre](<https://voute.bape.gouv.qc.ca/dl/?id=00000175132>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [Équiterre](<https://voute.bape.gouv.qc.ca/dl/?id=00000175132>)
 
 **C008** · DM2286, p. 4, Présentation du projet (PDF p. 4)
 
@@ -28,7 +28,7 @@ Quebec’s cabinet refused authorization in July 2021, citing climate impacts an
 
 Local 144 supported construction of the liquefaction plant.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [Local 144 of the pipe trades union](<https://voute.bape.gouv.qc.ca/dl/?id=00000196918>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [Local 144 of the pipe trades union](<https://voute.bape.gouv.qc.ca/dl/?id=00000196918>)
 
 **R007** · DM1984, PDF p. 2, Introduction. See also p. 18 on mitigation. Cover dated 22 October 2020.
 
@@ -49,7 +49,7 @@ Local 144 supported construction of the liquefaction plant.
 
 The UQAM professors’ union opposed both GNL Québec and LNG Canada.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [faculty union at the Université du Québec à Montréal](<https://voute.bape.gouv.qc.ca/dl/?id=00000175106>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [faculty union at the Université du Québec à Montréal](<https://voute.bape.gouv.qc.ca/dl/?id=00000175106>)
 
 **C007** · DM2500, Council resolution dated 23 January 2020, pp. 2–3, vote (PDF p. 3)
 
@@ -67,7 +67,7 @@ The UQAM professors’ union opposed both GNL Québec and LNG Canada.
 
 Three Innu councils announced strong opposition to the terminal.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [The Innu councils of Essipit, Mashteuiatsh and Pessamit](<https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [The Innu councils of Essipit, Mashteuiatsh and Pessamit](<https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf>)
 
 **C015** · Joint statement, title and opening paragraph (PDF p. 1)
 
@@ -89,7 +89,7 @@ Three Innu councils announced strong opposition to the terminal.
 
 Quebec’s environmental analysis records the councils’ objections.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [up to 10.5 million tonnes of liquefied natural gas a year](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021-rae.pdf#page=5>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [up to 10.5 million tonnes of liquefied natural gas a year](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021-rae.pdf#page=5>)
 
 **C017** · PR11, p. 11, last paragraph before §3, joint letter of 28 June 2021 (PDF p. 23)
 
@@ -112,7 +112,7 @@ Quebec’s environmental analysis records the councils’ objections.
 
 Quebec refused authorization after finding the evidence insufficient to establish environmental acceptability.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [Quebec’s cabinet refused authorization](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [Quebec’s cabinet refused authorization](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf>)
 
 **C024** · Gazette officielle du Québec, partie 2, p. 5061, 30 June ministry analysis, grounds including emissions, transition, costs, acceptance and beluga (PDF p. 3)
 
@@ -143,7 +143,7 @@ Quebec refused authorization after finding the evidence insufficient to establis
 
 Ottawa concluded that the significant adverse effects of the terminal were unjustified.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#nine-proposals-stopped-by-public-authorities) · [Ottawa followed](<https://www.canada.ca/en/impact-assessment-agency/news/2022/02/government-of-canada-releases-the-final-decision-on-the-energie-saguenay-project.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [Ottawa followed](<https://www.canada.ca/en/impact-assessment-agency/news/2022/02/government-of-canada-releases-the-final-decision-on-the-energie-saguenay-project.html>)
 
 **C029** · News release, opening and paragraphs after date, CEAA 2012 referral and ministerial statement
 
