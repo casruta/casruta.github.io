@@ -15,8 +15,8 @@ export const reports = {
     repo: "casruta.github.io",
     directory: "reports/projects/",
     slug: "canadian-development-projects",
-    title: "Which groups stopped Canadian projects, and how?",
-    fr: "Quels groupes ont bloqué des projets au Canada et comment?",
+    title: "Bill C-39: Who’s standing in the way of Canadian projects?",
+    fr: "Projet de loi C-39 : qui fait obstacle aux projets au Canada?",
     hashtags: ["alberta", "canada", "energy"],
   },
   police: {

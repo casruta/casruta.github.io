@@ -1,4 +1,4 @@
-# Which groups stopped Canadian projects, and how?
+# Bill C-39: Who’s standing in the way of Canadian projects?
 
 ## Abstract
 

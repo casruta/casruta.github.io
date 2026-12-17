@@ -1,6 +1,6 @@
 {
   "reviewed_files": {
-    "README.md": "ebb12199a65221faa3add2b543a50c6fee8e5a623997a0f01f0e31d2544e7a15",
+    "README.md": "969df4d9404f24fb5a62c273c66ac85630002829580ca6adb40d7babc07e8969",
     "brief.pdf": "a78ca085e9ff27de89da709ac636f9f43c898381cd074276a437b309372864a8",
     "data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "data/costs.csv": "8d7f50bf3bc23abd11ee43cfdad6cfa1cad3e52036ec2253a695c74f5b67b61d",
@@ -27,7 +27,7 @@
     "review/reading.md": "c21a305fe472dea598f3914d3bee121270227521d06d81efa19bb678c9498111"
   },
   "editorial": {
-    "report_sha256": "ebb12199a65221faa3add2b543a50c6fee8e5a623997a0f01f0e31d2544e7a15",
+    "report_sha256": "969df4d9404f24fb5a62c273c66ac85630002829580ca6adb40d7babc07e8969",
     "record": "review/reading.md",
     "decision": "pass",
     "point_first": {
