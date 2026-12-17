@@ -150,6 +150,11 @@ describe("Blog build", () => {
         const data = read(base + "data/index.html");
         const sources = read(base + "sources/index.html");
         for (const page of [data, sources]) {
+          const prefix = page === sources ? "Sources" : language ? "Données" : "Data";
+          const title = prefix + (language ? "\u00a0: " + reports.projects.fr : ": " + reports.projects.title);
+          assert.equal(page.querySelector("h1").textContent, title);
+          assert.equal(page.title, title + " | casruta");
+          assert.equal(page.querySelector('meta[property="og:title"]').content, title);
           assert.equal(page.documentElement.lang, language ? "fr" : "en");
           assert.equal(page.querySelectorAll(".research-nav").length, 1);
           assert.ok(page.querySelector('link[href^="/css/research.css"]'));
@@ -168,6 +173,9 @@ describe("Blog build", () => {
         assert.equal(records.length, 474);
         const refs = new Map(records.flatMap(r => r.parts.map(([code]) => [code, r])));
         assert.equal(refs.size, 943);
+        assert.equal(refs.get("B300"), refs.get("B301"));
+        assert.equal(refs.get("B300").title, "Yes Pípsell, No Ajax — Respecting the SSN’s Pípsell Decision");
+        assert.ok(refs.get("B300").originalTitle.startsWith("#Me7ePipsellTa7aAjax"));
         assert.equal(Object.keys(tables).length, 9);
         for (const [key, rows] of Object.entries(tables)) {
           assert.equal(readFileSync(join(SITE, slug, "data", key + ".csv"), "utf8"),

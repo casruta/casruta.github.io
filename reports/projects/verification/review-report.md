@@ -21,6 +21,8 @@ The review corrected the Energy East filing date, clarified the remedy in the Ke
 
 The bilingual heading and introduction review traced three overturned approvals and six refusals to the original decisions. The reviewer checked Ostrander Point (C345), Clyde River (A214), Northern Gateway (A039, A081, A083), Ajax (B305), Morrison (B720), Grassy Mountain (B028), Kiggavik (B573), Mary River (B187) and Énergie Saguenay (C025). The counts and underlying records are unchanged.
 
+A separate reader checked both page titles against the English and French article headings. The Ajax entry uses the English wording from the Nation’s letter of 23 October 2017. The source register keeps the full subject line, and both passages (B300 and B301) still refer to page 1 of the same letter.
+
 ## Scope and limits
 
 - A filing shows what a participant requested. A court order may reopen the process. A later government or company decision requires separate evidence.

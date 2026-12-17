@@ -2,7 +2,7 @@
 <html lang="en-CA">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Canadian projects | Source library</title>
+<title>{{SOURCE_TITLE}}</title>
 <style>
 *{box-sizing:border-box}body{margin:0 auto;max-width:1000px;padding:0 5% 4rem;font:17px/1.52 Georgia,serif;color:#182523;background:#fdfdfb}
 a{color:#075951;text-underline-offset:3px}a:hover{color:#872e0b}nav,form,.meta,button,summary,footer,#total,.tools{font:15px/1.45 system-ui,sans-serif}
@@ -23,7 +23,7 @@ footer{padding-top:1rem;border-top:1px solid #bbc7c3}#more{margin:1em 0}
 </style>
 <nav><strong>casruta</strong><a href="https://casruta.github.io/posts/canadian-development-projects/">Read the article</a></nav>
 <header>
-<h1>Canadian project sources</h1>
+<h1>{{SOURCE_TITLE}}</h1>
 <p>Look up a project, an organization or a reference code. Open an entry to see the original passage and how I used it. A group’s request shows what it wanted. The decision and the later outcome show what changed.</p>
 <p id="example">Try <a href="#C345">Ostrander Point’s final order</a> or <a href="#A214">the Clyde River judgment</a>.</p>
 <details><summary>What does this library cover?</summary>
@@ -49,7 +49,7 @@ const el = id => document.getElementById(id);
 const {records,projects,outcomes}=JSON.parse(el('library').textContent);
 const query=el('query'), project=el('project'), role=el('role'), main=el('results');
 const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’']/g,'');
-const list=records.map(r=>({r,text:normalize([projects[r.pid],r.pid,r.title,r.publisher,r.intro,r.date,...r.parts.flat(),...r.uses.flat(2),...r.citations.flat()].join(' '))}));
+const list=records.map(r=>({r,text:normalize([projects[r.pid],r.pid,r.title,r.originalTitle,r.publisher,r.intro,r.date,...r.parts.flat(),...r.uses.flat(2),...r.citations.flat()].join(' '))}));
 for(const id of Object.keys(projects).sort((a,b)=>projects[a].localeCompare(projects[b])))project.add(new Option(projects[id],id));
 for(const label of [...new Set(records.flatMap(r=>r.uses.map(u=>u[0])))].sort())role.add(new Option(label,label));
 function add(parent,tag,text='',cls=''){

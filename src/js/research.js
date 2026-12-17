@@ -223,7 +223,7 @@ function matchesRole(r) {
 const searchable = new WeakMap();
 function searchText(row) {
   if (!searchable.has(row)) {
-    const fields = tables ? Object.values(row) : [projects[row.pid], row.pid, row.title, row.publisher, row.date,
+    const fields = tables ? Object.values(row) : [projects[row.pid], row.pid, row.title, row.originalTitle, row.publisher, row.date,
       row.intro, row.parts, row.uses, row.citations, ...(row.extra || []).map(e => Object.values(e))];
     searchable.set(row, normalize(fields.flat(3).join(" ")));
   }

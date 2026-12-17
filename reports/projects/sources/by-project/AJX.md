@@ -4,7 +4,7 @@
 
 In December 2017, provincial ministers George Heyman and Michelle Mungall cited that assessment, cultural harm and other risks when they refused the environmental assessment certificate. Ottawa also rejected the mine in June 2018.
 
-## B300 · #Me7ePipsellTa7aAjax (Yes Pípsell, No Ajax)- Respecting the SSN’s Pípsell Decision
+## B300 · Yes Pípsell, No Ajax — Respecting the SSN’s Pípsell Decision
 
 [Stk’emlúpsemc te Secwépemc Nation](<https://projects.eao.gov.bc.ca/api/document/5a32ce707ac1060019ca0cf6/fetch>) · 2017-10-23
 

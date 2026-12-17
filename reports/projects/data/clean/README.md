@@ -1,4 +1,4 @@
-# Data for the Canadian projects article
+# Data: Bill C-39: Who’s standing in the way of Canadian projects?
 
 [Project data](https://casruta.github.io/posts/canadian-development-projects/data/) · [Sources](../../sources/README.md) · [Verification](../../verification/review-report.md)
 

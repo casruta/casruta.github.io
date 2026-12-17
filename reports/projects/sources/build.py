@@ -4,6 +4,7 @@ import json
 import re
 import sys
 from collections import defaultdict
+from html import escape
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -79,9 +80,14 @@ def cases():
             for _, label, name, line, key, text in use[code]:
                 item = links.setdefault((name, line), [label, name, line, key, text, []])
                 item[-1].append(code)
-        yield dict(pid=pid, title=title, publisher=r['publisher'], date=('2017-07-26 (amended 2017-10-30)' if '2017 SCC 40' in title else r['release'] or 'Undated'),
-                   url=r['url'], intro=intro, parts=parts, uses=list(links.values()),
-                   sha=sha, retrieved=r['retrieved'])
+        record = dict(pid=pid, title=title, publisher=r['publisher'], date=('2017-07-26 (amended 2017-10-30)' if '2017 SCC 40' in title else r['release'] or 'Undated'),
+                      url=r['url'], intro=intro, parts=parts, uses=list(links.values()),
+                      sha=sha, retrieved=r['retrieved'])
+        # Use the letter's English wording for display. Keep its full subject searchable.
+        if 'B300' in codes:
+            record['originalTitle'] = title
+            record['title'] = 'Yes Pípsell, No Ajax — Respecting the SSN’s Pípsell Decision'
+        yield record
 
 
 def alberta():
@@ -185,7 +191,8 @@ def generate():
     assert projects.keys() == keys
     folder = ROOT / 'by-project'
     files = {}
-    index = ['# Sources for the Canadian projects article', '',
+    source_title = 'Sources: ' + (ROOT.parent / 'README.md').read_text().splitlines()[0].removeprefix('# ')
+    index = ['# ' + source_title, '',
              '[Article](../README.md) · [Methods](../methods.md) · [Source index](../data/sources.csv) · [File guide](../guide.md)', '',
              'Choose a project to read a short introduction to each document, see the passages I used and follow the links to the original publisher. Each entry shows which records cite those passages. The article links to some documents more than once.', '',
              'The project files contain 803 passages from 333 document editions. Two Supreme Court judgments share a volume. The Alberta comparison adds 134 records and two costs orders. Parliament supplies four links in English and French.', '',
@@ -223,7 +230,8 @@ def generate():
     files[ROOT / 'README.md'] = '\n'.join(index)
     payload = json.dumps(dict(projects=projects, outcomes=outcomes, records=records), ensure_ascii=False,
                          separators=(',', ':')).replace('<',r'\u003c')
-    files[ROOT / 'index.html'] = (ROOT / 'reader.template').read_text().replace('/*DATA*/', payload)
+    template = (ROOT / 'reader.template').read_text().replace('{{SOURCE_TITLE}}', escape(source_title))
+    files[ROOT / 'index.html'] = template.replace('/*DATA*/', payload)
     for file, content in files.items():
         if '--check' in sys.argv:
             assert file.read_text() == content, file

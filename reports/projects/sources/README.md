@@ -1,4 +1,4 @@
-# Sources for the Canadian projects article
+# Sources: Bill C-39: Who’s standing in the way of Canadian projects?
 
 [Article](../README.md) · [Methods](../methods.md) · [Source index](../data/sources.csv) · [File guide](../guide.md)
 
