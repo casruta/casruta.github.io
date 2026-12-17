@@ -7,14 +7,15 @@ SECTIONS = ('Abstract', 'Key findings', 'Introduction', 'Data sources',
             'Statistical methods', 'Results', 'Disclosures')
 
 
-def validate(text):
+def validate(text, *, include_abstract=True):
+    sections = SECTIONS if include_abstract else SECTIONS[1:]
     # Mask code examples before checking headings or captions.
     text = re.sub(r'(?ms)^(`{3,}|~{3,})[^\n]*\n.*?^\1[ \t]*$', ' CODE ', text)
     headers = list(re.finditer(r'^(#{1,6})[ \t]+([^\n]+)$', text, re.M))
     if not headers or headers[0][1] != '#' or text[:headers[0].start()].strip():
         raise ValueError('Start with one H1 research question')
-    if [h[2].strip() for h in headers if h[1] == '##'] != list(SECTIONS):
-        raise ValueError('Use these H2 headings in order: ' + ', '.join(SECTIONS))
+    if [h[2].strip() for h in headers if h[1] == '##'] != list(sections):
+        raise ValueError('Use these H2 headings in order: ' + ', '.join(sections))
     current = None
     seen = set()
     topics = 0

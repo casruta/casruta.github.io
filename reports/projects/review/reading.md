@@ -77,3 +77,11 @@ At the author’s request, the abstract opens with a personal observation about 
 An independent AI reader reviewed the openings, then the two abstracts. The reader asked whether the selected disputes could establish how often environmental objections stalled projects nationally. A separate AI verifier checked the scope and the evidence for the outcomes. Both editions now state the limits on frequency and public support. The [17 outcomes](../data/outcomes.csv) and the findings remain unchanged. The reader’s final interpretation follows.
 
 > The author’s initial impression prompted a review of 17 selected Canadian development disputes. Fourteen proposals stopped through six refusals, three overturned approvals and five withdrawals or abandonments. In the other three disputes, two pipelines entered service and a mill closed. The clearest links between opposition and outcomes came from two appeals and one vote. Both abstracts explain that these cases cannot establish how often environmental objections stalled projects nationwide or how many Canadians supported or opposed each proposal.
+
+## Personal introduction and shorter findings
+
+The author moved the personal reflection and question into the introduction. The article now opens with three findings and the approval diagram. The other articles retain their abstracts.
+
+An independent AI reader checked the openings and both editions. The reader asked how I chose the 17 cases and how the three withdrawals in the table relate to the five developer decisions. I brought the selection limit into the introduction and distinguished the two later cancellations. A separate AI verifier checked [the outcomes](../data/outcomes.csv), [the two appeals and the vote](../data/clean/mechanisms.csv) and [the bill](../data/clean/legislation.csv). The review also clarified the dates of the decisions and the railway route at Mary River. The reader’s final interpretation follows.
+
+> In 17 Canadian disputes selected because they drew objections, 14 proposals ended through six refusals, three overturned approvals, three withdrawals during review and two later cancellations. Two appeals and one vote showed the clearest links between opposition and the outcome, but these cases cannot establish how often objections stop projects nationwide or how many Canadians supported either side.

@@ -154,7 +154,7 @@ def check_publication():
     record = json.loads((root / "review.json").read_text(encoding="utf8"))
     for path, expected in record["reviewed_files"].items():
         assert hashlib.sha256((root / path).read_bytes()).hexdigest() == expected, path
-    validate((root / "README.md").read_text(encoding="utf8"))
+    validate((root / "README.md").read_text(encoding="utf8"), include_abstract=False)
     check_editorial(root, record)
 
 

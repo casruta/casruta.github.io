@@ -11,6 +11,15 @@ class ReportStructure(unittest.TestCase):
     def test_valid(self):
         validate(REPORT + '\n```sh\n## Comment\n```\n')
 
+    def test_article_without_abstract(self):
+        article = REPORT.replace('## Abstract\nText.\n', '')
+        validate(article, include_abstract=False)
+        with self.assertRaises(ValueError):
+            validate(article)
+        for bad in (REPORT, article.replace('## Introduction\nText.\n', ''), article.replace('- Three', '')):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                validate(bad, include_abstract=False)
+
     def test_reject(self):
         for bad in [REPORT.replace('## Disclosures', '## Reproducibility\nCommands.\n## Disclosures'),
                     REPORT.replace('## Introduction', '## Conclusion'),

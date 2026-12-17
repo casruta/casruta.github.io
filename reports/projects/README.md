@@ -1,28 +1,22 @@
 # Bill C-39: Who’s standing in the way of Canadian projects?
 
-## Abstract
+## Key findings
+
+- **Governments, regulators, courts, a tribunal and developers stopped 14 proposals across 17 disputes.** The Trans Mountain expansion and Coastal GasLink entered service. Northern Pulp closed its mill.
+- **Two appeals and one vote made the clearest difference.** The appeals stopped the Ostrander Point wind farm and the Clyde River survey. Ontario Power Generation withdrew its Kincardine proposal after the Saugeen Ojibway Nation voted against it.
+- **[Bill C-39](#bill-c-39) sets deadlines for federal pipeline reviews.** Ottawa still has a duty to consult Indigenous peoples.
+
+## Introduction
 
 **An unexpected point of agreement piqued my interest in Bill C-39.** I noticed that many voters on both the left and the right worried about giving Ottawa more power to decide which projects go ahead.
 
 I had a vague impression that environmental concerns often stalled projects. I pictured environmentalists working alongside Indigenous communities to press governments to reject proposals. That got me thinking, “Should the interests of the many outweigh the interests of the few?”
 
-**I examined 17 Canadian development disputes to find out who actually stopped projects and how.** I could trace decisions through court rulings, regulatory hearings and community votes. These cases couldn’t tell me how often environmental objections stalled projects across Canada or how many Canadians supported or opposed each proposal.
-
-**Between November 2015 and December 2026, governments, regulators, courts, a tribunal and developers stopped 14 proposed projects.** Federal ministers, British Columbia ministers, Quebec’s cabinet and the Alberta Energy Regulator refused six proposals. In three other cases, the Supreme Court of Canada, the Federal Court of Appeal and Ontario’s Environmental Review Tribunal each overturned one approval. Developers withdrew or abandoned the remaining five proposals. The 14 proposals covered six mining projects, three pipeline projects, two gas terminals, a wind farm, a nuclear waste repository and an offshore survey. In the other three disputes, the Trans Mountain expansion and Coastal GasLink entered service, and Northern Pulp closed its mill.
-
-## Key findings
-
-- At Kincardine, Ontario Power Generation had promised to respect the Saugeen Ojibway Nation’s vote. When members voted against the nuclear waste site, the utility withdrew while the federal review was still open.
-- The Federal Court of Appeal overturned the Northern Gateway pipeline approval. Federal Cabinet then chose to reject the application. At Ostrander Point, the Prince Edward County Field Naturalists won an appeal that led Ontario’s Environmental Review Tribunal to revoke approval for nine wind turbines.
-- Stratégies Énergétiques, the Association québécoise de lutte contre la pollution atmosphérique and Transition Initiative Kenora challenged the impartiality of the Energy East hearing panel. A new panel restarted the review. I found no evidence that the challenges caused Energy East Pipeline Ltd. and TransCanada PipeLines Limited to withdraw their applications.
-- Two pipelines went ahead. Trans Mountain regained approval after a court challenge. The Wet’suwet’en Treaty Office Society lost its challenge to a permit extension for Coastal GasLink.
-- The Carney government’s [Bill C-39](#bill-c-39) could shorten some federal reviews. At Trans Mountain, consultation and a shipping review overlapped. Finishing one earlier might have left the opening date unchanged.
-
-## Introduction
+**I examined 17 Canadian development disputes to find out who actually stopped projects and how.** I picked cases that drew objections and focused on decisions from November 2015 to December 2026. I compared what opponents asked for with what ministers, regulators, judges and developers decided. Then I checked how far each project got. These cases can’t tell me how often objections stop projects nationwide or how many Canadians supported either side.
 
 **The Ostrander Point wind farm and the Trans Mountain expansion both lost approval, but only Trans Mountain regained it.** The Prince Edward County Field Naturalists won their appeal against the Ostrander Point wind farm, and Ontario’s Environmental Review Tribunal revoked its approval. In the Trans Mountain case, the Federal Court of Appeal overturned the first approval after challenges by Tsleil-Waututh Nation and other applicants. Ottawa reviewed tanker traffic, resumed consultation and approved the expansion again. The expanded pipeline opened in 2024.
 
-**A proposal is the specific work a developer asked permission to do at a site or along a route.** At Mary River, the Mittimatalik Hunters and Trappers Organization opposed a new railway to carry iron ore. Federal ministers rejected the expansion. The existing mine kept operating. The capacities below describe what each design could handle at full scale.
+**A proposal is the specific work a developer asked permission to do at a site or along a route.** At Mary River, the Mittimatalik Hunters and Trappers Organization opposed the proposed route of a new railway to carry iron ore. Federal ministers rejected the expansion. The existing mine kept operating. The capacities below describe what each design could handle at full scale.
 
 **The point at which a plan stopped matters.** A review panel can recommend a decision to ministers. Some regulators can issue or refuse permits themselves. Even with approval, a developer may still need financing and other permits before crews start work. Keystone XL had pipe in the ground when it lost a US permit.
 
@@ -32,9 +26,9 @@ I had a vague impression that environmental concerns often stalled projects. I p
 | **3 lost approval.** Opponents successfully challenged an existing approval in each case. | **Ontario’s Environmental Review Tribunal** revoked approval for the Ostrander Point wind farm. **The Supreme Court of Canada** cancelled the Clyde River survey permit. **The Federal Court of Appeal** overturned Northern Gateway’s approval. **Federal Cabinet** then directed the **National Energy Board** to dismiss the pipeline application. |
 | **3 withdrawn during review.** The developers withdrew before a federal decision. | Kincardine waste repository, Energy East pipeline, Frontier oil sands mine |
 | **1 abandoned after approval.** The partners decided against building the terminal despite federal permission. | Pacific NorthWest LNG |
-| **1 partly built.** The developer stopped work after losing the US border permit. | Keystone XL pipeline |
+| **1 partly built.** TC Energy ended the project after President Joe Biden revoked the border permit. | Keystone XL pipeline |
 
-Read the [summary of responsibility for each proposal](#responsibility-for-the-14-outcomes) or follow the evidence for the [three overturned approvals](#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals), [six refusals](#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals), [five withdrawals](#five-developer-withdrawals) and [two pipelines and a mill](#two-pipelines-and-a-mill).
+I traced [who stopped each proposal](#responsibility-for-the-14-outcomes) through [three overturned approvals](#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals), [six refusals](#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) and [three withdrawals and two cancellations](#five-developer-withdrawals). I also checked what happened to [two pipelines and a mill](#two-pipelines-and-a-mill).
 
 ## Data sources
 

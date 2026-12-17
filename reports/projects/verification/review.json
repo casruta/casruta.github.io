@@ -23,8 +23,8 @@
     }
   },
   "files": {
-    "reports/projects/README.md": "db8e183ca75c92c3182184ca7475133b7fa488e71c3615f2543b118855e2ad46",
-    "reports/projects/check.py": "5455eb17b2b0ff8958d009e8c0221ad0a8d1b7a4b6ecd9d5f37e25dd81e34244",
+    "reports/projects/README.md": "632a28fe1710083ca66e4dc6f22b7bf7f9019af3bfb3deed69cb908ac9e55959",
+    "reports/projects/check.py": "86ec1b3727193022f32ecdaa21471d1547e28a933160e6339961ada29b487982",
     "reports/projects/data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "reports/projects/data/clean/approvals.csv": "52cfbe494df419eb2dbd56cf32424ab69991a75687cb201d1df9e91c95bf1c68",
     "reports/projects/data/clean/judgments.csv": "63e34a897c24d523e7a39c42d6352be9a1a1abed23b88165bd50df839af80660",
@@ -55,7 +55,7 @@
     "reports/projects/data/time.csv": "f3daa1f6e87084ac4f2c960b38427b17bd945c0550ef163c71335e0fc0f19df8",
     "reports/projects/guide.md": "964c07bebbc4449a706043b09fc7a2e36564345d82fa83a741a9e0cb60864804",
     "reports/projects/methods.md": "3e1bdc0dafea3d8169f5b0ac9004ac91f8ddfcf0e4b498788e08b7c31ee03b4b",
-    "reports/projects/review.json": "08a99021e24a5e83606f2f5914b68b6c6f66705044b094cbc972a7013ecb19fc",
+    "reports/projects/review.json": "f6b798e96364173769f0c7cf7f595fbd11f83b2a6f5eb32a479604f5b497d2c1",
     "reports/projects/sources/build.py": "e986eac9589ddf83184ade994df14b07f8378562c1ddb98aacadf7b1bba65cab",
     "reports/projects/sources/introductions.csv": "d9835a33f7906696b1a6bb5205bd85c4437491b0301cf8f2b9ee52afbb708acd",
     "reports/projects/sources/passages.csv": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb",
@@ -71,7 +71,7 @@
     "src/js/project-approval.js": "a96868cf8d76c36cfd22b00b91401075de625450fbd2faaf176f580bc858aa76",
     "src/js/research.js": "cc64acb00c7f19a8a45dec85cd69f7f2b8f1e609bdc43fd0ab57d78a5a7c0639",
     "src/research.njk": "258d393f366c250857fe1f02de1e824098121fa2d5282c820abbf1ef51f10935",
-    "translations/projects.fr.json": "3e87ed8736ff249b9d4c80120473f418c690235595cfb2aaea4cf71b0541a158",
+    "translations/projects.fr.json": "774bb0b831dff5855818f40b481236fd1589746f65cbe97d70325db6937c6e22",
     "translations/ui.fr.json#research": "309ebf65aec99dabb88d92e7a27a67be4ecc87de9a37ee6212ccf9a1e5ef37fe"
   },
   "editorial_review": {

@@ -14,4 +14,4 @@ Use a short, neutral question in sentence case. Aim for fewer than 12 words in E
 
 Match the English title in scripts/reports.js to the source README heading and the French title to its translation. Keep existing URLs when a headline changes.
 
-Follow the [data report standard](docs/analysis/PLAIN_LANGUAGE.md#data-report-structure) for imported articles. Run `npm test` to check both languages.
+Follow the [data report standard](docs/analysis/PLAIN_LANGUAGE.md#data-report-structure) for imported articles. The Bill C-39 article opens with three key findings and puts the personal opening in the introduction. Keep the approval diagram immediately before that introduction and omit the abstract for this article only. Run `npm test` to check both languages.
