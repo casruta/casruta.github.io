@@ -50,13 +50,20 @@ describe("Blog build", () => {
     it("keeps the Canadian project charts, data and refresh in the article directory", async t => {
       const doc = read("/posts/canadian-development-projects/index.html");
       assert.equal(doc.querySelector("time").dateTime, "2026-12-17");
+      const body = doc.querySelector(".post-content").textContent;
+      assert.doesNotMatch(body, /\b(?:[Ww]e|[Oo]ur|[Uu]s|ourselves)\b/);
+      assert.match(body, /I examined/);
+      const french = read("/fr/posts/canadian-development-projects/index.html");
+      assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
+      assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
+      french.defaultView.close();
       const raw = "https://raw.githubusercontent.com/casruta/casruta.github.io/main/reports/projects/";
       const source = "https://github.com/casruta/casruta.github.io/blob/main/reports/projects/";
       const charts = [...doc.querySelectorAll(".post-content img")];
       assert.deepEqual(charts.map(img => img.src), [raw + "figures/time.png", raw + "figures/positions.png"]);
       const files = [...doc.querySelectorAll(".post-content a")].map(a => a.href)
         .filter(url => url.startsWith(source)).map(url => url.slice(source.length));
-      for (const expected of ["brief.pdf", "methods.md", "data/time.csv", "data/positions.csv"]) {
+      for (const expected of ["brief.pdf", "methods.md", "data/time.csv", "data/positions.csv", "data/outcomes.csv", "data/rulings-reviewed.csv"]) {
         assert.ok(files.includes(expected), expected);
       }
       for (const file of [...files, ...charts.map(img => img.src.slice(raw.length))]) {

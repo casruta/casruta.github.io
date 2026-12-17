@@ -1,5 +1,9 @@
 """Recount the article's comparisons from the published extracts. No downloads."""
 import csv
+from collections import Counter
+import hashlib
+import json
+import sys
 from datetime import date
 from decimal import Decimal
 from pathlib import Path
@@ -56,7 +60,17 @@ def check_cases():
     projects = indexed("projects", "project_id")
     leads = {k for k, r in projects.items() if r["selection"] == "lead"}
     assert len(projects) == 27 and len(leads) == 17
+    outcomes = indexed("outcomes", "project_id")
+    assert outcomes.keys() == leads
+    for key, r in outcomes.items():
+        assert (r["project"], r["outcome"]) == (projects[key]["short_name"], projects[key]["case_status"])
+        assert r["selected_participants"] and r["decision_maker_or_operator"] and r["event"]
+        assert "2015-11-04" <= r["event_date"] <= "2026-12-16"
+    assert Counter(r["outcome"] for r in outcomes.values()) == {
+        "regulator stopped": 9, "sponsor stopped": 5, "operating": 2, "facility closure": 1}
     actions = indexed("actions", "record_id")
+    assert len(actions) == 210
+    assert all(r["actor"] and r["objective"] and r["project_id"] in leads for r in actions.values())
     for row in rows("positions"):
         group = [r for r in actions.values() if r["actor_class"] == row["actor_class"]]
         adverse = {r["project_id"] for r in group if r["stance"] in ("opposition", "objection")}
@@ -80,8 +94,20 @@ def check_cases():
                 and r["authority"] == "Canada" and r["treatment"] == "qualified"]
     assert len(selected) == 16 and len({r["event_id"] for r in selected}) == 12
     assert len({r["project_id"] for r in selected}) == 10
+    rulings = indexed("rulings-reviewed", "event_id")
+    for r in participants:
+        ruling = rulings[r["event_id"]]
+        assert r["project_id"] == ruling["project_id"] and r["decision_date"] == ruling["date"]
+        assert r["item"] in ruling["items"].split("|")
+    events = {r["event_id"] for r in selected}
+    assert Counter(rulings[key]["decision_type"] for key in events) == {
+        "procedure": 4, "authorization": 6, "commercial": 1, "recommendation": 1}
+    by_class = {group: {r["event_id"] for r in selected if r["actor_class"] == group}
+                for group in ("Indigenous", "environmental", "labour")}
+    assert [len(v) for v in by_class.values()] == [9, 5, 0]
+    assert len(by_class["Indigenous"] & by_class["environmental"]) == 2
     sources = indexed("sources", "source_id")
-    for table in ("reviews", "actions", "participants", "gateway"):
+    for table in ("reviews", "actions", "participants", "gateway", "outcomes", "rulings-reviewed"):
         for record in rows(table):
             assert set(record["sources"].split("|")) <= sources.keys()
 
@@ -95,10 +121,24 @@ def check_forecasts():
     assert values["No higher oil price", "5%"] == 1632
 
 
+def check_publication():
+    root = DATA.parent
+    sys.path.insert(0, str(root.parents[1] / "docs/analysis/tools"))
+    from check_editorial import check_editorial
+    from check_structure import validate
+
+    record = json.loads((root / "review.json").read_text(encoding="utf8"))
+    for path, expected in record["reviewed_files"].items():
+        assert hashlib.sha256((root / path).read_bytes()).hexdigest() == expected, path
+    validate((root / "README.md").read_text(encoding="utf8"))
+    check_editorial(root, record)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so assertions are enabled.")
     check_alberta()
     check_cases()
     check_forecasts()
+    check_publication()
     print("Verified the Canadian projects article against the published extracts.")

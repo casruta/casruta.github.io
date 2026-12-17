@@ -15,8 +15,8 @@ export const reports = {
     repo: "casruta.github.io",
     directory: "reports/projects/",
     slug: "canadian-development-projects",
-    title: "How did organized opposition change Canadian development projects?",
-    fr: "Comment l’opposition organisée a-t-elle influencé les projets de développement au Canada?",
+    title: "Who stopped these 14 Canadian development proposals?",
+    fr: "Qui a mis fin à ces 14 projets de développement au Canada?",
     hashtags: ["alberta", "canada", "energy"],
   },
   police: {
