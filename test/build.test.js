@@ -69,6 +69,41 @@ describe("Blog build", () => {
   describe("English and French editions", () => {
     const read = file => new JSDOM(readFileSync(join(SITE, file), "utf8")).window.document;
 
+    // The author speaks collectively about citizens in this specific opening.
+    // Check those four paragraphs separately in both languages.
+    function projectOpening(article) {
+      const paragraphs = [];
+      let node = article.querySelector("#introduction").nextElementSibling;
+      while (node && node.tagName === "P") {
+        paragraphs.push(node);
+        node = node.nextElementSibling;
+      }
+      assert.equal(paragraphs.length, 4);
+      assert.ok(node?.matches("nav.research-mobile"));
+      return paragraphs;
+    }
+
+    it("preserves the four author-written opening paragraphs in source and on the page", () => {
+      // C-39 at 32ac773, with the editing markers and trailing spaces removed.
+      const expected = `An unexpected point of agreement between the Canadian right and left piqued my interest. I noticed voters on both the left and the right expressed great concern with giving Ottawa more control over which projects proceed (those that are aligned with Canadian national interests) and those which get cancelled and abandoned.
+
+It was my initial assumption that most roadblocks were installed by unions and environmental groups, but this wasn't *exactly* the case.
+
+The main theme explored in this text relates to finding out which groups, people, government bodies, and stakeholders more broadly are responsible for stalling or out right cancelling projects of national interest - the key projects that enable us to remain independent and sovereign whilst being able to fund the groups that very often create said roadblocks in the first place.
+
+If there is one takeaway to think about after reading the article its this: should Canadians be more concerned with centralizing power in our elected federal government, when on the flip side, as it currently stands, this power remains in stakeholders we have no power to elect?`;
+      const markdown = readReport("projects");
+      const source = markdown.match(/^## Introduction\n+([\s\S]*?)\n+## /m);
+      assert.ok(source);
+      assert.equal(source[1], expected);
+      assert.doesNotMatch(markdown, /<\/?#!#>/);
+      const doc = read("/posts/canadian-development-projects/index.html");
+      const paragraphs = projectOpening(doc.querySelector(".post-content"));
+      assert.equal(paragraphs.map(p => p.innerHTML).join("\n\n"),
+        expected.replace("*exactly*", "<em>exactly</em>"));
+      doc.defaultView.close();
+    });
+
     it("checks attribution and single-author voice in every published research article", t => {
       const dir = mkdtempSync(join(tmpdir(), "article-review-"));
       t.after(() => rmSync(dir, { recursive: true, force: true }));
@@ -77,12 +112,15 @@ describe("Blog build", () => {
           const doc = read((lang === "fr" ? "/fr" : "") + "/posts/" + slug + "/index.html");
           const article = doc.querySelector(".post-content");
           const file = join(dir, key + "." + lang + ".md");
-          const prose = [...article.querySelectorAll("h2,h3,p,li,tr,figcaption,img")]
-            .map(el => el.alt || el.textContent.trim()).join("\n\n");
+          const elements = [...article.querySelectorAll("h2,h3,p,li,tr,figcaption,img")];
+          const text = el => el.alt || el.textContent.trim();
+          const prose = elements.map(text).join("\n\n");
+          const opening = key === "projects" ? projectOpening(article) : [];
+          const outsideOpening = elements.filter(el => !opening.includes(el)).map(text).join("\n\n");
           doc.defaultView.close();
           assert.ok(prose.length, file);
           assert.doesNotMatch(prose, /Certains passages récemment modifiés sont encore en anglais/, file);
-          assert.doesNotMatch(prose, lang === "fr" ? /\b(nous|notre|nos)\b/i : /\b(We|we|Our|our|ourselves|us)\b/, file);
+          assert.doesNotMatch(outsideOpening, lang === "fr" ? /\b(nous|notre|nos)\b/i : /\b(We|we|Our|our|ourselves|us)\b/, file);
           writeFileSync(file, prose);
           execFileSync("python3", ["-B", "docs/analysis/tools/check_readability.py", "--check-attribution", "--check-active-voice", file],
             { cwd: ROOT, stdio: "inherit" });
@@ -109,10 +147,8 @@ describe("Blog build", () => {
       const doc = read("/posts/canadian-development-projects/index.html");
       assert.equal(doc.querySelector("time").dateTime, "2026-12-17");
       const body = doc.querySelector(".post-content").textContent;
-      assert.doesNotMatch(body, /\b(?:[Ww]e|[Oo]ur|[Uu]s|ourselves)\b/);
       assert.match(body, /\bI\b/);
       const french = read("/fr/posts/canadian-development-projects/index.html");
-      assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
       assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
       for (const edition of [doc, french]) {
         const article = edition.querySelector(".post-content");
@@ -121,8 +157,10 @@ describe("Blog build", () => {
         const opening = article.querySelector("#introduction + p");
         assert.equal(opening, article.querySelector(":scope > p:first-of-type:not(:has(img))"));
         assert.match(opening.textContent, edition === doc ? /left.*right|right.*left/i : /gauche.*droite|droite.*gauche/i);
-        assert.match(article.textContent, edition === doc
-          ? /interests of the many/i : /intérêts du plus grand nombre/i);
+        const intro = projectOpening(article);
+        assert.match(intro[1].textContent, edition === doc ? /unions and environmental groups/ : /syndicat/i);
+        assert.match(intro[3].textContent, edition === doc ? /elected federal government/ : /gouvernement fédéral/);
+        assert.doesNotMatch(article.textContent, /<\/?#!#>/);
         const base = (edition === doc ? "" : "/fr") + "/posts/canadian-development-projects/";
         assert.deepEqual([...edition.querySelectorAll(".research-nav a")].map(a => a.href),
           [base + "data/", base + "sources/"]);
@@ -139,6 +177,14 @@ describe("Blog build", () => {
           "responsibility-for-the-14-outcomes", "bill-c-39", "disclosures", "data-sources",
           "northern-gateway", "trans-mountain", "grassy-mountain", "kincardine", "energy-east"]) {
           assert.equal(article.querySelectorAll("h2 > #" + alias).length, 1, alias);
+        }
+        for (const [previous, current] of [
+          ["who-supported-or-opposed-these-projects", "who-opposed-the-projects-and-why"],
+          ["when-did-an-objection-stop-a-project", "how-did-opponents-influence-decisions"],
+          ["why-did-two-pipeline-rulings-end-differently", "why-did-northern-gateway-and-trans-mountain-end-differently"],
+        ]) {
+          assert.equal(article.querySelectorAll("#" + previous).length, 1, previous);
+          assert.equal(article.querySelector("#" + previous).parentElement.id, current);
         }
         const text = article.textContent.replaceAll("\u00a0", " ");
         assert.doesNotMatch(text, /\$|net benefit|bénéfice net/i);
@@ -296,8 +342,8 @@ describe("Blog build", () => {
         const translatedUrls = new Map();
         if (key === "projects") {
           const headings = [
-            "Introduction", "What happened to the 17 projects?", "Who supported or opposed these projects?",
-            "When did an objection stop a project?", "Why did two pipeline rulings end differently?",
+            "Introduction", "What happened to the 17 projects?", "Who opposed the projects and why?",
+            "How did opponents influence decisions?", "Why did Northern Gateway and Trans Mountain end differently?",
             "What would Bill C-39 change?", "Conclusion",
           ];
           const translations = JSON.parse(readFileSync(join(ROOT, "translations/projects.fr.json"), "utf8"));
