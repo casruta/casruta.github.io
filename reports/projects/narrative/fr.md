@@ -10,13 +10,27 @@ J’ai voulu savoir quels groupes, quelles personnes, quels organismes publics e
 
 S’il y a une question que j’aimerais que les lecteurs gardent à l’esprit, c’est celle-ci. Les Canadiens devraient-ils davantage craindre de voir le pouvoir se concentrer entre les mains du gouvernement fédéral qu’ils élisent, alors qu’à l’heure actuelle, des intervenants qu’ils ne peuvent pas élire exercent ce pouvoir?
 
-## Que sont devenus les 17 projets?
+## Faits saillants
 
-Ontario Power Generation a promis à la Nation ojibwée de Saugeen de ne construire un dépôt de déchets radioactifs à Kincardine qu’avec son appui. Après le vote défavorable de la Nation, l’entreprise a renoncé au site. {{C208,C228}} Les opposants à Énergie Est ont obtenu un nouveau comité d’audience. La demande d’autorisation de l’oléoduc est restée à l’étude. {{D247,D292}}
+- Parmi les 17 projets que j’ai étudiés au Canada, 14 propositions ont échoué, deux pipelines sont entrés en service commercial et une usine en activité a fermé.
+- Les participants autochtones ont soulevé des objections dans 15 des 17 projets, tout comme les organismes environnementaux. Les syndicats en ont soulevé dans quatre projets.
+- J’ai relié 16 objections à 12 décisions concernant 10 projets. Quatre de ces décisions ont modifié le déroulement de l’examen.
 
-Parmi les 17 projets que j’ai étudiés au Canada, 14 propositions ont échoué, deux pipelines sont entrés en service commercial et une usine en activité a fermé. J’ai choisi des projets qui avaient suscité des objections et suivi les décisions du 4 novembre 2015 au 16 décembre 2026. J’ai comparé les demandes des opposants aux motifs invoqués par les ministres, les organismes de réglementation, les juges et les promoteurs.
+## Données
+
+J’ai choisi des projets qui avaient suscité des objections et suivi les décisions du 4 novembre 2015 au 16 décembre 2026. J’ai comparé les demandes des opposants aux motifs invoqués par les ministres, les organismes de réglementation, les juges et les promoteurs.
+
+J’ai examiné 210 interventions de participants autochtones, d’organismes environnementaux et d’organisations syndicales dans les 17 projets.
+
+L’étude élargie a examiné en détail [68 interventions concernant 19 projets](data/reviews.csv), dont 16 des 17 projets présentés ici. J’ai retenu les cas où une autorité ou un promoteur canadien avait accédé à une demande précise, tenu un engagement ou expressément fondé sa décision sur une preuve ou un argument d’un opposant. L’objection et la décision devaient toutes deux se situer dans la période étudiée. [Sélection et limites](methods.md#participation-and-decisions)
 
 Ces cas ne permettent pas de dire à quelle fréquence des objections font échouer un projet au Canada. L’étude ne permet pas non plus d’établir qui finançait les intervenants ni si Ottawa jugeait chaque projet d’intérêt national.
+
+## Résultats
+
+### Que sont devenus les 17 projets?
+
+Ontario Power Generation a promis à la Nation ojibwée de Saugeen de ne construire un dépôt de déchets radioactifs à Kincardine qu’avec son appui. Après le vote défavorable de la Nation, l’entreprise a renoncé au site. {{C208,C228}} Les opposants à Énergie Est ont obtenu un nouveau comité d’audience. La demande d’autorisation de l’oléoduc est restée à l’étude. {{D247,D292}}
 
 | Sort des 17 projets retenus au Canada, du 4 nov. 2015 au 16 déc. 2026 | Nombre | Projets |
 | --- | :---: | --- |
@@ -36,11 +50,11 @@ Les promoteurs ont abandonné cinq projets, dont trois en cours d’examen. Onta
 
 L’agrandissement de Trans Mountain et le gazoduc Coastal GasLink sont tous deux entrés en service commercial en 2024. J’ai compté chaque projet une seule fois. Trans Mountain figure donc dans cette catégorie même si un tribunal avait annulé la première autorisation. {{A163,A306,D042}}
 
-## Qui s’est opposé aux projets et pourquoi?
+### Qui s’est opposé aux projets et pourquoi?
 
 À Mary River, j’ai trouvé deux réponses bien différentes au sein d’une même collectivité. La Mittimatalik Hunters and Trappers Organization s’est opposée à l’agrandissement. Au nom du hameau de Pond Inlet, le maire Joshua Arreak a appuyé le projet tout en demandant à la Commission d’accorder une attention particulière aux préoccupations des chasseurs concernant la faune. {{B215,B219}}
 
-Combien de projets ont suscité à la fois des appuis et des objections? J’ai examiné 210 interventions de participants autochtones, d’organismes environnementaux et d’organisations syndicales dans les 17 projets.
+Combien de projets ont suscité à la fois des appuis et des objections?
 
 ![Sur 17 projets au Canada, les participants autochtones ont formulé des objections à 15 projets et exprimé leur appui dans huit cas. Les organismes environnementaux ont soulevé des objections à 15 projets. Je n’ai relevé aucun appui de leur part. Les organisations syndicales ont formulé des objections à quatre projets et exprimé leur appui dans sept cas.](figures/positions.png)
 
@@ -62,11 +76,9 @@ En 2015, avant la période étudiée, la Baker Lake Hunters and Trappers Organiz
 
 Au Québec, Équiterre et les conseils innus d’Essipit, de Mashteuiatsh et de Pessamit se sont opposés au terminal gazier d’Énergie Saguenay. Le Conseil des ministres du Québec a refusé de l’autoriser. J’ai pu établir qui s’y opposait et qui avait tranché, mais rien dans le décret ne me permettait d’attribuer le refus à une intervention en particulier. {{C008,C015,C025}}
 
-## Comment les opposants ont-ils influencé les décisions?
+### Comment les opposants ont-ils influencé les décisions?
 
 Les trois membres du comité d’audience d’Énergie Est se sont récusés après que les opposants ont mis en doute leur impartialité. L’examen a repris depuis le début. Ces objections ont-elles aussi fait échouer le projet d’oléoduc?
-
-L’étude élargie a examiné en détail [68 interventions concernant 19 projets](data/reviews.csv), dont 16 des 17 projets présentés ici. J’ai retenu les cas où une autorité ou un promoteur canadien avait accédé à une demande précise, tenu un engagement ou expressément fondé sa décision sur une preuve ou un argument d’un opposant. L’objection et la décision devaient toutes deux se situer dans la période étudiée. [Sélection et limites](methods.md#participation-and-decisions)
 
 **J’ai pu relier 16 objections à 12 décisions concernant 10 des 17 projets.** J’ai compté une seule fois chaque décision commune à plusieurs parties. Quatre décisions ont modifié le déroulement de l’examen et six portaient sur des permis ou des autorisations. Les deux autres étaient la recommandation de la Commission à propos de Mary River et l’avis d’Ontario Power Generation à Kincardine. [Demandes](data/participants.csv) · [Décisions et motifs](data/rulings-reviewed.csv)
 
@@ -125,7 +137,7 @@ En juin 2016, les deux vice-présidents du Tribunal, Heather Gibbs et Robert Wri
 
 En 2017, la Cour suprême du Canada a annulé à l’unanimité l’autorisation du levé. Les juges Andromache Karakatsanis et Russell Brown ont expliqué que les Inuits n’avaient reçu aucune réponse concrète à leurs questions sur les effets du levé sur la vie marine. La Couronne n’avait pas suffisamment consulté les Inuits au sujet des risques pour leurs droits de chasse et de pêche issus de traités. {{A214}}
 
-## Pourquoi Northern Gateway et Trans Mountain ont-ils connu des sorts différents?
+### Pourquoi Northern Gateway et Trans Mountain ont-ils connu des sorts différents?
 
 La Cour d’appel fédérale a annulé les deux autorisations après avoir constaté des lacunes dans les consultations. La juge Eleanor Dawson a participé à la rédaction des deux jugements. La suite dépendait du Cabinet.
 
@@ -141,7 +153,7 @@ Ottawa a repris les consultations et l’Office a réexaminé le transport marit
 
 En mai 2024, Trans Mountain a mis en service ses nouvelles installations, portant la capacité de transport entre Edmonton et Burnaby de 300 000 à 890 000 barils par jour. {{A306,E001}} Les mois qui séparent le rapport de l’Office de la décision du Cabinet m’ont amené à me poser une question. À qui le projet de loi C-39 impose-t-il des délais?
 
-## Que changerait le projet de loi C-39?
+### Que changerait le projet de loi C-39?
 
 Qui décide de délivrer un certificat fédéral pour un pipeline? Selon le projet de loi C-39, la réponse dépend de la longueur de la **nouvelle emprise** nécessaire. L’emprise est la bande de terrain que suit le pipeline. Certains terrains contigus à un couloir existant, par exemple le long d’une voie ferrée, ne comptent pas dans ce calcul. La longueur totale du pipeline ne suffit donc pas pour savoir qui décide. {{C39-TEXT}}
 

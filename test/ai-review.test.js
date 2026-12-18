@@ -1,3 +1,4 @@
+import { blogEdition } from "../src/js/blog-edition.js";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
@@ -10,7 +11,7 @@ test("reviews both drafts locally without enabling a classifier or printing arti
   assert.deepEqual(Object.keys(reviews), keys);
   for (const key of keys) {
     const { en, fr } = reviews[key];
-    assert.equal(en.sha256, digest(readReport(key)));
+    assert.equal(en.sha256, digest(blogEdition(key, readReport(key))));
     assert.notEqual(en.sha256, fr.sha256);
     for (const result of [en, fr]) {
       assert.ok(result.paragraphs > 0);

@@ -1,3 +1,4 @@
+import { blogEdition } from "../src/js/blog-edition.js";
 // Keep the article text on this machine. Only --prepare downloads dependencies and weights.
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
@@ -42,7 +43,7 @@ if (models && !existsSync(python)) {
 
 const results = {};
 for (const key of keys) {
-  const text = readReport(key);
+  const text = blogEdition(key, readReport(key));
   const translations = JSON.parse(readFileSync("translations/" + key + ".fr.json", "utf8"));
   const french = translateDraft(key, text, translations);
   results[key] = {};

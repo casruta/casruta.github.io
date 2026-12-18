@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "09b7b2096827a68e77cf06932785ea3c1651b9871cce73b5c37265506e73811b",
-    "fr": "4f083901841f527aa13829edb16e8f0f88e7753948771e2f63605dd61c83d9e8",
+    "en": "411ad3ff5001d8825f24edd41c1f15949b36422858c0d56a80e1ddd33293b65b",
+    "fr": "aaaba127ffa0848a8bf1967f83e24163e3744ae051ed13ec9f23d0004c7b473c",
     "lexicon": "f113f652bacd934ce7f896f0c9f9ac7ccf0c0dfa956cadbc30e3e1e42297e463",
     "passages": "9624cd7c7069c5c362d84981e8419d685a8011e507c855a8a0af1803edbd26b2"
   },
   "reader": {
-    "name": "Independent AI reader (four_reader)",
+    "name": "Independent AI reader (c39_reader)",
     "decision": "pass",
-    "notes": "From 2019 to 2025, Edmonton’s police spending per resident fell 6.3% after inflation and its violent-crime rate rose 7.2%. Over the longer period, annual spending changes showed little correlation with the next year’s rate changes. The comparison cannot establish cause."
+    "notes": "Read both sets of openings and full drafts. The conclusion distinguishes increases in the approved budget from changes in actual spending. Both editions avoid claiming that a budget decision caused a change in crime."
   },
   "verifier": {
-    "name": "Independent AI source verifier (cross_verifier)",
+    "name": "Independent AI source verifier (c39_verification)",
     "decision": "pass",
-    "notes": "The annual panel and budget tables show two consecutive rate declines after 4 of 13 increases in the total approved budget in current dollars, counting the budget year as the first year. The corresponding count for the inflation-adjusted budget per resident is 4 of 9. Actual spending enters a separate comparison."
+    "notes": "Checked P1–P4 and the results. Four of 13 increases in current dollars and four of nine real per-resident increases met the test. The correlation of −0.05 uses 14 comparisons of changes in actual spending with changes in the following year’s violent-crime rate."
   }
 }

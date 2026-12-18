@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "7bc29ab1c16ee04500242ced63b94d0a90a4f85146a8c3f30e38a415be7d4367",
-    "fr": "0c4075f404bcd041b6e1378b712a98dc709c9d774f5c193e11163623ce3fcbf5",
+    "en": "3a64feb1daa312fdf02084f91255a83201bba1184f4402dfd882b16e722a979f",
+    "fr": "6316f85d597a73fd0ee2dcc6eee527a5f0573945e9782b81c7f019bc3488ef77",
     "lexicon": "cec72f19530bda46737e258686dd6aafd7e31f5a325b184d46c645414d9f79dd",
     "passages": "bb3440689e594d8c96cc3d0bce827dfdb023a7cf22b687e3832daa43887e6f65"
   },
   "reader": {
-    "name": "Independent AI reader (four_reader)",
+    "name": "Independent AI reader (c39_reader)",
     "decision": "pass",
-    "notes": "From 2019 to 2025, Canada’s police-reported Crime Severity Index fell 5.9% as its violent component rose 7.7% and its non-violent component fell 11.8%. The survey results describe perceptions."
+    "notes": "Read both sets of openings and full drafts. The national index fell while the violent index rose. Both editions distinguish index points and percentage changes, the two releases and survey populations."
   },
   "verifier": {
-    "name": "Independent AI source verifier (cross_verifier)",
+    "name": "Independent AI source verifier (c39_verification)",
     "decision": "pass",
-    "notes": "The retained 2019 and 2025 values show that five provinces and two territories recorded increases. The two percentages in the 2016 survey compare all respondents with a subset at the same date. The historical checks use the retained cleaned snapshot because the original archived export remains unavailable."
+    "notes": "Checked C1–C4 and the results tables. The change from 79.72 to 75.01 gives a 5.9% decline. Both editions preserve the component changes and the four jurisdictions with the same pattern."
   }
 }

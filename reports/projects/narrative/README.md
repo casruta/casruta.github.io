@@ -1,5 +1,7 @@
 # Editing the Bill C-39 essay
 
+Use the [five-section outline](../../../README.md#report-structure) in both languages. Keep the author’s four opening paragraphs together. Place the five case questions under Results as H3 headings so links from the source library still reach the relevant passages.
+
 Edit [English](en.md) and [French](fr.md) in parallel, one Markdown block per matching line. The site uses the generated [article](../README.md) and [French translations](../../../translations/projects.fr.json). The [full report](../report.md) keeps all 17 case accounts. Its comparison with the narrative edition appears in the [review](../review/reading.md).
 
 Each double-braced ID selects a [label](labels.csv), a [registered edition](../data/sources.csv), a [passage](../sources/passages.csv) and a [verification receipt](../verification/receipts.csv). [Supplementary passages](extra.csv) identify more precise evidence in the same editions, including the opposing position in paragraph 29 of the Coldwater filing. Parliamentary citations use the matching language of the [legislative records](../data/clean/legislation.csv). Citations use publication years. For example, both the municipal statements and the utility report for 2020 appeared in 2021.

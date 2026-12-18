@@ -8,11 +8,11 @@ import sys
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 BLOG = ROOT.parents[1]
-sys.path[:0] = [str(BLOG/'docs/analysis/tools'), str(ROOT/'sources')]
+sys.path[:0] = [str(BLOG/'docs/analysis/tools'), str(ROOT/'sources'), str(BLOG/'scripts')]
 from build import legislation
 from check_citations import render, verify_citations
 from check_coherence import scan, verify_reading
-from check_structure import validate_narrative
+from report_outline import check as check_outline
 
 
 def index(name, key='source_id'):
@@ -61,7 +61,7 @@ def editions(write=False, *, prompts=False):
     drafts = {l:render(text, registers[l]) for l,text in templates.items()}
     verify_citations(templates, registers, drafts)
     for lang, draft in drafts.items():
-        validate_narrative(draft, lang)
+        check_outline(draft, lang)
         if re.search(r'https?://', templates[lang]):
             raise ValueError('Cite external records using the checked register')
     pairs = zip(drafts['en'].splitlines(),drafts['fr'].splitlines(),strict=True)

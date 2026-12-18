@@ -1,26 +1,14 @@
 """Apply the pinned five-section harness to both rendered editions."""
 import json
 from pathlib import Path
-import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "docs/analysis/tools"))
-from check_structure import SECTIONS, validate
+from report_outline import check
 from check_semantics import verify
 
-FRENCH = ("Introduction", "Faits saillants", "Données", "Résultats", "Conclusion")
 PIPELINES = "indigenous-pipeline-challenges"
-
-
-def check(text, lang):
-    if lang == "fr":
-        headings = re.findall(r"^## (.*)$", text, re.M)
-        if headings != list(FRENCH):
-            raise ValueError("Expected these French sections in order: " + ", ".join(FRENCH))
-        labels = dict(zip(FRENCH, SECTIONS))
-        text = re.sub(r"^## (.*)$", lambda m: "## " + labels[m[1]], text, flags=re.M)
-    validate(text)
 
 
 def verify_pipelines():

@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "eef2bd89af7807aced424102d8b6a87d6bd41db8547886c5b0552036c99a8e9f",
-    "fr": "784b656d84a052b1442e9cb2f283c7b383080eddf0deba4829c3c8cceda691bc",
+    "en": "9c65de74980912a26ad3f1f74db0f02c3c3e87223e1d1ad8ef7d47fcc93e3d1d",
+    "fr": "44d8236950f44d56d8a56eabe6551d554ed0965be632f8c13e4c5a1ffe51b3ca",
     "lexicon": "7ddf26be8445cf2ac733be37a9500d2ddab3c5b581e37ed2cd8b3769d96bee91",
     "passages": "c4840bc679b5c145f9dea14ee9a797f8351b93bb168ac8c7e5fa64d0fb1dcb17"
   },
   "reader": {
-    "name": "Independent AI reader (four_reader)",
+    "name": "Independent AI reader (c39_reader)",
     "decision": "pass",
-    "notes": "Alberta warmed by an estimated 0.31 °C per decade from 1948 to 2024. Precipitation showed no clear long-term trend, and the drought trend depended on the end date."
+    "notes": "Read both sets of openings and full drafts. The conclusion distinguishes long-term provincial warming from annual declines. The link to six climate indicators is distinct from the five findings."
   },
   "verifier": {
-    "name": "Independent AI source verifier (cross_verifier)",
+    "name": "Independent AI source verifier (c39_verification)",
     "decision": "pass",
-    "notes": "The 2023 drought maps give a mean monthly share of 55.77% for moderate or worse drought. The five rainfall stations provide no observations north of 55° N. The eight temperature stations track daily lows below −20 °C separately from daily highs of at least 30 °C."
+    "notes": "Checked Figures 1, 4 and 5 and the indicators table for warming of 0.31 °C per decade, 39 declines in 76 comparisons, winter warming and provincial precipitation. Checked W1–W5 and both revised link labels."
   }
 }

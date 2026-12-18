@@ -1,3 +1,4 @@
+import { blogEdition } from "./blog-edition.js";
 import { renderReport } from "./report.js";
 
 export async function refreshReport() {
@@ -21,7 +22,7 @@ export async function refreshReport() {
   await import("./markdown-it.min.js");
   const french = document.documentElement.lang === "fr";
   const translations = french ? await (await fetch("/fr/" + reportKey + ".json", { cache: "no-cache" })).json() : null;
-  const body = renderReport(window.markdownit, text, reportRepo, translations, reportDirectory);
+  const body = renderReport(window.markdownit, blogEdition(reportKey, text), reportRepo, translations, reportDirectory);
   const content = document.querySelector(".post-content");
   content.innerHTML = body;
   const minutes = Math.max(1, Math.round(content.textContent.trim().split(/\s+/).length / 200));

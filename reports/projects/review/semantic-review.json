@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "cd0fc857d0f2a047c1725b2d7f810f50d32655c83358da6e021177c59bdb4f21",
-    "fr": "e5466465cfe9c4bcad6127f8fba97de770632e9aeb6bb8df939b5fe422de13e6",
+    "en": "08f87479f52f62c7e907b9c352175c7186e9f4ec3ce054ec1ca7edad790ab8fe",
+    "fr": "b2b97b2936c355559db6c8937fb55d206ea0c133827ebf663c9b7f84e07e1477",
     "lexicon": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
     "passages": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb"
   },
   "reader": {
-    "name": "reader (AI)",
+    "name": "Independent AI reader (c39_reader)",
     "decision": "pass",
-    "notes": "Read both sets of openings before reading the full editions. Distinguished 16 objections from 12 decisions and 10 projects. Rechecked the French wording on the Kincardine vote, Cabinet instructions and citation labels."
+    "notes": "Read the opening sentences in both languages before reading the full articles. The three findings distinguish 16 objections, 12 decisions and 10 projects. The five questions under Results preserve the distinction between changing a review and ending a project."
   },
   "verifier": {
-    "name": "records (AI)",
+    "name": "Independent AI source verifier (c39_verification)",
     "decision": "pass",
-    "notes": "Recomputed the outcomes, chart, decision types and overlaps. Checked the cited case records, additional PDF passages and both languages of the legislation, including consultation extensions. Rechecked the final edits. See review/reading.md and verification/review-report.md for scope and limits."
+    "notes": "Recomputed the outcomes for 17 projects and counts from 210 actions. Checked the 16 objections against decisions, the protected openings, cited records, chart and table in both languages. Used the retained extracts and verification receipts."
   }
 }

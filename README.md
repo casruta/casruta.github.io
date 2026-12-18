@@ -70,7 +70,7 @@ page identifies the article as available in English only.
 
 ## Report structure
 
-Use the [current report template](docs/analysis/templates/research-report.md) for a standalone research post or a new mirror. The blog uses [DATA-HARNESS at 8b0e94d](https://github.com/casruta/DATA-HARNESS/tree/8b0e94dad3a9c9efe386fdcb39a08094d178c95a). Give the article a question title and use the headings below in order.
+Use the [current report template](docs/analysis/templates/research-report.md) for every standalone research post or mirror. The blog uses [DATA-HARNESS at 8b0e94d](https://github.com/casruta/DATA-HARNESS/tree/8b0e94dad3a9c9efe386fdcb39a08094d178c95a). Give the article a question title and use the headings below in order.
 
 | English | French |
 | --- | --- |
@@ -82,7 +82,7 @@ Use the [current report template](docs/analysis/templates/research-report.md) fo
 
 Include three to five bullet points under Key Findings. Explain source selection and calculations under Data. Use at least one H3 topic in Results and keep all H3s there. Answer the opening question in the Conclusion.
 
-Mark a research post with `researchReport: true`. Every new mirror, bilingual post and AI-assisted article also gets this check automatically. Plain single-language notes still work with just a title. The build checks both rendered editions after translation, before GitHub Pages can publish. The four original mirrors and the Bill C-39 essay keep their earlier outlines only for their [reviewed source hashes](scripts/report-structure.js). Check the English and French editions together when updating those reports.
+Mark a research post with `researchReport: true`. Every mirror, bilingual post and AI-assisted article also gets this check automatically. Plain single-language notes still work with just a title. The build checks both rendered editions after translation, before GitHub Pages can publish. The [outline checker](scripts/report-structure.js) applies to all published reports, including Bill C-39, regardless of source revision. Check the English and French editions together when updating those reports.
 
 For the [pipeline article](src/posts/indigenous-pipeline-challenges.md), edit the [French edition](translations/indigenous-pipeline-challenges.fr.md) alongside it. Keep corresponding links and shared section IDs. Compare the records in the [Bill C-39 archive](reports/projects/sources/passages.csv) with the [project lexicon](reports/language/pipelines/lexicon.json). After [independent review](docs/analysis/SEMANTIC_REVIEW.md), record the verified drafts and reviewers in [the review file](reports/language/pipelines/semantic-review.json). The build checks those fingerprints and never renews them.
 
@@ -91,14 +91,18 @@ Run `npm test` and `npm run build`. When upgrading the harness, copy the documen
 ## Mirrored research
 
 The five entries in `scripts/reports.js` set the public questions, URLs and source
-repositories. Only the top-level heading is replaced. Four reports come from
-external main-branch READMEs. The [Canadian development projects article](reports/projects/README.md)
+repositories. Four reports come from external main-branch READMEs.
+The [blog adapter](src/js/blog-edition.js) reorganizes the original seven sections
+and adds a reviewed conclusion for each report. It passes through sources that
+already use the standard outline. The build and browser refresh use the same
+adapter. Review the resulting English and French drafts together. The source
+hash still identifies the original README. The [Canadian development projects article](reports/projects/README.md)
 and its supporting files live here. Edit the [narrative drafts and citations](reports/projects/narrative/README.md) and regenerate both editions. The [complete report](reports/projects/report.md) preserves the case accounts. For this entry, `directory` sets the folder
 for the local build, GitHub links, images and browser refresh. Keep the trailing
 slash. Check the published extracts with `python3 reports/projects/check.py`.
 
 For a reproducible local build set `REPORT_DIR` to a folder containing weather.md,
-police.md, csi.md, education.md and projects.md. Individual paths such as
+police.md, csi.md and education.md. Individual paths such as
 `WEATHER_README` take precedence. Without overrides the build downloads the
 external reports and reads the local article directly. GitHub Actions checks
 all five hashes every 15 minutes. For each mirrored report, the build checks both editions against its

@@ -1,15 +1,20 @@
 // The source library and external bookmarks use the original English fragments
 // in both editions. Keep those targets outside the new table of contents.
-const projectBookmarks = {
+const reportBookmarks = {
   introduction: ["abstract"],
+  data: ["data-sources", "statistical-methods"],
+  conclusion: ["disclosures"],
+};
+const projectBookmarks = {
+  ...reportBookmarks,
   "what-happened-to-the-17-projects": [
-    "key-findings", "data-sources", "results", "nine-proposals-stopped-by-public-authorities",
+    "nine-proposals-stopped-by-public-authorities",
     "ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals",
     "three-withdrawals-and-two-cancellations", "five-developer-withdrawals",
     "two-pipelines-and-a-mill", "energy-east", "grassy-mountain",
   ],
   "who-opposed-the-projects-and-why": [
-    "who-supported-or-opposed-these-projects", "support-and-opposition", "statistical-methods",
+    "who-supported-or-opposed-these-projects", "support-and-opposition",
   ],
   "how-did-opponents-influence-decisions": [
     "when-did-an-objection-stop-a-project",
@@ -20,7 +25,6 @@ const projectBookmarks = {
     "why-did-two-pipeline-rulings-end-differently", "northern-gateway", "trans-mountain",
   ],
   "what-would-bill-c-39-change": ["bill-c-39"],
-  conclusion: ["disclosures"],
 };
 
 export function renderReport(markdownIt, text, repo, translations, directory = "") {
@@ -78,21 +82,23 @@ export function renderReport(markdownIt, text, repo, translations, directory = "
   let body = md.render(text.slice(heading[0].length))
     .replace(/<p>&lt;details&gt;\s*&lt;summary&gt;([^<>]+)&lt;\/summary&gt;<\/p>/g, "<details><summary>$1</summary>")
     .replace(/<p>&lt;\/details&gt;<\/p>/g, "</details>");
-  if (directory === "reports/projects/") {
+  const projects = directory === "reports/projects/";
+  const bookmarks = projects ? projectBookmarks : reportBookmarks;
+  if (projects) {
     // Relative URLs keep the article and its research pages in the same language.
     const tools = translations
       ? '<nav class="research-mobile" aria-label="Documents de recherche"><a href="data/">Données</a><a href="sources/">Sources</a></nav>'
       : '<nav class="research-mobile" aria-label="Research material"><a href="data/">Data</a><a href="sources/">Sources</a></nav>';
-    body = body.replace(/<h2 id="([^"]+)">/g, (heading, slug) => {
-      const nav = slug === "what-happened-to-the-17-projects" ? tools : "";
-      const aliases = projectBookmarks[slug] || [];
-      return nav + heading + aliases.map(id => `<span id="${id}"></span>`).join("");
-    });
+    body = body.replace('<h2 id="key-findings">', tools + '$&');
     // Style parenthetical references, including the punctuation. Leave ordinary
     // inline links and accessible data downloads at the surrounding text size.
     body = body.replace(/\(<a href="https:[^"]+">[^<]*\b\d{4}[^<]*<\/a>(?:\s*[,;·]\s*<a href="https:[^"]+">[^<]+<\/a>)*\)/g,
       '<span class="citation">$&</span>');
   }
+  body = body.replace(/<h[23] id="([^"]+)">/g, (heading, slug) => {
+    const aliases = Object.hasOwn(bookmarks, slug) ? bookmarks[slug] : [];
+    return heading + aliases.filter(id => !ids.has(id)).map(id => `<span id="${id}"></span>`).join("");
+  });
   if (pending) body = "<p><em>Certains passages récemment modifiés sont encore en anglais.</em></p>" + body;
   return body;
 }

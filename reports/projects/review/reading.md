@@ -2,6 +2,14 @@
 
 On 18 December 2026 three AI reviewers independently checked the argument, the visuals and the evidence in English and French. No human peer review or legal review took place in this round.
 
+## Five-section edition
+
+On 18 December 2026 an independent AI reader checked the opening sentences in both languages, then read the full articles. A separate AI verifier checked the findings against the retained records and receipts, including the 210 actions and the 68 detailed reviews. Both checked the unchanged chart, captions and table. The original visual review below remains on file.
+
+> The reader traced 16 objections to 12 decisions on 10 projects and distinguished the vote and two appeals from changes to the review process.
+
+The introduction retains the author’s four paragraphs. Data explains how the cases were selected and which questions the records can answer. The five questions under Results lead from project outcomes to the proposed changes in Bill C-39.
+
 ## What the reader understood
 
 After reading only the [opening sentences](openings.txt) in English and their French equivalents, the reader described the argument this way.

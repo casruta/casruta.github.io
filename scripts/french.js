@@ -22,8 +22,8 @@ function translateSources(payload, body) {
     record.citations = [];
   }
   let section;
-  for (const node of JSDOM.fragment(body).querySelectorAll("h2, .citation a")) {
-    if (node.tagName === "H2") {
+  for (const node of JSDOM.fragment(body).querySelectorAll("h2, h3, .citation a")) {
+    if (node.matches("h2,h3")) {
       section = node.id;
       continue;
     }

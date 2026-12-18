@@ -1,5 +1,4 @@
 import { reports, readReport } from "../scripts/reports.js";
-import { isArchivedReport } from "../scripts/report-structure.js";
 import { refreshReport } from "../src/js/refresh-report.js";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert/strict";
@@ -242,7 +241,7 @@ If there is one takeaway to think about after reading the article its this: shou
       for (const edition of [doc, french]) {
         const article = edition.querySelector(".post-content");
         assert.equal(article.firstElementChild.id, "introduction");
-        assert.equal(article.querySelector("h2#abstract, h2#key-findings, h3, .approval-flow"), null);
+        assert.equal(article.querySelector("h2#abstract, h2#disclosures, .approval-flow"), null);
         const opening = article.querySelector("#introduction + p");
         assert.equal(opening, article.querySelector(":scope > p:first-of-type:not(:has(img))"));
         assert.match(opening.textContent, edition === doc ? /left.*right|right.*left/i : /gauche.*droite|droite.*gauche/i);
@@ -253,7 +252,7 @@ If there is one takeaway to think about after reading the article its this: shou
         const base = (edition === doc ? "" : "/fr") + "/posts/canadian-development-projects/";
         assert.deepEqual([...edition.querySelectorAll(".research-nav a")].map(a => a.href),
           [base + "data/", base + "sources/"]);
-        const mobile = article.querySelector("#what-happened-to-the-17-projects").previousElementSibling;
+        const mobile = article.querySelector("#key-findings").previousElementSibling;
         assert.equal(mobile.className, "research-mobile");
         assert.deepEqual([...mobile.querySelectorAll("a")].map(a => a.href), ["data/", "sources/"]);
         const datasets = [...article.querySelectorAll('a[href^="data/#"]')].map(a => a.getAttribute("href").split("#")[1]);
@@ -265,7 +264,7 @@ If there is one takeaway to think about after reading the article its this: shou
         for (const alias of ["abstract", "key-findings", "results", "support-and-opposition",
           "responsibility-for-the-14-outcomes", "bill-c-39", "disclosures", "data-sources",
           "northern-gateway", "trans-mountain", "grassy-mountain", "kincardine", "energy-east"]) {
-          assert.equal(article.querySelectorAll("h2 > #" + alias).length, 1, alias);
+          assert.equal(article.querySelectorAll("#" + alias).length, 1, alias);
         }
         for (const [previous, current] of [
           ["who-supported-or-opposed-these-projects", "who-opposed-the-projects-and-why"],
@@ -429,19 +428,27 @@ If there is one takeaway to think about after reading the article its this: shou
         assert.equal(fr.querySelector("h1").textContent, report.fr);
         const outline = doc => [...doc.querySelectorAll(".post-content h2")].map(h => h.textContent.trim());
         const translatedUrls = new Map();
-        const archived = isArchivedReport(key, en.querySelector("[data-report-hash]").dataset.reportHash);
-        if (!archived) {
-          assert.deepEqual(outline(en), reportSections);
-          assert.deepEqual(outline(fr), frenchSections);
-        } else if (key === "projects") {
-          const headings = [
-            "Introduction", "What happened to the 17 projects?", "Who opposed the projects and why?",
+        assert.deepEqual(outline(en), reportSections);
+        assert.deepEqual(outline(fr), frenchSections);
+        for (const doc of [en, fr]) {
+          const article = doc.querySelector(".post-content");
+          const ids = [...article.querySelectorAll("[id]")].map(node => node.id);
+          assert.equal(new Set(ids).size, ids.length, "Duplicate article bookmark");
+          for (const anchor of ["abstract", "key-findings", "introduction", "data-sources",
+            "statistical-methods", "results", "disclosures"]) assert.ok(ids.includes(anchor), anchor);
+          assert.deepEqual([...article.querySelectorAll("h2")].map(node => node.id),
+            ["introduction", "key-findings", "data", "results", "conclusion"]);
+        }
+        if (key === "projects") {
+          const topics = [
+            "What happened to the 17 projects?", "Who opposed the projects and why?",
             "How did opponents influence decisions?", "Why did Northern Gateway and Trans Mountain end differently?",
-            "What would Bill C-39 change?", "Conclusion",
+            "What would Bill C-39 change?",
           ];
           const translations = JSON.parse(readFileSync(join(ROOT, "translations/projects.fr.json"), "utf8"));
-          assert.deepEqual(outline(en), headings);
-          assert.deepEqual(outline(fr), headings.map(h => translations["## " + h].slice(3)));
+          const headings = doc => [...doc.querySelectorAll(".post-content h3")].map(h => h.textContent.trim());
+          assert.deepEqual(headings(en), topics);
+          assert.deepEqual(headings(fr), topics.map(h => translations["### " + h].slice(4)));
           const library = read("/posts/" + report.slug + "/sources/index.html");
           const { records } = JSON.parse(library.getElementById("research-payload").textContent);
           const url = code => records.find(r => r.parts[0][0] === code).url;
@@ -449,11 +456,6 @@ If there is one takeaway to think about after reading the article its this: shou
             translatedUrls.set(url("C39-" + kind + "-EN"), url("C39-" + kind + "-FR"));
           }
           library.defaultView.close();
-        } else {
-          assert.deepEqual(outline(en), ["Abstract", "Key findings", "Introduction", "Data sources",
-            "Statistical methods", "Results", "Disclosures"]);
-          assert.deepEqual(outline(fr), ["Résumé", "Faits saillants", "Introduction", "Sources de données",
-            "Méthodes statistiques", "Résultats", "Déclarations"]);
         }
         assert.doesNotMatch(fr.querySelector(".post-content").textContent, /Certains passages récemment modifiés/);
         const source = en.querySelector("[data-report-hash]");
@@ -719,15 +721,24 @@ If there is one takeaway to think about after reading the article its this: shou
   });
 
   describe("Publication infrastructure", () => {
-    it("generates a valid Atom feed", () => {
-      const path = join(SITE, "feed.xml");
-      assert.ok(existsSync(path), "feed.xml missing");
-      const xml = readFileSync(path, "utf-8");
-      assert.ok(xml.includes("<feed"), "not an Atom feed");
-      assert.ok(
-        xml.includes("/posts/alberta-weather/"),
-        "posts missing from feed"
-      );
+    it("publishes each bilingual report with the five sections in both Atom feeds", () => {
+      for (const [prefix, expected] of [["", reportSections], ["/fr", frenchSections]]) {
+        const xml = readFileSync(join(SITE, prefix, "feed.xml"), "utf8");
+        const feed = new JSDOM(xml, { contentType: "application/xml" });
+        const entries = [...feed.window.document.querySelectorAll("entry")];
+        for (const slug of [...Object.values(reports).map(r => r.slug), pipelineSlug]) {
+          const path = prefix + "/posts/" + slug + "/";
+          const entry = entries.find(e => new URL(e.querySelector("id").textContent).pathname === path);
+          assert.ok(entry, path);
+          const body = JSDOM.fragment(entry.querySelector("content").textContent);
+          assert.deepEqual([...body.querySelectorAll("h2")].map(h => h.textContent.trim()), expected, path);
+          const count = body.querySelectorAll("#key-findings + ul > li").length;
+          assert.ok(count >= 3 && count <= 5, path);
+          assert.ok(body.querySelector("#results ~ h3"), path);
+          assert.equal(body.querySelector("#conclusion ~ h3"), null, path);
+        }
+        feed.window.close();
+      }
     });
 
     it("generates sitemap.xml and robots.txt", () => {

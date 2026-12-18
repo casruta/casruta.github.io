@@ -10,13 +10,27 @@ The main theme explored in this text relates to finding out which groups, people
 
 If there is one takeaway to think about after reading the article its this: should Canadians be more concerned with centralizing power in our elected federal government, when on the flip side, as it currently stands, this power remains in stakeholders we have no power to elect?
 
-## What happened to the 17 projects?
+## Key Findings
 
-Ontario Power Generation promised the Saugeen Ojibway Nation it would build a nuclear waste repository at Kincardine only with the Nation’s support. When members voted no, the company dropped the site. ([Joint Review Panel, 2015, p. 302](https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=326) · [Kincardine, 2021, p. 23](https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28)) Opponents of Energy East secured a new hearing panel. The pipeline application stayed open. ([National Energy Board, 2017, p. 1](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887) · [National Energy Board, 2017, p. 3](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887))
+- Across the 17 Canadian projects I examined, 14 proposals ended, two pipelines entered commercial service and one operating mill closed.
+- Indigenous participants and environmental organizations each raised objections on 15 of the 17 projects. Labour organizations raised objections on four.
+- I traced 16 objections to 12 decisions across 10 projects. Four of those decisions changed how the review proceeded.
 
-Across the 17 Canadian projects I examined, 14 proposals ended, two pipelines entered commercial service and one operating mill closed. I chose cases that drew objections and followed decisions from November 4, 2015 to December 16, 2026. I compared what opponents asked for with the reasons ministers, regulators, judges and developers gave.
+## Data
+
+I chose cases that drew objections and followed decisions from November 4, 2015 to December 16, 2026. I compared what opponents asked for with the reasons ministers, regulators, judges and developers gave.
+
+I checked 210 actions by Indigenous participants, environmental organizations and labour organizations across the 17 projects.
+
+The wider study examined [68 actions across 19 projects](data/reviews.csv) in detail, covering 16 of the 17 projects here. I looked for decisions where a Canadian authority or developer granted a specific request, honoured a promise or expressly relied on an opponent’s evidence or argument. Both the objection and the decision had to fall within the study period. [Selection and limits](methods.md#participation-and-decisions)
 
 These cases can’t tell me how often objections stop projects across Canada. The study doesn’t establish who funded the participants or whether Ottawa considered each project to be in the national interest.
+
+## Results
+
+### What happened to the 17 projects?
+
+Ontario Power Generation promised the Saugeen Ojibway Nation it would build a nuclear waste repository at Kincardine only with the Nation’s support. When members voted no, the company dropped the site. ([Joint Review Panel, 2015, p. 302](https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=326) · [Kincardine, 2021, p. 23](https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28)) Opponents of Energy East secured a new hearing panel. The pipeline application stayed open. ([National Energy Board, 2017, p. 1](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887) · [National Energy Board, 2017, p. 3](https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887))
 
 | Outcome for 17 selected Canadian projects, Nov. 4, 2015 to Dec. 16, 2026 | Count | Projects |
 | --- | :---: | --- |
@@ -36,11 +50,11 @@ Developers abandoned five proposals, three of them during review. Ontario Power 
 
 The Trans Mountain expansion and Coastal GasLink both entered commercial service in 2024. I counted each project once, so Trans Mountain appears here even though a court overturned its first approval. ([2018 FCA 153, para. 774](https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264) · [Trans Mountain, 2025, p. 3](https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3) · [Coastal GasLink, 2024](https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/))
 
-## Who opposed the projects and why?
+### Who opposed the projects and why?
 
 At Mary River I found two very different answers in the same community. The Mittimatalik Hunters and Trappers Organization opposed the expansion. Mayor Joshua Arreak backed it on behalf of the Hamlet of Pond Inlet, even as he asked the board to give particular weight to the hunters’ concerns about wildlife. ([Mittimatalik, 2022, Para. 10](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337609&applicationid=124701#page=5) · [Hamlet of Pond Inlet, 2022, PDF p. 4](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337607&applicationid=124701#page=4))
 
-How often did the same project draw both support and objections? I checked 210 actions by Indigenous participants, environmental organizations and labour organizations across the 17 projects.
+How often did the same project draw both support and objections?
 
 ![Of 17 Canadian projects, Indigenous participants raised objections on 15 and expressed support on eight. Environmental organizations raised objections on 15, with no support on record. Labour organizations raised objections on four and expressed support on seven.](figures/positions.png)
 
@@ -62,11 +76,9 @@ In 2015, before the period I studied, the Baker Lake Hunters and Trappers Organi
 
 In Quebec, Équiterre and the Innu councils of Essipit, Mashteuiatsh and Pessamit opposed the Énergie Saguenay gas terminal. Quebec’s cabinet refused authorization. I could identify who objected and who decided, but the decree gave me no basis to credit any one submission with the refusal. ([Équiterre, 2020, p. 4](https://voute.bape.gouv.qc.ca/dl/?id=00000175132#page=4) · [Innu councils, 2021, PDF p. 1](https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf#page=1) · [Quebec, decree 1071-2021, PDF p. 3](https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf#page=3))
 
-## How did opponents influence decisions?
+### How did opponents influence decisions?
 
 The three Energy East panel members stepped aside after opponents challenged their impartiality. The review started over. Did those objections also stop the pipeline?
-
-The wider study examined [68 actions across 19 projects](data/reviews.csv) in detail, covering 16 of the 17 projects here. I looked for decisions where a Canadian authority or developer granted a specific request, honoured a promise or expressly relied on an opponent’s evidence or argument. Both the objection and the decision had to fall within the study period. [Selection and limits](methods.md#participation-and-decisions)
 
 **I could trace 16 objections to 12 decisions across 10 of the 17 projects.** I counted a shared ruling once. Four decisions changed the review process and six concerned permits or approvals. The other two were the Mary River board’s recommendation and Ontario Power Generation’s notice to Kincardine. [Requests](data/participants.csv) · [Decisions and reasons](data/rulings-reviewed.csv)
 
@@ -125,7 +137,7 @@ At **Clyde River** in Nunavut, the Hamlet of Clyde River, the Nammautaq Hunters 
 
 The Supreme Court of Canada unanimously cancelled the survey authorization in 2017. Justices Andromache Karakatsanis and Russell Brown explained that Inuit participants had received no meaningful answers about the effects on marine life. The Crown had failed to consult them adequately about risks to their treaty rights to hunt and fish. ([2017 SCC 40, paras. 50–53](https://publications.gc.ca/collections/collection_2018/csc-scc/JU1-1-2017-1-4.pdf#page=314))
 
-## Why did Northern Gateway and Trans Mountain end differently?
+### Why did Northern Gateway and Trans Mountain end differently?
 
 The Federal Court of Appeal overturned both pipeline approvals after finding gaps in consultation. Justice Eleanor Dawson helped write both rulings. What happened next depended on Cabinet.
 
@@ -141,7 +153,7 @@ Ottawa resumed consultations and the board reconsidered marine shipping. The boa
 
 Trans Mountain opened the expanded system in May 2024, increasing capacity between Edmonton and Burnaby from 300,000 to 890,000 barrels a day. ([Trans Mountain, 2025, p. 3](https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3) · [Canada Energy Regulator, 2024](https://www.cer-rec.gc.ca/en/about/news-room/news-releases/2024/cer-issues-final-authorization-for-trans-mountain-expansion-project-to-operate.html)) The months between the board’s report and Cabinet’s decision left me with a question about Bill C-39. Whose time does it limit?
 
-## What would Bill C-39 change?
+### What would Bill C-39 change?
 
 Who decides whether a pipeline gets a federal certificate? Under Bill C-39, the answer depends on how much **new right of way** the pipeline needs. A right of way is the strip of land the pipeline follows. Land directly alongside certain existing corridors, such as a railway, can fall outside the calculation. Total pipeline length alone won’t tell you who decides. ([Bill C-39, 2026, cls. 119, 128, 155, 158](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-39/third-reading))
 

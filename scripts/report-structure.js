@@ -3,24 +3,9 @@ import { readFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { JSDOM } from "jsdom";
 
-// Only these reviewed snapshots predate the five-section standard. New revisions
-// of a mirror must meet the same rules as a new report.
-const archived = {
-  weather: "eef2bd89af7807aced424102d8b6a87d6bd41db8547886c5b0552036c99a8e9f",
-  projects: "cd0fc857d0f2a047c1725b2d7f810f50d32655c83358da6e021177c59bdb4f21",
-  police: "09b7b2096827a68e77cf06932785ea3c1651b9871cce73b5c37265506e73811b",
-  csi: "7bc29ab1c16ee04500242ced63b94d0a90a4f85146a8c3f30e38a415be7d4367",
-  education: "be2ab5bb2c919510056d39768cee61fbf43128253818f4e2789fc1df6826e654",
-};
-
-export function isArchivedReport(key, hash) {
-  return Object.hasOwn(archived, key) && hash === archived[key];
-}
-
 export function needsOutline({ inputPath, data }) {
   if (!/(^|\/)src\/posts\//.test(inputPath)) return false;
-  const { reportKey, reportHash, authorship, researchReport, french } = data;
-  if (isArchivedReport(reportKey, reportHash)) return false;
+  const { reportKey, authorship, researchReport, french } = data;
   return Boolean(reportKey || researchReport === true || french || authorship === "ai-assisted");
 }
 
