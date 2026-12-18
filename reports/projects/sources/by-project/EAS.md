@@ -10,8 +10,6 @@ A new panel restarted the review and kept the applications open. Energy East Pip
 
 Transition Initiative Kenora asked panel members to step aside over concerns about bias.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [filed a separate motion](<https://ecojustice.ca/wp-content/uploads/2016/08/2016-08-22-Notice-of-Motion-re-Recusal-motion.pdf>)
-
 **D242** · Motion p. 1, remedies A–C
 
 > Alternatively, if Members Gauthier and Mercier do not recuse
@@ -29,10 +27,6 @@ Transition Initiative Kenora asked panel members to step aside over concerns abo
 [National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>) · 2016-09-09
 
 The hearing panel stepped aside and suspended the hearing pending replacement.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [asked the hearing panel to step down](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [stepped down](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>)
 
 **D241** · Ruling 28 p. 1, items 1–7
 
@@ -68,8 +62,6 @@ The hearing panel stepped aside and suspended the hearing pending replacement.
 [National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>) · 2017-01-27
 
 The new panel voided earlier procedural decisions and restarted review while retaining the applications.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [restarted the review](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
 
 **D247** · Ruling 1 p. 1, preamble and footnote 1
 
@@ -115,8 +107,6 @@ The new panel voided earlier procedural decisions and restarted review while ret
 
 The applicants cited uncertainty over scope, time and cost when withdrawing their applications.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [withdrew on 5 October 2017](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063>)
-
 **D267** · English p. 1, penultimate paragraph and jurisdiction
 
 > uncertainty around the scope, timing and cost associated with the regulatory review of the Projects
@@ -131,13 +121,25 @@ The applicants cited uncertainty over scope, time and cost when withdrawing thei
 - [Group action · A-c3295e7ff7af](../../data/actions.csv) · D268 — Wolastoq Grand Chief Spasaqsit Possesom · Welcomed the decision and cited risks to waterways, fish and people.
 - [Group action · A-c85b4cbabd70](../../data/actions.csv) · D268 — Indigenous Climate Action and Indigenous Environmental Network · Welcomed the withdrawal and credited organizing by First Nations.
 
+## D270 · TransCanada Announces Termination of Energy East Pipeline and Eastern Mainline Projects
+
+[TransCanada Corporation](<https://www.tcenergy.com/announcements/2017/2017-10-05-transcanada-anounces-termination-of-energy-east-pipeline-and-eastern-mainline-projects/>) · 2017-10-05
+
+TransCanada announced termination of the projects after reviewing changed circumstances.
+
+**D270** · CEO statement, first paragraph
+
+> After careful review of changed circumstances
+
+**Use in the analysis**
+
+- [Project outcome · EAS](../../data/outcomes.csv) · D270 — Withdrew the applications. The earlier motions led to a hearing restart.
+
 ## D276 · CER – ARCHIVED – Energy East and Eastern Mainline Projects
 
 [Canada Energy Regulator](<https://www.cer-rec.gc.ca/en/applications-hearings/view-applications-projects/archive/energy-east/>) · 2024-01-11
 
 The regulator confirms closure of the hearing record.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [4,500 km route](<https://www.cer-rec.gc.ca/en/applications-hearings/view-applications-projects/archive/energy-east/>)
 
 **D276** · Status, filing A86594
 
@@ -154,20 +156,6 @@ The regulator confirms closure of the hearing record.
 - [Group action · A-63d1c84cf12d](../../data/actions.csv) · D276 — International Union of Operating Engineers · Signed the construction memorandum and emphasized the benefits of the agreement.
 - [Group action · A-b7634d5ecd50](../../data/actions.csv) · D276 — Teamsters Canada · Signed the construction memorandum and emphasized the benefits of the agreement.
 - [Project outcome · EAS](../../data/outcomes.csv) · D277 — Withdrew the applications. The earlier motions led to a hearing restart.
-
-## D270 · TransCanada Announces Termination of Energy East Pipeline and Eastern Mainline Projects
-
-[TransCanada Corporation](<https://www.tcenergy.com/announcements/2017/2017-10-05-transcanada-anounces-termination-of-energy-east-pipeline-and-eastern-mainline-projects/>) · 2017-10-05
-
-TransCanada announced termination of the projects after reviewing changed circumstances.
-
-**D270** · CEO statement, first paragraph
-
-> After careful review of changed circumstances
-
-**Use in the analysis**
-
-- [Project outcome · EAS](../../data/outcomes.csv) · D270 — Withdrew the applications. The earlier motions led to a hearing restart.
 
 ## D231 · Nipissing First Nation set to develop position on TransCanada’s Energy East Pipeline – Anishinabek News
 

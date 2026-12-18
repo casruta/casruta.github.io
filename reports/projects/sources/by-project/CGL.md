@@ -10,8 +10,6 @@ The Supreme Court of British Columbia dismissed the petition in April 2021. The 
 
 TransCanada announced its construction plans and expected schedule for Coastal GasLink.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [670 km pipeline](<https://www.tcenergy.com/announcements/2018/2018-10-02transcanada-to-construct-coastal-gaslink-pipeline-project/>)
-
 **D007** · Opening paragraphs, sanction, initial capacity and planned in-service year
 
 > Construction activities are expected to begin in early 2019 with a planned in-service date in 2023.
@@ -31,8 +29,6 @@ TransCanada announced its construction plans and expected schedule for Coastal G
 
 Wet’suwet’en hereditary chiefs issued an eviction notice to Coastal GasLink.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [ordered pipeline workers off the territory](<https://unistoten.camp/wetsuweten-hereditary-chiefs-evict-coastal-gaslink-from-territory/>)
-
 **D031** · Release opening and closing requests on Wet’suwet’en law and consent
 
 > Wet’suwet’en Hereditary Chiefs representing all five clans of the Wet’suwet’en Nation have issued an eviction notice
@@ -47,8 +43,6 @@ Wet’suwet’en hereditary chiefs issued an eviction notice to Coastal GasLink.
 [Supreme Court of British Columbia](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>) · 2021-04-20
 
 The B.C. court dismissed the challenge to the extension of Coastal GasLink’s environmental certificate.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [dismissed the petition](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>)
 
 **D028** · Paras. 1–4, applicant, capacity, five-year extension and relief sought
 
@@ -74,26 +68,6 @@ The B.C. court dismissed the challenge to the extension of Coastal GasLink’s e
 - [Group action · A-d8b7e400834d](../../data/actions.csv) · D028, D030, D053 — Wet’suwet’en Treaty Office Society · Asked the B.C. Supreme Court to quash the extension and remit the matter.
 - [Evidence review · R2-21](../../data/reviews.csv) · D028, D030, D053 — Wet’suwet’en Treaty Office Society · The Society’s petition to overturn the five-year extension failed. The court found sufficient reasons and sustained the compliance and Inquiry Report analysis, while expressly recognizing the importance of the report. October 2020 marks the hearings. Judgment followed April 20, 2021.
 
-## D042 · Coastal GasLink announces commercial in-service
-
-[Coastal GasLink](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>) · 2024-11-19
-
-The company announced commercial service and the date from which it could collect tolls.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [entered commercial service](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>)
-
-**D042** · Opening paragraph, agreement and toll effective date
-
-> allowing for the collection of tolls from customers retroactive to Oct. 1, 2024.
-
-**Use in the analysis**
-
-- [Project outcome · CGL](../../data/outcomes.csv) · D042 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
-- [Group action · A-34c3495aae0c](../../data/actions.csv) · D042 — Canadian Union of Postal Workers · Condemned the injunction and called on B.C. to revoke permits.
-- [Group action · A-56d59feffd55](../../data/actions.csv) · D042 — Wet’suwet’en Hereditary Chiefs issuing the notice · Issued an eviction notice under Wet’suwet’en law and called on B.C. to respect their jurisdiction.
-- [Group action · A-2e6e0cd4726c](../../data/actions.csv) · D042 — Wilderness Committee · Publicized the joint request to withdraw financing for Coastal GasLink and LNG Canada.
-- [Evidence review · R2-20](../../data/reviews.csv) · D042 — Canadian Union of Postal Workers · The union sought provincial permit revocation. Commercial service, tolls and later reported flows show development proceeded. No decision specifically responding to the union or determination of title is established.
-
 ## D041 · Coastal GasLink achieves mechanical completion, ahead of 2023 year-end target
 
 [Coastal GasLink](<https://www.coastalgaslink.com/newsroom/news-stories/2023/2023-11-08-coastal-gaslink-achieves-mechanical-completion-ahead-of-2023-year-end-target/>) · 2023-11-08
@@ -107,6 +81,24 @@ The company reported mechanical completion in November 2023.
 **Use in the analysis**
 
 - [Project outcome · CGL](../../data/outcomes.csv) · D041 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
+
+## D042 · Coastal GasLink announces commercial in-service
+
+[Coastal GasLink](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>) · 2024-11-19
+
+The company announced commercial service and the date from which it could collect tolls.
+
+**D042** · Opening paragraph, agreement and toll effective date
+
+> allowing for the collection of tolls from customers retroactive to Oct. 1, 2024.
+
+**Use in the analysis**
+
+- [Project outcome · CGL](../../data/outcomes.csv) · D042 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
+- [Group action · A-34c3495aae0c](../../data/actions.csv) · D042 — Canadian Union of Postal Workers · Condemned the injunction and called on B.C. to revoke permits.
+- [Group action · A-56d59feffd55](../../data/actions.csv) · D042 — Wet’suwet’en Hereditary Chiefs issuing the notice · Issued an eviction notice under Wet’suwet’en law and called on B.C. to respect their jurisdiction.
+- [Group action · A-2e6e0cd4726c](../../data/actions.csv) · D042 — Wilderness Committee · Publicized the joint request to withdraw financing for Coastal GasLink and LNG Canada.
+- [Evidence review · R2-20](../../data/reviews.csv) · D042 — Canadian Union of Postal Workers · The union sought provincial permit revocation. Commercial service, tolls and later reported flows show development proceeded. No decision specifically responding to the union or determination of title is established.
 
 ## D046 · Coastal GasLink Phase 2 to proceed following LNG Canada Final Investment Decision
 

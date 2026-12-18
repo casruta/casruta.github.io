@@ -10,7 +10,11 @@ In August 2018, the Federal Court of Appeal set aside approval over shipping and
 
 The court set aside approval over inadequate consultation and the exclusion of project-related shipping from the assessment.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [also raised the shipping issue](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=151>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2018 FCA 153, para. 52](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=48>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2018 FCA 153, paras. 764–768](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=262>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
 
 **A142** · paras. 1–7, consolidation and scope of review (PDF p. 37)
 
@@ -122,33 +126,15 @@ The court set aside approval over inadequate consultation and the exclusion of p
 - [Evidence review · R2-12](../../data/reviews.csv) · A149, A158, A160, A163 — Raincoast Conservation Foundation and Living Oceans Society · Paragraphs 462–464 reject the additional section 77 theory. Cabinet did not authorize shipping and the statutory exception applied to the Board. The applicants’ distinct section 79 argument contributed to a successful Cabinet challenge.
 - [Evidence review · R2-15](../../data/reviews.csv) · A158, A159 — Unifor · The Board found the proposed link between refusing expansion and Canadian refining unpersuasive. Unifor criticized effects on domestic processing. Page 309 attributes the explicit request to encourage local refining to the Alberta Federation of Labour. Later quashing concerned other grounds.
 
-## A180 · Certificate of Public Convenience and Necessity OC-065 and amending orders, C00061-1
-
-[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3797390>) · 2019-06-21
-
-The Board issued the new certificate and amended related orders for the expansion.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [new certificate](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3797390>)
-
-**A180** · Issuance letter, certificate, amendments and pending route and condition processes (PDF p. 1)
-
-> a copy of Certificate OC-065, and Amending Orders AO-005-OC-2 and
-
-**Use in the analysis**
-
-- [Project outcome · TMX](../../data/outcomes.csv) · A180 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
-- [Request · R2-10](../../data/participants.csv) · A180 — Tsleil-Waututh Nation · Federal expansion approval · 2018-08-30
-- [Evidence review · R2-10](../../data/reviews.csv) · A180 — Tsleil-Waututh Nation · A-78-17 was expressly granted. Shipping assessment defects and deficient Crown consultation supported the shared quashing. The certificate lost legal effect. Reconsideration and consultation were required before a new approval, which followed in 2019.
-
 ## A175 · P.C. 2019-820, Certificate of Public Convenience and Necessity OC-65 to Trans Mountain Pipeline ULC in respect of the Trans Mountain Expansion Project and amending orders
 
 [Governor in Council](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>) · 2019-06-22
 
 Cabinet describes the overlapping shipping review and renewed consultation before it approved the expansion again.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [set aside approval](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#bill-c-39) · [reopened consultation with Indigenous groups](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
 
 **A175** · Canada Gazette Part I vol. 153 no. 25, June 18 order, Phase III recitals and accommodation
 
@@ -186,44 +172,13 @@ Cabinet describes the overlapping shipping review and renewed consultation befor
 - [Evidence review · R2-11](../../data/reviews.csv) · A177 — Raincoast Conservation Foundation and Living Oceans Society · The court granted A-84-17 and required reconsideration of shipping and section 79. A separate consultation defect also supported quashing. Cabinet approved again in 2019. Entry 1 dates the filing March 3, 2017, while the docket header gives March 6.
 - [Group action · A-638f2bffb8ef](../../data/actions.csv) · A323, A345, A346 — Indigenous Caucus for the Trans Mountain Indigenous Advisory and Monitoring Committee · Expressly agnostic on approval. Requested reporting on Indigenous consultation on marine spill plans and a formal co-development role.
 
-## A196 · Reasons for Decision, Trans Mountain Pipeline ULC, Coldwater West Alternative Route, MH-032-2020
-
-[Canada Energy Regulator](<https://publications.gc.ca/collections/collection_2022/rec-cer/NE22-1-2021-2-eng.pdf>) · 2021-08
-
-The regulator explains how Coldwater’s preference and risks to drinking water affected its choice of route.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#support-and-opposition) · [chose the western route](<https://publications.gc.ca/collections/collection_2022/rec-cer/NE22-1-2021-2-eng.pdf#page=7>)
-
-**A196** · Opening decision summary, balance of burdens and benefits, groundwater and preference, see also section 4.6.1 (PDF p. 7)
-
-> The Commission also gave weight to Coldwater’s strong
-
-**A197** · Opening decision summary, comparative length, risk and two river crossings (PDF p. 7)
-
-> 2.85 km longer in length (18.31 km versus 15.46 km)
-
-**A342** · Opening decision, Commission comparison of public interest and route burdens (PDF p. 7)
-
-> of the West Alternative is in the public interest.
-
-**A350** · Consultation evidence, Coldwater response concerning representation and routes (PDF p. 16)
-
-> The NNTC does not speak
-
-**Use in the analysis**
-
-- [Group action · A-8a21da42d15a](../../data/actions.csv) · A196, A197, A342, A350 — Coldwater Indian Band · Supported the West Alternative subject to ongoing engagement, citing further feasibility evidence.
-- [Request · R2-14](../../data/participants.csv) · A196, A197, A342, A350 — Coldwater Indian Band · West Alternative · 2021-07-19
-- [Evidence review · R2-14](../../data/reviews.csv) · A196, A197, A342, A350 — Coldwater Indian Band · The Commission expressly weighed Coldwater’s preference and groundwater evidence alongside other support, risks and mitigation. Trans Mountain applied for the variance. The order removed condition 39, retained the other conditions and required compliance with commitments. Detailed route approval remained separate.
-- [Project outcome · TMX](../../data/outcomes.csv) · A197 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
-
 ## E001 · CER issues final authorization for Trans Mountain Expansion Project to operate
 
 [Canada Energy Regulator](<https://www.cer-rec.gc.ca/en/about/news-room/news-releases/2024/cer-issues-final-authorization-for-trans-mountain-expansion-project-to-operate.html>) · 2024-04-30
 
 The regulator authorized operation and quantified the expansion’s additional shipping capacity.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [300,000 to 890,000 barrels a day](<https://www.cer-rec.gc.ca/en/about/news-room/news-releases/2024/cer-issues-final-authorization-for-trans-mountain-expansion-project-to-operate.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [Canada Energy Regulator, 2024](<https://www.cer-rec.gc.ca/en/about/news-room/news-releases/2024/cer-issues-final-authorization-for-trans-mountain-expansion-project-to-operate.html>)
 
 **E001** · Quick Facts, first bullet
 
@@ -239,7 +194,7 @@ The regulator authorized operation and quantified the expansion’s additional s
 
 Trans Mountain records the start of commercial service on the expanded system on 1 May 2024.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-pipelines-and-a-mill) · [opened on 1 May 2024](<https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [Trans Mountain, 2025, p. 3](<https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3>)
 
 **A306** · Trans Mountain Expansion Project and Legal and Regulatory Developments, commencement, first ship and revenue (PDF p. 3)
 
@@ -255,7 +210,7 @@ Trans Mountain records the start of commercial service on the expanded system on
 
 Coldwater supported the western route to protect its water supply while withholding support for the expansion itself.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#support-and-opposition) · [favoured a western route](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4099855#page=10>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Coldwater Indian Band, 2021, para. 29](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4099855#page=10>)
 
 **A193** · paras. 1–3 and Part 5, conditional support, drinking water and ongoing engagement (PDF p. 3)
 
@@ -275,6 +230,41 @@ Coldwater supported the western route to protect its water supply while withhold
 - [Ruling · E-c0fc82d0689b](../../data/rulings-reviewed.csv) · A193 — The Commission communicated its approval of the West Alternative. AO-008-OC-065, considered July 9, varied the certificate, removed condition 39 and bound the company to its commitments. Coldwater supported this route while declining support for the project. The sponsor sought the variance.
 - [Request · R2-14](../../data/participants.csv) · A193, A341 — Coldwater Indian Band · West Alternative · 2021-07-19
 - [Evidence review · R2-14](../../data/reviews.csv) · A193, A341 — Coldwater Indian Band · The Commission expressly weighed Coldwater’s preference and groundwater evidence alongside other support, risks and mitigation. Trans Mountain applied for the variance. The order removed condition 39, retained the other conditions and required compliance with commitments. Detailed route approval remained separate.
+
+## A194 · Letter Decision, West Alternative Route Variance Application, MH-032-2020, C14136-1
+
+[Canada Energy Regulator](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4105505>) · 2021-07-19
+
+The regulator approved the western route change.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Canada Energy Regulator, 2021, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4105505#page=1>)
+
+**A194** · p. 1, filing date, scope, approval and separate detailed route process (PDF p. 1)
+
+> has decided to approve the West Alternative Route variance application.
+
+**Use in the analysis**
+
+- [Group action · A-8a21da42d15a](../../data/actions.csv) · A194 — Coldwater Indian Band · Supported the West Alternative subject to ongoing engagement, citing further feasibility evidence.
+- [Ruling · E-c0fc82d0689b](../../data/rulings-reviewed.csv) · A194 — The Commission communicated its approval of the West Alternative. AO-008-OC-065, considered July 9, varied the certificate, removed condition 39 and bound the company to its commitments. Coldwater supported this route while declining support for the project. The sponsor sought the variance.
+- [Request · R2-14](../../data/participants.csv) · A194 — Coldwater Indian Band · West Alternative · 2021-07-19
+- [Evidence review · R2-14](../../data/reviews.csv) · A194 — Coldwater Indian Band · The Commission expressly weighed Coldwater’s preference and groundwater evidence alongside other support, risks and mitigation. Trans Mountain applied for the variance. The order removed condition 39, retained the other conditions and required compliance with commitments. Detailed route approval remained separate.
+
+## A180 · Certificate of Public Convenience and Necessity OC-065 and amending orders, C00061-1
+
+[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3797390>) · 2019-06-21
+
+The Board issued the new certificate and amended related orders for the expansion.
+
+**A180** · Issuance letter, certificate, amendments and pending route and condition processes (PDF p. 1)
+
+> a copy of Certificate OC-065, and Amending Orders AO-005-OC-2 and
+
+**Use in the analysis**
+
+- [Project outcome · TMX](../../data/outcomes.csv) · A180 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
+- [Request · R2-10](../../data/participants.csv) · A180 — Tsleil-Waututh Nation · Federal expansion approval · 2018-08-30
+- [Evidence review · R2-10](../../data/reviews.csv) · A180 — Tsleil-Waututh Nation · A-78-17 was expressly granted. Shipping assessment defects and deficient Crown consultation supported the shared quashing. The certificate lost legal effect. Reconsideration and consultation were required before a new approval, which followed in 2019.
 
 ## A184 · Coldwater First Nation v. Canada (Attorney General), 2020 FCA 34, [2020] 3 F.C.R. 3
 
@@ -338,6 +328,35 @@ The court examined the second round of consultation and dismissed the challenges
 - [Group action · A-f489a4384f96](../../data/actions.csv) · A184, A185, A186, A188, A340, A358 — Tsleil-Waututh Nation · Challenged renewed approval within leave limited to the adequacy of consultation.
 - [Evidence review · R2-13](../../data/reviews.csv) · A184, A185, A186, A187, A339, A340 — Coldwater Indian Band · The court confined review to renewed consultation, accepted the reasonableness of the response and dismissed the remaining challenges with costs. Supreme Court leave was refused July 2, 2020. The route variance followed separately.
 - [Project outcome · TMX](../../data/outcomes.csv) · A186 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
+
+## A196 · Reasons for Decision, Trans Mountain Pipeline ULC, Coldwater West Alternative Route, MH-032-2020
+
+[Canada Energy Regulator](<https://publications.gc.ca/collections/collection_2022/rec-cer/NE22-1-2021-2-eng.pdf>) · 2021-08
+
+The regulator explains how Coldwater’s preference and risks to drinking water affected its choice of route.
+
+**A196** · Opening decision summary, balance of burdens and benefits, groundwater and preference, see also section 4.6.1 (PDF p. 7)
+
+> The Commission also gave weight to Coldwater’s strong
+
+**A197** · Opening decision summary, comparative length, risk and two river crossings (PDF p. 7)
+
+> 2.85 km longer in length (18.31 km versus 15.46 km)
+
+**A342** · Opening decision, Commission comparison of public interest and route burdens (PDF p. 7)
+
+> of the West Alternative is in the public interest.
+
+**A350** · Consultation evidence, Coldwater response concerning representation and routes (PDF p. 16)
+
+> The NNTC does not speak
+
+**Use in the analysis**
+
+- [Group action · A-8a21da42d15a](../../data/actions.csv) · A196, A197, A342, A350 — Coldwater Indian Band · Supported the West Alternative subject to ongoing engagement, citing further feasibility evidence.
+- [Request · R2-14](../../data/participants.csv) · A196, A197, A342, A350 — Coldwater Indian Band · West Alternative · 2021-07-19
+- [Evidence review · R2-14](../../data/reviews.csv) · A196, A197, A342, A350 — Coldwater Indian Band · The Commission expressly weighed Coldwater’s preference and groundwater evidence alongside other support, risks and mitigation. Trans Mountain applied for the variance. The order removed condition 39, retained the other conditions and required compliance with commitments. Detailed route approval remained separate.
+- [Project outcome · TMX](../../data/outcomes.csv) · A197 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
 
 ## E002 · Consolidated Financial Statements for the year ended December 31, 2025
 
@@ -592,23 +611,6 @@ Trans Mountain reports that the Supreme Court declined to hear the appeals in Ju
 - [Group action · A-44df382800a7](../../data/actions.csv) · A192 — Squamish Nation · Challenged renewed approval within leave limited to the adequacy of consultation.
 - [Group action · A-f489a4384f96](../../data/actions.csv) · A192 — Tsleil-Waututh Nation · Challenged renewed approval within leave limited to the adequacy of consultation.
 - [Evidence review · R2-13](../../data/reviews.csv) · A192 — Coldwater Indian Band · The court confined review to renewed consultation, accepted the reasonableness of the response and dismissed the remaining challenges with costs. Supreme Court leave was refused July 2, 2020. The route variance followed separately.
-
-## A194 · Letter Decision, West Alternative Route Variance Application, MH-032-2020, C14136-1
-
-[Canada Energy Regulator](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4105505>) · 2021-07-19
-
-The regulator approved the western route change.
-
-**A194** · p. 1, filing date, scope, approval and separate detailed route process (PDF p. 1)
-
-> has decided to approve the West Alternative Route variance application.
-
-**Use in the analysis**
-
-- [Group action · A-8a21da42d15a](../../data/actions.csv) · A194 — Coldwater Indian Band · Supported the West Alternative subject to ongoing engagement, citing further feasibility evidence.
-- [Ruling · E-c0fc82d0689b](../../data/rulings-reviewed.csv) · A194 — The Commission communicated its approval of the West Alternative. AO-008-OC-065, considered July 9, varied the certificate, removed condition 39 and bound the company to its commitments. Coldwater supported this route while declining support for the project. The sponsor sought the variance.
-- [Request · R2-14](../../data/participants.csv) · A194 — Coldwater Indian Band · West Alternative · 2021-07-19
-- [Evidence review · R2-14](../../data/reviews.csv) · A194 — Coldwater Indian Band · The Commission expressly weighed Coldwater’s preference and groundwater evidence alongside other support, risks and mitigation. Trans Mountain applied for the variance. The order removed condition 39, retained the other conditions and required compliance with commitments. Detailed route approval remained separate.
 
 ## A198 · Motifs de décision, Trans Mountain Pipeline ULC, tracé de rechange ouest dans la vallée Coldwater, MH-032-2020
 

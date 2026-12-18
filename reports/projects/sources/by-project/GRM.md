@@ -10,12 +10,6 @@ Acting as the Alberta Energy Regulator, the panel denied the mine applications o
 
 The panel denied the mine applications and explained how evidence about water quality and trout informed its decision.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [up to 4.5 million tonnes of coal a year for steelmaking](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=9>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [accepted their argument](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=317>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [denied the mine applications](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=648>)
-
 **B009** · PDF p. 31, paras. 40–41, oral hearing and close
 
 > The public hearing began on October 27, 2020, using electronic means
@@ -174,13 +168,25 @@ The panel denied the mine applications and explained how evidence about water qu
 - [Group action · A-15d7f4711572](../../data/actions.csv) · B107 — Canadian Parks and Wilderness Society, Southern Alberta Chapter · Sought inclusion of the proposed Elan South mine in the cumulative assessment.
 - [Evidence review · R1-04](../../data/reviews.csv) · B107 — Canadian Parks and Wilderness Society, Southern Alberta Chapter · At paras. 198 and 204–207 the panel maintained that the future mine was outside the reasonably foreseeable projects. Treatment of current exploration activity is a narrower matter.
 
+## B041 · The Government of Canada Releases its Final Decision on the Grassy Mountain Coal Project
+
+[Impact Assessment Agency of Canada](<https://www.canada.ca/en/impact-assessment-agency/news/2021/08/the-government-of-canada-releases-its-final-decision-on-the-grassy-mountain-coal-project.html>) · 2021-08-06
+
+Ottawa concluded that the mine’s likely significant adverse environmental effects were unjustified.
+
+**B041** · News release, paragraph following Joint Review Panel report
+
+> The Government of Canada has determined those effects are not justified in the circumstances and therefore, the project cannot proceed.
+
+**Use in the analysis**
+
+- [Project outcome · GRM](../../data/outcomes.csv) · B041 — Denied mine applications. Later exploration approval did not authorize mining.
+
 ## B056 · Northback Holdings Corporation, Applications for Coal Exploration Program A10123772, Deep Drilling Permit 1948547, and Temporary Diversion Licence 00497386, 2025 ABAER 006
 
 [Alberta Energy Regulator](<https://static.aer.ca/prd/documents/decisions/2025/2025-ABAER-006.pdf>) · 2025-05-15
 
 The regulator approved exploration subject to conditions. Mining would require separate authority.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [2025 approval](<https://static.aer.ca/prd/documents/decisions/2025/2025-ABAER-006.pdf#page=5>)
 
 **B056** · PDF p. 5, paras. 1, 3–4 and 184, scope and conditional authorization
 
@@ -247,20 +253,6 @@ The regulator approved exploration subject to conditions. Mining would require s
 - [Group action · A-d3298a71bf59](../../data/actions.csv) · B056, B061, B062, B073, B074 — Stoney Nakoda First Nations · Supported exploration with evidence about unemployment.
 - [Evidence review · R1-09](../../data/reviews.csv) · B056 — Alberta Wilderness Association · The May 2025 regulator decision, para. 1, approved all three exploration applications with conditions. This answers the exploration request only. It did not authorize production.
 - [Project outcome · GRM](../../data/outcomes.csv) · B057 — Denied mine applications. Later exploration approval did not authorize mining.
-
-## B041 · The Government of Canada Releases its Final Decision on the Grassy Mountain Coal Project
-
-[Impact Assessment Agency of Canada](<https://www.canada.ca/en/impact-assessment-agency/news/2021/08/the-government-of-canada-releases-its-final-decision-on-the-grassy-mountain-coal-project.html>) · 2021-08-06
-
-Ottawa concluded that the mine’s likely significant adverse environmental effects were unjustified.
-
-**B041** · News release, paragraph following Joint Review Panel report
-
-> The Government of Canada has determined those effects are not justified in the circumstances and therefore, the project cannot proceed.
-
-**Use in the analysis**
-
-- [Project outcome · GRM](../../data/outcomes.csv) · B041 — Denied mine applications. Later exploration approval did not authorize mining.
 
 ## B046 · Court Files, recorded entries, T-1270-21
 

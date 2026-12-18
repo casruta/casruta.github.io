@@ -10,7 +10,7 @@ Cabinet could have reopened consultation. It directed rejection instead, citing 
 
 The application specifies design capacity for the proposed oil and condensate pipelines.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [two pipelines](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/619887#page=13>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [Northern Gateway, 2010, Section 1.1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/619887#page=13>)
 
 **A010** · Section 1.1, oil export and condensate import design (PDF p. 13)
 
@@ -30,7 +30,13 @@ The application specifies design capacity for the proposed oil and condensate pi
 
 The court found consultation inadequate, set aside federal approval and sent the matter back to Cabinet.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [overturned the approval](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2016 FCA 187, para. 69](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=99>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2016 FCA 187, paras. 325–332](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=185>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2016 FCA 187, paras. 343–344](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=189>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2016 FCA 187, para. 347](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=190>)
 
 **A025** · paras. 1–8, consolidation and administrative law (PDF p. 73)
 
@@ -106,38 +112,13 @@ The court found consultation inadequate, set aside federal approval and sent the
 - [Project outcome · NG](../../data/outcomes.csv) · A026, A029, A036, A039, A041 — Dismissed the application after the Court of Appeal removed approval and Cabinet chose rejection.
 - [Evidence review · R2-07](../../data/reviews.csv) · A026, A028, A038, A039, A091 — ForestEthics Advocacy Association, Living Oceans Society and Raincoast Conservation Foundation · The court dismissed A-56-14 because the panel report could not be challenged independently. The docket records refusal of Supreme Court leave on February 9, 2017. Relief on the Cabinet order was a separate proceeding.
 
-## A083 · Enbridge Northern Gateway Project, Project application dismissal and rescinding of certificates, A80935-1
-
-[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529>) · 2016-12-06
-
-The Board confirmed dismissal of the application and ended work on the project.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [dismissed the application](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529>)
-
-**A083** · pp. 1–2, dismissal, cessation of Board activities and superseding decision statement (PDF p. 1)
-
-> orders RO-OC-060 and RO-OC-061) and confirms that the Project application is dismissed.
-
-**A084** · p. 1, Regulatory matters, final paragraph, compliance and sunset clause extension (PDF p. 1)
-
-> The Board will not proceed with any further activities associated with the Project
-
-**Use in the analysis**
-
-- [Project outcome · NG](../../data/outcomes.csv) · A083, A084 — Dismissed the application after the Court of Appeal removed approval and Cabinet chose rejection.
-- [Group action · A-88e066916a42](../../data/actions.csv) · A083, A084 — Sierra Club BC · Urged rejection of the extension over rainforest and tanker risks.
-- [Group action · A-c0b07dc14f7d](../../data/actions.csv) · A084 — Aboriginal Equity Partners Stewards · Endorsed phased compliance on traditional land use investigations.
-- [Group action · A-0f375f8949d6](../../data/actions.csv) · A084 — Aboriginal Equity Partners Stewards · Applied to extend the construction commencement deadline through condition compliance.
-- [Group action · A-68abc34f4962](../../data/actions.csv) · A084 — Whitefish Lake First Nation #128 · Supported the requested extension to allow collaboration and protection of traditional lands.
-- [Group action · A-653321a603f5](../../data/actions.csv) · A084 — Montana First Nation · Supported the requested extension to allow collaboration and protection of traditional lands.
-
 ## A017 · P.C. 2016-1047, Order — Certificates of Public Convenience and Necessity OC-060 and OC-061 to Northern Gateway Pipelines Inc. in respect of the Northern Gateway Pipeline Project
 
 [Governor in Council](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>) · 2016-12-10
 
 Cabinet directed the Board to dismiss Northern Gateway’s application after the court set aside the earlier approval.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [directed rejection](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [P.C. 2016-1047](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>)
 
 **A017** · Canada Gazette, Part I, vol. 150, December 10, first recital and explanatory note, Background
 
@@ -156,6 +137,29 @@ Cabinet directed the Board to dismiss Northern Gateway’s application after the
 - [Project outcome · NG](../../data/outcomes.csv) · A017, A080, A081 — Dismissed the application after the Court of Appeal removed approval and Cabinet chose rejection.
 - [Request · R2-03](../../data/participants.csv) · A017 — Gitxaala Nation · Federal approval and certificates · 2016-06-23
 - [Evidence review · R2-03](../../data/reviews.csv) · A017 — Gitxaala Nation · The judgment granted A-437-14 on June 23, 2016. The majority found deficient Crown dialogue, quashed the direction and remitted the matter. Cabinet could dismiss or reconsider after consultation. Shared relief does not establish that this applicant was indispensable.
+
+## A083 · Enbridge Northern Gateway Project, Project application dismissal and rescinding of certificates, A80935-1
+
+[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529>) · 2016-12-06
+
+The Board confirmed dismissal of the application and ended work on the project.
+
+**A083** · pp. 1–2, dismissal, cessation of Board activities and superseding decision statement (PDF p. 1)
+
+> orders RO-OC-060 and RO-OC-061) and confirms that the Project application is dismissed.
+
+**A084** · p. 1, Regulatory matters, final paragraph, compliance and sunset clause extension (PDF p. 1)
+
+> The Board will not proceed with any further activities associated with the Project
+
+**Use in the analysis**
+
+- [Project outcome · NG](../../data/outcomes.csv) · A083, A084 — Dismissed the application after the Court of Appeal removed approval and Cabinet chose rejection.
+- [Group action · A-88e066916a42](../../data/actions.csv) · A083, A084 — Sierra Club BC · Urged rejection of the extension over rainforest and tanker risks.
+- [Group action · A-c0b07dc14f7d](../../data/actions.csv) · A084 — Aboriginal Equity Partners Stewards · Endorsed phased compliance on traditional land use investigations.
+- [Group action · A-0f375f8949d6](../../data/actions.csv) · A084 — Aboriginal Equity Partners Stewards · Applied to extend the construction commencement deadline through condition compliance.
+- [Group action · A-68abc34f4962](../../data/actions.csv) · A084 — Whitefish Lake First Nation #128 · Supported the requested extension to allow collaboration and protection of traditional lands.
+- [Group action · A-653321a603f5](../../data/actions.csv) · A084 — Montana First Nation · Supported the requested extension to allow collaboration and protection of traditional lands.
 
 ## G005 · Public Interest Benefit Evaluation of the Enbridge Northern Gateway Pipeline Project, Update and Reply Evidence, B83-4, A2V1R8, July 2012
 

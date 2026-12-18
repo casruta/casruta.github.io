@@ -8,7 +8,34 @@ function save(file, content) {
   writeFileSync(file, content);
 }
 
-function translatePage(page, labels, report) {
+// The English register disambiguates judgments in the same PDF by page.
+// Retain those exact links and use Parliament's French editions for the bill.
+function translateSources(payload, body) {
+  const data = JSON.parse(payload.textContent);
+  const byUrl = new Map();
+  for (const record of data.records) {
+    if (record.pid === "C39") {
+      if (record.parts[0][0].endsWith("-FR")) byUrl.set(record.url, record);
+    } else {
+      for (const [, url] of record.citations) byUrl.set(new URL(url).href, record);
+    }
+    record.citations = [];
+  }
+  let section;
+  for (const node of JSDOM.fragment(body).querySelectorAll("h2, .citation a")) {
+    if (node.tagName === "H2") {
+      section = node.id;
+      continue;
+    }
+    const record = byUrl.get(node.href);
+    if (!record || !section) throw Error("Unmatched French citation " + node.href);
+    record.citations.push([node.textContent, node.href, section]);
+  }
+  payload.textContent = JSON.stringify(data).replaceAll("<", "\\u003c");
+}
+
+function translatePage(page, labels, reports) {
+  const report = reports.get(site.url + page.url);
   const dom = new JSDOM(page.content);
   const doc = dom.window.document;
   doc.documentElement.lang = "fr";
@@ -34,6 +61,10 @@ function translatePage(page, labels, report) {
   doc.querySelector('.languages [lang="fr"]').setAttribute("aria-current", "page");
   for (const link of doc.querySelectorAll('a[href^="/"], link[type="application/atom+xml"]')) {
     if (link.hreflang !== "en" && !link.closest(".languages, .post-content")) link.href = "/fr" + link.getAttribute("href");
+  }
+  if (doc.querySelector('.research[data-view="sources"]')) {
+    const parent = new URL("../", site.url + page.url).href;
+    translateSources(doc.getElementById("research-payload"), reports.get(parent).body);
   }
   const article = doc.querySelector(".post-content");
   if (article) {
@@ -73,7 +104,7 @@ export function buildFrench({ results, dir }) {
   const out = join(dir.output, "fr");
   for (const page of pages) {
     save(join(out, relative(dir.output, page.outputPath)),
-      translatePage(page, labels, reports.get(site.url + page.url)));
+      translatePage(page, labels, reports));
   }
   const feed = results.find(p => p.url === "/feed.xml");
   if (feed) {

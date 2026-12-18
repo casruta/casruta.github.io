@@ -63,7 +63,7 @@ def check_cases():
     assert len(projects) == 27 and len(leads) == 17
     outcomes = indexed("outcomes", "project_id")
     assert outcomes.keys() == leads
-    article = (DATA.parent / "README.md").read_text(encoding="utf8")
+    article = (DATA.parent / "report.md").read_text(encoding="utf8")
     plain = re.sub(r"\[([^]]+)\]\([^)]+\)", r"\1", article)
     for key, r in outcomes.items():
         assert (r["project"], r["outcome"]) == (projects[key]["short_name"], projects[key]["case_status"])
@@ -147,10 +147,12 @@ def check_forecasts():
 
 def check_meaning(root, english):
     from check_semantics import verify
+    from narrative.article import editions
 
     translations = json.loads((root.parents[1] / "translations/projects.fr.json").read_text(encoding="utf8"))
     french = "\n".join(translations[line] if line else "" for line in english.split("\n"))
-    drafts = {"en": english, "fr": french}
+    drafts = editions()
+    assert drafts == {"en": english, "fr": french}
     outcomes = indexed("outcomes", "project_id")
     objections = {row["project_id"] for row in rows("actions")
                   if row["stance"] in {"opposition", "objection"}}
@@ -160,7 +162,13 @@ def check_meaning(root, english):
         ("en", r"(?:Canadian )?(?:development )?projects", "proposals"),
         ("fr", "projets", "propositions"),
     ]:
-        finding = next(line for line in drafts[lang].splitlines() if line.startswith("- "))
+        finding, = [line for line in drafts[lang].splitlines()
+                    if re.search(rf"\b17\s+{projects}\b", line) and "14 " in line]
+        counts = Counter(o["outcome"] for o in outcomes.values())
+        expected = [sum(r["stage"] == "refused at review" for r in outcomes.values()),
+                    sum(r["stage"] == "approval overturned" for r in outcomes.values()),
+                    counts["sponsor stopped"], counts["operating"], counts["facility closure"]]
+        assert [int(n) for n in re.findall(r"^\|[^|]+\| (\d+) \|", drafts[lang], re.M)] == expected, lang
         assert re.findall(rf"\b(\d+)\s+{projects}\b", finding) == [str(len(outcomes))], lang
         assert re.findall(rf"\b(\d+)\s+{proposals}\b", finding) == [str(stopped)], lang
     verify(drafts, root / "review/lexicon.json", root / "sources/passages.csv",
@@ -177,7 +185,7 @@ def check_publication():
     record = json.loads((root / "review.json").read_text(encoding="utf8"))
     for path, expected in record["reviewed_files"].items():
         assert hashlib.sha256((root / path).read_bytes()).hexdigest() == expected, path
-    validate((root / "README.md").read_text(encoding="utf8"), include_abstract=False)
+    validate((root / "report.md").read_text(encoding="utf8"), include_abstract=False)
     check_editorial(root, record)
 
 

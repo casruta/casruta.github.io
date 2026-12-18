@@ -10,7 +10,7 @@ Federal ministers cited Inuit organizations’ views when they refused Phase 2 o
 
 Mittimatalik hunters asked the board to recommend against proceeding at that time.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [asked the review board to recommend refusal](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337609&applicationid=124701#page=5>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Mittimatalik, 2022, Para. 10](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337609&applicationid=124701#page=5>)
 
 **B215** · PDF p. 5, Para. 10, consultation
 
@@ -21,17 +21,31 @@ Mittimatalik hunters asked the board to recommend against proceeding at that tim
 - [Project outcome · MR2](../../data/outcomes.csv) · B215 — Declined the northern expansion. The existing mine kept operating.
 - [Group action · A-0d5b97fa0e8a](../../data/actions.csv) · B215 — Mittimatalik Hunters and Trappers Organization · Sought a negative recommendation on mitigation and consultation grounds.
 
+## B219 · Final closing statement, NIRB document 337607
+
+[Hamlet of Pond Inlet](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337607&applicationid=124701>) · 2022-01-10
+
+The Hamlet of Pond Inlet supported Phase 2.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Hamlet of Pond Inlet, 2022, PDF p. 4](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337607&applicationid=124701#page=4>)
+
+**B219** · PDF p. 4, Closing paragraph, scanned letter
+
+> The Hamlet of Pond Inlet supports the Phase 2 Project.
+
+**Use in the analysis**
+
+- [Project outcome · MR2](../../data/outcomes.csv) · B219 — Declined the northern expansion. The existing mine kept operating.
+
 ## B145 · Reconsideration Report and Recommendations for Baffinland’s Phase 2 Development Proposal, 08MN053
 
 [Nunavut Impact Review Board](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701>) · 2022-05-13
 
 The review board weighed community evidence and recommended against proceeding with Phase 2.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [110 km railway to Milne Port and a second ore dock](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=50>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Nunavut Impact Review Board, 2022, p. 11](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=50>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [opposed the railway and its route](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=163>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [did so](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=291>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Nunavut Impact Review Board, 2022, p. 252](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=291>)
 
 **B145** · PDF p. 228, North Railway Design, printed p. 189
 
@@ -146,7 +160,7 @@ The review board weighed community evidence and recommended against proceeding w
 
 Ministers accepted the recommendation against Phase 2 and retained the existing project certificate terms.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [Federal ministers cited Inuit organizations’ views](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=342156&applicationid=124701>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Dan Vandal, 2022, p. 1](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=342156&applicationid=124701#page=1>)
 
 **B186** · PDF p. 1, Jurisdiction under the agreement and legislation
 
@@ -191,7 +205,7 @@ Ministers accepted the recommendation against Phase 2 and retained the existing 
 
 A site visit confirmed ongoing extraction and processing at the existing Mary River mine.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals) · [kept operating](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=363595&applicationid=125767#page=6>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Nunavut Impact Review Board, 2026, p. 5](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=363595&applicationid=125767#page=6>)
 
 **B621** · PDF p. 6, §2, existing activities
 
@@ -200,6 +214,44 @@ A site visit confirmed ongoing extraction and processing at the existing Mary Ri
 **Use in the analysis**
 
 - [Project outcome · MR2](../../data/outcomes.csv) · B621 — Declined the northern expansion. The existing mine kept operating.
+
+## B212 · Final Written Submission to the Nunavut Impact Review Board, Baffinland Iron Mines Corporation 08MN053 – Phase 2 Development Proposal
+
+[Qikiqtani Inuit Association](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337612&applicationid=124701>) · 2022-01-10
+
+The Qikiqtani Inuit Association asked the board to recommend against the expansion as proposed.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Qikiqtani Inuit Association, 2022, PDF p. 24](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337612&applicationid=124701#page=24>)
+
+**B212** · PDF p. 24, Summary, request for relief
+
+> QIA requests that NIRB recommend against approval of the current Phase 2 proposal
+
+**B213** · PDF p. 24, Summary, alternative
+
+> QIA requests that NIRB recommend that the Minister require an updated proposal
+
+**Use in the analysis**
+
+- [Group action · A-d7cd8d14bad3](../../data/actions.csv) · B212, B213 — Qikiqtani Inuit Association · Asked for a negative recommendation and an updated proposal. Was prepared to honour the agreement if approved.
+- [Request · R1-16](../../data/participants.csv) · B212, B213 — Qikiqtani Inuit Association · Review board report · 2022-05-13
+- [Evidence review · R1-16](../../data/reviews.csv) · B212, B213 — Qikiqtani Inuit Association · The Board treated QIA’s position as material to whether the Inuit Certainty Agreement could close monitoring and mitigation gaps, despite QIA’s willingness to honour it. The Board recommended against Phase 2 at that time. I found no equivalent binding order for the precise updated proposal QIA sought.
+
+## B237 · QIA Response to Baffinland’s 2022 Production Increase Proposal Application
+
+[Qikiqtani Inuit Association](<https://www.qia.ca/qia-response-to-baffinlands-2022-production-increase-proposal-application/>) · 2022-10-04
+
+The association supported a separate production increase after ministers added safeguards.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Qikiqtani Inuit Association, 2022](<https://www.qia.ca/qia-response-to-baffinlands-2022-production-increase-proposal-application/>)
+
+**B237** · Response to the minister’s decision on separate proposal
+
+> QIA supports the 2022 PIP Application proceeding, based on the Minister’s decision to add new commitments
+
+**Use in the analysis**
+
+- [Group action · A-7f4fceae5fcd](../../data/actions.csv) · B237 — Qikiqtani Inuit Association · Supported the separate 2022 production renewal on the strength of added commitments.
 
 ## B222 · Phase 2 Mary River Mine Expansion Project, letter in support to NIRB, 08MN053
 
@@ -215,20 +267,6 @@ The union endorsed the mine expansion in writing.
 
 - [Project outcome · MR2](../../data/outcomes.csv) · B222 — Declined the northern expansion. The existing mine kept operating.
 - [Group action · A-c36953fa526b](../../data/actions.csv) · B222 — International Union of Operating Engineers and Local 793 · Expressed full support, citing employment and community interests.
-
-## B219 · Final closing statement, NIRB document 337607
-
-[Hamlet of Pond Inlet](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337607&applicationid=124701>) · 2022-01-10
-
-The Hamlet of Pond Inlet supported Phase 2.
-
-**B219** · PDF p. 4, Closing paragraph, scanned letter
-
-> The Hamlet of Pond Inlet supports the Phase 2 Project.
-
-**Use in the analysis**
-
-- [Project outcome · MR2](../../data/outcomes.csv) · B219 — Declined the northern expansion. The existing mine kept operating.
 
 ## B216 · Final written submissions on Mary River Phase 2, NIRB document 326941
 
@@ -450,26 +488,6 @@ Hall Beach hunters urged the board to reject the expansion.
 
 - [Group action · A-9a7d064a29b8](../../data/actions.csv) · B218 — Hall Beach Hunters and Trappers Association of Sanirajak · Opposed Phase 2 in a closing statement.
 
-## B212 · Final Written Submission to the Nunavut Impact Review Board, Baffinland Iron Mines Corporation 08MN053 – Phase 2 Development Proposal
-
-[Qikiqtani Inuit Association](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337612&applicationid=124701>) · 2022-01-10
-
-The Qikiqtani Inuit Association asked the board to recommend against the expansion as proposed.
-
-**B212** · PDF p. 24, Summary, request for relief
-
-> QIA requests that NIRB recommend against approval of the current Phase 2 proposal
-
-**B213** · PDF p. 24, Summary, alternative
-
-> QIA requests that NIRB recommend that the Minister require an updated proposal
-
-**Use in the analysis**
-
-- [Group action · A-d7cd8d14bad3](../../data/actions.csv) · B212, B213 — Qikiqtani Inuit Association · Asked for a negative recommendation and an updated proposal. Was prepared to honour the agreement if approved.
-- [Request · R1-16](../../data/participants.csv) · B212, B213 — Qikiqtani Inuit Association · Review board report · 2022-05-13
-- [Evidence review · R1-16](../../data/reviews.csv) · B212, B213 — Qikiqtani Inuit Association · The Board treated QIA’s position as material to whether the Inuit Certainty Agreement could close monitoring and mitigation gaps, despite QIA’s willingness to honour it. The Board recommended against Phase 2 at that time. I found no equivalent binding order for the precise updated proposal QIA sought.
-
 ## B214 · Final Written Submission of Nunavut Tunngavik Incorporated on the Assessment of Baffinland’s Phase 2 Development Proposal
 
 [Nunavut Tunngavik Incorporated](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337613&applicationid=124701>) · 2022-01-10
@@ -570,20 +588,6 @@ Ministers added safeguards in response to concerns about a separate production i
 
 - [Group action · A-03cc9dda442c](../../data/actions.csv) · B195, B196, B197, B198, B505 — Qikiqtani Inuit Association · Sought further accommodation on the temporary production increase after negotiating commitments with Baffinland.
 - [Group action · A-7f4fceae5fcd](../../data/actions.csv) · B509 — Qikiqtani Inuit Association · Supported the separate 2022 production renewal on the strength of added commitments.
-
-## B237 · QIA Response to Baffinland’s 2022 Production Increase Proposal Application
-
-[Qikiqtani Inuit Association](<https://www.qia.ca/qia-response-to-baffinlands-2022-production-increase-proposal-application/>) · 2022-10-04
-
-The association supported a separate production increase after ministers added safeguards.
-
-**B237** · Response to the minister’s decision on separate proposal
-
-> QIA supports the 2022 PIP Application proceeding, based on the Minister’s decision to add new commitments
-
-**Use in the analysis**
-
-- [Group action · A-7f4fceae5fcd](../../data/actions.csv) · B237 — Qikiqtani Inuit Association · Supported the separate 2022 production renewal on the strength of added commitments.
 
 ## B193 · Statement by the Minister of Northern Affairs regarding the federal government’s decision on Baffinland’s Mary River Mine Phase 2 development project proposal
 

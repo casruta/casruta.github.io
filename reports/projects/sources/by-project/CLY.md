@@ -10,7 +10,7 @@ On 26 July 2017, the Court agreed and cancelled the survey authorization. It had
 
 The authorization covers about 16,173 km of two-dimensional seismic surveying.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [about 16,173 km of survey lines](<https://www.cer-rec.gc.ca/en/about/north-offshore/archive/tgs-nopec/environmental-assessment-report/geophysical-operations-authorization-goa-tgs-nopec-geophysical-company-asa-tgs-petroleum-geoservices-pgs-multi-klient-invest-as-mki-northeastern.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [National Energy Board, 2014](<https://www.cer-rec.gc.ca/en/about/north-offshore/archive/tgs-nopec/environmental-assessment-report/geophysical-operations-authorization-goa-tgs-nopec-geophysical-company-asa-tgs-petroleum-geoservices-pgs-multi-klient-invest-as-mki-northeastern.html>)
 
 **A245** · Opening letter, joint venture, operator, scope and identifier
 
@@ -26,7 +26,9 @@ The authorization covers about 16,173 km of two-dimensional seismic surveying.
 
 The Supreme Court explains why consultation fell short at Clyde River. The same volume contains the contrasting Line 9 judgment.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [cancelled the survey authorization](<https://publications.gc.ca/collections/collection_2018/csc-scc/JU1-1-2017-1-4.pdf#page=286>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [2017 SCC 40, p. 1069](<https://publications.gc.ca/collections/collection_2018/csc-scc/JU1-1-2017-1-4.pdf#page=286>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [2017 SCC 40, paras. 50–53](<https://publications.gc.ca/collections/collection_2018/csc-scc/JU1-1-2017-1-4.pdf#page=314>)
 
 **A201** · p. 1069, appeal 36692, parties and * amendment note (PDF p. 286)
 
@@ -65,8 +67,6 @@ The Supreme Court explains why consultation fell short at Clyde River. The same 
 [Supreme Court of Canada](<https://www.scc-csc.ca/cases-dossiers/search-recherche/36692/>) · 2025-05-13
 
 The docket tracks the appeal from permission to proceed to cancellation of the seismic survey authorization.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [appealed to the Supreme Court of Canada](<https://www.scc-csc.ca/cases-dossiers/search-recherche/36692/>)
 
 **A209** · Docket, March 10 and April 6–11, 2016, leave and notice of appeal
 

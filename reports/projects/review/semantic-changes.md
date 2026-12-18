@@ -1,6 +1,8 @@
 # Bill C-39 editorial review
 
-[Revised article](../README.md) · [French translation](../../../translations/projects.fr.json) · [Source lexicon](lexicon.json) · [Review record](semantic-review.json)
+For the current article, see the [narrative review](reading.md). The notes below describe the earlier full report.
+
+[Earlier report](../report.md) · [French translation](../../../translations/projects.fr.json) · [Source lexicon](lexicon.json) · [Review record](semantic-review.json)
 
 ## What changed
 

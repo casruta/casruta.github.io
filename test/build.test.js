@@ -105,102 +105,76 @@ describe("Blog build", () => {
       }
     });
 
-    it("checks the Canadian project stages, group actions, evidence and chart", async t => {
+    it("links each edition of the narrative to the project evidence and reconciles its outcomes", async t => {
       const doc = read("/posts/canadian-development-projects/index.html");
       assert.equal(doc.querySelector("time").dateTime, "2026-12-17");
       const body = doc.querySelector(".post-content").textContent;
       assert.doesNotMatch(body, /\b(?:[Ww]e|[Oo]ur|[Uu]s|ourselves)\b/);
-      assert.match(body, /I examined/);
+      assert.match(body, /\bI\b/);
       const french = read("/fr/posts/canadian-development-projects/index.html");
       assert.doesNotMatch(french.querySelector(".post-content").textContent, /\b(nous|notre|nos)\b/i);
       assert.equal(doc.querySelector("h1").textContent, readReport("projects").split("\n")[0].slice(2).trim());
       for (const edition of [doc, french]) {
-        assert.equal(edition.querySelector(".post-content h2").id, "key-findings");
-        assert.equal(edition.querySelector("h2#abstract"), null);
-        assert.ok(edition.querySelector("#introduction > span#abstract"));
-        const motivation = edition.querySelector("#introduction + p");
-        assert.match(motivation.textContent, edition === doc
-          ? /voters on both the left and the right/ : /à gauche comme à droite/);
-        assert.match(motivation.nextElementSibling.textContent, edition === doc
-          ? /Should the interests of the many outweigh the interests of the few\?/
-          : /Les intérêts du plus grand nombre devraient-ils l’emporter sur ceux de quelques-uns\s*\?/);
-        const findings = edition.querySelectorAll("#key-findings + ul > li");
-        assert.equal(findings.length, 3);
-        assert.match(findings[0].textContent, edition === doc
-          ? /17 Canadian development projects that drew objections.*developers stopped 14 proposals/
-          : /17 projets de développement.*objections.*promoteurs ont mis fin à 14 propositions/);
-        const intro = motivation.nextElementSibling.nextElementSibling.textContent;
-        assert.match(intro, edition === doc
-          ? /won approval.*started construction.*went into operation/
-          : /autorisation.*travaux.*entrées en service/);
-        if (edition === doc) assert.match(motivation.nextElementSibling.textContent, /That got me thinking/);
-        for (const name of ["Ostrander Point", "Clyde River", "Kincardine", "Ontario Power Generation"]) {
-          assert.ok(findings[1].textContent.includes(name), name);
-        }
-        assert.ok(findings[2].querySelector('a[href="#bill-c-39"]'));
+        const article = edition.querySelector(".post-content");
+        assert.equal(article.firstElementChild.id, "introduction");
+        assert.equal(article.querySelector("h2#abstract, h2#key-findings, h3, .approval-flow"), null);
+        const opening = article.querySelector("#introduction + p");
+        assert.equal(opening, article.querySelector(":scope > p:first-of-type:not(:has(img))"));
+        assert.match(opening.textContent, edition === doc ? /left.*right|right.*left/i : /gauche.*droite|droite.*gauche/i);
+        assert.match(article.textContent, edition === doc
+          ? /interests of the many/i : /intérêts du plus grand nombre/i);
         const base = (edition === doc ? "" : "/fr") + "/posts/canadian-development-projects/";
         assert.deepEqual([...edition.querySelectorAll(".research-nav a")].map(a => a.href),
           [base + "data/", base + "sources/"]);
-        assert.equal(edition.querySelector("#data-sources").previousElementSibling.className, "research-mobile");
-        const text = edition.querySelector(".post-content").textContent;
-        for (const term of ["Transition Initiative Kenora", "Raincoast Conservation Foundation",
-          "Grassy Mountain Group", "110 km", "670 km", "Kincardine", "Northern Pulp"]) {
-          assert.ok(text.replaceAll("\u00a0", " ").includes(term), term);
+        const mobile = article.querySelector("#what-happened-to-the-17-projects").previousElementSibling;
+        assert.equal(mobile.className, "research-mobile");
+        assert.deepEqual([...mobile.querySelectorAll("a")].map(a => a.href), ["data/", "sources/"]);
+        const datasets = [...article.querySelectorAll('a[href^="data/#"]')].map(a => a.getAttribute("href").split("#")[1]);
+        for (const key of ["outcomes", "mechanisms", "approvals", "organizations"]) {
+          assert.ok(datasets.includes(key), key);
         }
+        // Both page editions offer the same reviewed CSV for download.
+        for (const key of datasets) assert.ok(existsSync(join(SITE, "posts/canadian-development-projects/data", key + ".csv")), key);
+        for (const alias of ["abstract", "key-findings", "results", "support-and-opposition",
+          "responsibility-for-the-14-outcomes", "bill-c-39", "disclosures", "data-sources",
+          "northern-gateway", "trans-mountain", "grassy-mountain", "kincardine", "energy-east"]) {
+          assert.equal(article.querySelectorAll("h2 > #" + alias).length, 1, alias);
+        }
+        const text = article.textContent.replaceAll("\u00a0", " ");
         assert.doesNotMatch(text, /\$|net benefit|bénéfice net/i);
-        const flow = edition.querySelector("#introduction").previousElementSibling;
-        assert.ok(flow.matches("figure.approval-flow"));
-        assert.equal(flow.querySelectorAll("li").length, 5);
-        assert.match(flow.querySelector("figcaption").textContent, edition === doc ? /get approved/ : /approuvé/);
-        for (const link of flow.querySelectorAll("a")) {
-          assert.ok(edition.querySelector(link.hash + " > strong").textContent.includes(link.textContent));
-        }
-        assert.match(flow.textContent, /Northern Gateway/);
-        assert.match(flow.textContent, /Trans Mountain/);
-        const stages = edition.querySelector("#introduction ~ table");
+        assert.match(text, /\b14\b/);
+        const stages = article.querySelector("#what-happened-to-the-17-projects ~ table");
         const rows = [...stages.tBodies[0].rows];
-        assert.deepEqual(rows.map(row => parseInt(row.cells[0].textContent, 10)), [6, 3, 3, 1, 1]);
+        assert.equal(stages.tHead.rows[0].cells.length, 3);
+        assert.deepEqual(rows.map(row => Number(row.cells[1].textContent)), [6, 3, 5, 2, 1]);
         const names = [
           ["Ajax", "Morrison", "Grassy Mountain", "Kiggavik", "Mary River", "Énergie Saguenay"],
           ["Ostrander Point", "Clyde River", "Northern Gateway"],
-          ["Kincardine", edition === doc ? "Energy East" : "Énergie Est", "Frontier"],
-          ["Pacific NorthWest LNG"],
-          ["Keystone XL"],
+          ["Kincardine", edition === doc ? "Energy East" : "Énergie Est", "Frontier", "Pacific NorthWest LNG", "Keystone XL"],
+          ["Trans Mountain", "Coastal GasLink"],
+          ["Northern Pulp"],
         ];
         rows.forEach((row, index) => {
-          for (const name of names[index]) assert.ok(row.cells[1].textContent.includes(name), name);
+          for (const name of names[index]) assert.ok(row.cells[2].textContent.includes(name), name);
         });
-        const [appeals, refusals] = edition.querySelectorAll(".post-content h3");
-        assert.ok(edition.querySelector("#three-withdrawals-and-two-cancellations > #five-developer-withdrawals"));
-        assert.equal(edition.querySelector("#nine-proposals-stopped-by-public-authorities").parentElement, appeals);
-        assert.match(appeals.textContent, edition === doc ? /Environmental Review Tribunal/ : /Tribunal de l’environnement/);
-        assert.match(refusals.textContent, edition === doc ? /Alberta Energy Regulator/ : /régulateur albertain/);
-        for (const authority of edition === doc
-          ? ["British Columbia ministers", "Alberta Energy Regulator", "Federal ministers", "Quebec’s cabinet",
-            "Ontario’s Environmental Review Tribunal", "Supreme Court of Canada", "Federal Court of Appeal", "National Energy Board"]
-          : ["ministres de la Colombie-Britannique", "Alberta Energy Regulator", "ministres fédéraux", "Conseil des ministres du Québec",
-            "Tribunal de l’environnement de l’Ontario", "Cour suprême du Canada", "Cour d’appel fédérale", "Office national de l’énergie"]) {
-          assert.ok(stages.textContent.includes(authority), authority);
-        }
-        const attribution = edition.querySelector("#responsibility-for-the-14-outcomes + p");
-        const namesInContext = attribution.textContent.replaceAll("\u00a0", " ");
-        for (const actor of ["Prince Edward County Field Naturalists", "Clyde River",
-          "Nammautaq Hunters & Trappers Organization", "Jerry Natanine", "Ontario Power Generation",
+        const paragraphs = [...article.querySelectorAll("p")].map(p => p.textContent).join(" ").replaceAll("\u00a0", " ");
+        for (const name of ["Prince Edward County Field Naturalists", "Clyde River", "Nammautaq Hunters & Trappers Organization",
+          "Jerry Natanine", "Ontario Power Generation", "Dawson", "Northern Gateway", "Trans Mountain",
           ...(edition === doc
-            ? ["Environmental Review Tribunal", "Supreme Court of Canada", "Saugeen Ojibway Nation"]
-            : ["Tribunal de l’environnement de l’Ontario", "Cour suprême du Canada", "Nation ojibwée de Saugeen"])]) {
-          assert.ok(namesInContext.includes(actor), actor);
+            ? ["Environmental Review Tribunal", "Supreme Court", "Saugeen Ojibway Nation"]
+            : ["Tribunal de l’environnement", "Cour suprême", "Nation ojibwée de Saugeen"])]) {
+          assert.ok(paragraphs.includes(name), name);
         }
-        const summary = edition.querySelector("#responsibility-for-the-14-outcomes + p + table");
-        const hearing = [...summary.tBodies[0].rows].find(row =>
-          row.cells[0].textContent.trim() === (edition === doc ? "Energy East" : "Énergie Est"));
-        for (const party of ["Stratégies Énergétiques", "Association québécoise de lutte contre la pollution atmosphérique",
-          "Transition Initiative Kenora", "TransCanada PipeLines Limited",
-          edition === doc ? "Energy East Pipeline Ltd." : "Oléoduc Énergie Est Ltée"]) {
-          assert.ok(hearing.cells[1].textContent.replaceAll("\u00a0", " ").includes(party), party);
-        }
-        const listed = [...summary.tBodies[0].rows].map(row => row.cells[0].textContent.trim());
-        assert.deepEqual(listed.sort(), names.flat().sort());
+        const evidence = article.querySelector("details");
+        assert.equal(evidence.firstElementChild.tagName, "SUMMARY");
+        assert.ok(evidence.querySelector("a[href]"));
+        assert.equal(evidence.open, false);
+        assert.doesNotMatch(text, /<\/?(?:details|summary)>/);
+        const citations = [...article.querySelectorAll(".citation a")];
+        assert.ok(citations.length);
+        assert.ok(citations.some(a => /p\.\s*302/.test(a.textContent) && a.hash === "#page=326"));
+        assert.equal(article.querySelector(".citation a[href$='positions.csv']"), null);
+        assert.ok(article.querySelector("p:has(img.report-chart[alt]) + p"));
         for (const link of edition.querySelectorAll('.post-content a[href^="#"]')) {
           assert.ok(edition.getElementById(link.hash.slice(1)), link.hash);
         }
@@ -212,8 +186,8 @@ describe("Blog build", () => {
       assert.deepEqual(charts.map(img => img.src), [raw + "figures/positions.png"]);
       const files = [...doc.querySelectorAll(".post-content a")].map(a => a.href)
         .filter(url => url.startsWith(source)).map(url => url.slice(source.length));
-      for (const expected of ["brief.pdf", "guide.md", "methods.md", "data/actions.csv", "data/positions.csv", "data/outcomes.csv", "data/rulings-reviewed.csv"]) {
-        assert.ok(files.includes(expected), expected);
+      for (const path of ["data/positions.csv", "data/participants.csv", "methods.md", "report.md"]) {
+        assert.ok(files.includes(path), path);
       }
       for (const file of [...files, ...charts.map(img => img.src.slice(raw.length))]) {
         const [path, anchor] = file.split("#");
@@ -267,10 +241,25 @@ describe("Blog build", () => {
         const payload = doc => JSON.parse(doc.getElementById("research-payload").textContent);
         const { tables } = payload(data);
         const { records } = payload(sources);
+        const article = read(base + "index.html");
+        const linked = records.flatMap(r => r.citations);
+        for (const [, url, section] of linked) {
+          assert.ok(article.getElementById(section), "Broken article reference for " + url);
+        }
+        const references = [...article.querySelectorAll(".post-content .citation a")];
+        assert.deepEqual(references.map(a => a.href).sort(),
+          linked.map(([, url]) => new URL(url).href).sort());
+        article.defaultView.close();
         assert.equal(payload(data).records, undefined);
         assert.equal(records.length, 474);
         const refs = new Map(records.flatMap(r => r.parts.map(([code]) => [code, r])));
         assert.equal(refs.size, 943);
+        for (const kind of ["HISTORY", "TEXT"]) {
+          const cited = refs.get("C39-" + kind + (language ? "-FR" : "-EN"));
+          const other = refs.get("C39-" + kind + (language ? "-EN" : "-FR"));
+          assert.ok(cited.citations.length > 0);
+          assert.equal(other.citations.length, 0);
+        }
         assert.equal(refs.get("B300"), refs.get("B301"));
         assert.equal(refs.get("B300").title, "Yes Pípsell, No Ajax — Respecting the SSN’s Pípsell Decision");
         assert.ok(refs.get("B300").originalTitle.startsWith("#Me7ePipsellTa7aAjax"));
@@ -304,10 +293,29 @@ describe("Blog build", () => {
         assert.equal(en.querySelector("h1").textContent, report.title);
         assert.equal(fr.querySelector("h1").textContent, report.fr);
         const outline = doc => [...doc.querySelectorAll(".post-content h2")].map(h => h.textContent.trim());
-        assert.deepEqual(outline(en), [...(key === "projects" ? [] : ["Abstract"]), "Key findings", "Introduction", "Data sources",
-          "Statistical methods", "Results", "Disclosures"]);
-        assert.deepEqual(outline(fr), [...(key === "projects" ? [] : ["Résumé"]), "Faits saillants", "Introduction", "Sources de données",
-          "Méthodes statistiques", "Résultats", "Déclarations"]);
+        const translatedUrls = new Map();
+        if (key === "projects") {
+          const headings = [
+            "Introduction", "What happened to the 17 projects?", "Who supported or opposed these projects?",
+            "When did an objection stop a project?", "Why did two pipeline rulings end differently?",
+            "What would Bill C-39 change?", "Conclusion",
+          ];
+          const translations = JSON.parse(readFileSync(join(ROOT, "translations/projects.fr.json"), "utf8"));
+          assert.deepEqual(outline(en), headings);
+          assert.deepEqual(outline(fr), headings.map(h => translations["## " + h].slice(3)));
+          const library = read("/posts/" + report.slug + "/sources/index.html");
+          const { records } = JSON.parse(library.getElementById("research-payload").textContent);
+          const url = code => records.find(r => r.parts[0][0] === code).url;
+          for (const kind of ["HISTORY", "TEXT"]) {
+            translatedUrls.set(url("C39-" + kind + "-EN"), url("C39-" + kind + "-FR"));
+          }
+          library.defaultView.close();
+        } else {
+          assert.deepEqual(outline(en), ["Abstract", "Key findings", "Introduction", "Data sources",
+            "Statistical methods", "Results", "Disclosures"]);
+          assert.deepEqual(outline(fr), ["Résumé", "Faits saillants", "Introduction", "Sources de données",
+            "Méthodes statistiques", "Résultats", "Déclarations"]);
+        }
         assert.doesNotMatch(fr.querySelector(".post-content").textContent, /Certains passages récemment modifiés/);
         const source = en.querySelector("[data-report-hash]");
         assert.equal(source.dataset.reportRepo, report.repo);
@@ -319,7 +327,7 @@ describe("Blog build", () => {
         for (const [selector, attr] of [["a", "href"], ["img", "src"], ["h2, h3", "id"]]) {
           const values = doc => [...doc.querySelector(".post-content").querySelectorAll(selector)]
             .map(el => el.getAttribute(attr));
-          assert.deepEqual(values(fr), values(en));
+          assert.deepEqual(values(fr), values(en).map(value => translatedUrls.get(value) || value));
         }
         for (const doc of [en, fr]) {
           for (const a of doc.querySelectorAll('.post-content a[href^="#"]')) {

@@ -169,15 +169,23 @@ def legislation():
 def collect():
     records = [*cases(), *alberta(), *legislation()]
     article = list(external('README.md'))
+    # A single PDF can contain several decisions. Match each citation by
+    # passage identity, checking the URL separately against that document.
+    text = (ROOT.parent / 'narrative/en.md').read_text()
+    ids = [code for group in re.findall(r'\{\{([^}]+)\}\}', text) for code in group.split(',')]
+    by_id = {part[0]: r for r in records for part in r['parts']}
     for r in records:
-        r['citations'] = [[label, url, section] for label, url, section in article if linkkey(url) == linkkey(r['url'])
-                          and not (url.endswith('#page=286') and r['pid'] == 'CHP')]
+        r['citations'] = []
         assert r['uses'] and r['intro'] and r['url'].startswith('https://')
+    for code, (label, url, section) in zip(ids, article, strict=True):
+        record = by_id[code + '-EN' if code.startswith('C39-') else code]
+        assert linkkey(url) == linkkey(record['url']), (code, url)
+        record['citations'].append([label, url, section])
     urls = {linkkey(r['url']) for r in records}
-    for file in ['README.md', 'guide.md', 'methods.md']:
+    for file in ['README.md', 'report.md', 'guide.md', 'methods.md']:
         for _, url, _ in external(file):
             assert linkkey(url) in urls, url
-    assert len(article) == sum(len(r['citations']) for r in records) == 84
+    assert article and len(article) == sum(len(r['citations']) for r in records)
     assert len({p[0] for r in records for p in r['parts']}) == 803 + 134 + 2 + 4
     return sorted(records, key=lambda r: (not r['citations'], not any(u[0]=='Project outcome' for u in r['uses']), r['pid'], r['date']))
 

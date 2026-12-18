@@ -10,7 +10,7 @@ On 6 June 2016, Ontario’s Environmental Review Tribunal found the proposed roa
 
 The approval covers nine wind turbines with a combined capacity of 22.5 megawatts.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [nine turbines rated at 22.5 megawatts in total](<https://gileadpower.com/pdf/REA-Ostrander-Point.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ontario, 2012, p. 1](<https://gileadpower.com/pdf/REA-Ostrander-Point.pdf#page=1>)
 
 **C308** · Heading and opening scope, effective approval and nameplate (PDF p. 1)
 
@@ -20,29 +20,19 @@ The approval covers nine wind turbines with a combined capacity of 22.5 megawatt
 
 - [Project outcome · OST](../../data/outcomes.csv) · C308 — Revoked the wind farm approval after considering proposed safeguards for turtles.
 
-## C311 · Alliance to Protect Prince Edward County v. Director, Ministry of the Environment, 13-002 and 13-003
-
-[Environmental Review Tribunal](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201307/13002%20d1%20(1).pdf>) · 2013-07-03
-
-The tribunal describes the proposed site and 5.4 km of new access roads.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [5.4 km of new access roads](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201307/13002%20d1%20%281%29.pdf#page=4>)
-
-**C311** · ¶¶1–4, Crown land and project footprint (PDF p. 4)
-
-> 5.4 kilometres of on-site access roads (in addition to the existing roads)
-
-**Use in the analysis**
-
-- [Project outcome · OST](../../data/outcomes.csv) · C311 — Revoked the wind farm approval after considering proposed safeguards for turtles.
-
 ## C337 · Prince Edward County Field Naturalists v. Ontario (Environment and Climate Change), 13-003, remedy decision
 
 [Environmental Review Tribunal](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20(1).pdf>) · 2016-06-06
 
 The tribunal considered proposed safeguards and revoked approval for the wind farm.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals) · [revoked approval for all nine turbines](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=48>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ontario Environmental Review Tribunal, 2016, ¶72](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=26>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ostrander Point, 2016, ¶130](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=44>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ostrander Point, 2016, ¶20](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=9>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ostrander Point, 2016, ¶144](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=48>)
 
 **C337** · ¶9, participant status and scope of industry letter (PDF p. 4)
 
@@ -115,6 +105,8 @@ The tribunal considered proposed safeguards and revoked approval for the wind fa
 
 The appeal court restored the finding of serious and irreversible harm to Blanding’s turtles and returned the remedy to the tribunal.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [2015 ONCA 269, ¶101](<https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf#page=32>)
+
 **C330** · Appearance list, Nature Canada, South Shore Conservancy and Canadian Wind Energy Association, hearing date (PDF p. 1)
 
 > for the intervener Nature Canada
@@ -142,6 +134,20 @@ The appeal court restored the finding of serious and irreversible harm to Blandi
 **Use in the analysis**
 
 - [Evidence review · R1-29](../../data/reviews.csv) · C330, C332, C334, C335, C368, C372 — Prince Edward County Field Naturalists · At paras. 98 and 101–102 the appeal court restored the turtle harm finding, confirmed a failure to hear the parties on remedy, allowed Ostrander’s fresh evidence and remitted remedy for a hearing. The Field Naturalists obtained partial relief. Revocation was not restored by this judgment.
+
+## C311 · Alliance to Protect Prince Edward County v. Director, Ministry of the Environment, 13-002 and 13-003
+
+[Environmental Review Tribunal](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201307/13002%20d1%20(1).pdf>) · 2013-07-03
+
+The tribunal describes the proposed site and 5.4 km of new access roads.
+
+**C311** · ¶¶1–4, Crown land and project footprint (PDF p. 4)
+
+> 5.4 kilometres of on-site access roads (in addition to the existing roads)
+
+**Use in the analysis**
+
+- [Project outcome · OST](../../data/outcomes.csv) · C311 — Revoked the wind farm approval after considering proposed safeguards for turtles.
 
 ## C346 · Naturalists celebrate lapse of 30-day period to appeal decision to revoke REA for nine-turbine project
 

@@ -30,3 +30,7 @@ A separate reader checked both page titles against the English and French articl
 - Court records include earlier context, three U.S. rulings on Keystone XL and two Line 9 comparison rulings outside the 17 projects. These selections cannot establish a judge’s general views.
 - Legislative timing follows the House third-reading text used in the study. Royal assent and the order bringing the energy provisions into force are separate events.
 - The automated checks verify consistency and the presence of evidence. They cannot independently determine the meaning of legal reasons, resolve every disputed fact or replace a fresh review when sources change.
+
+## Narrative review on 18 December 2026
+
+The [article](../README.md) now accompanies the [full report](../report.md). The [independent reading](../review/reading.md) covers the chart, decisions, French edition and interpretation of the bill. The reviewer compared the 17 outcomes, recalculated the chart, checked the cited editions and examined the [additional passages](../narrative/extra.csv). The two 2022 filings concerning Mary River address different requests. The vote in Kincardine concerned a particular site. Both bilingual source libraries link back to the corresponding article sections.

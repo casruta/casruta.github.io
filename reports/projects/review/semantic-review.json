@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "237614d7e0bcf7525863dc049735c492646c2fdafe846976e721dd2d02ec30d5",
-    "fr": "30743919c857810df2e14268565e397b131c8ffa8f621ac03b2ecb21f1925137",
+    "en": "e6a2473eb06dca4028d757924b5ff26d39e498f8ad76b4981ac6c83a147086b7",
+    "fr": "c586d65705360ce0a6b268a3f06f94694d7a3c0a98490ba810a35ff9188f3851",
     "lexicon": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
     "passages": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb"
   },
   "reader": {
-    "name": "Independent AI reader (reader)",
+    "name": "firstreader (AI)",
     "decision": "pass",
-    "notes": "Of 17 projects that drew objections, 14 proposals ended. Two appeals and one community vote showed the clearest links between objections and those outcomes. Other objections changed how reviews ran, and faster federal reports may leave approval dates unchanged when consultation takes longer. The reader flagged a heading that counted five withdrawals. Both editions now distinguish three withdrawals and two cancellations."
+    "notes": "Read isolated chart and table, first sentences, both complete drafts and final changes. Confirmed the overlap within files, the 17 case limit, the reasons for three interventions and the distinction between a report deadline and a final decision."
   },
   "verifier": {
-    "name": "Independent AI source verifier (source_terms)",
+    "name": "evidencecheck (AI)",
     "decision": "pass",
-    "notes": "Checked 13 quoted excerpts, 17 project outcomes and the English and French revisions. D517 supports the withdrawal of an application. B064 distinguishes leaving a hearing. A245 identifies several partners, so the French table counts proposals rather than sponsors."
+    "notes": "Recomputed outcomes and all bar counts from 210 actions. Matched non-legislative citations to archived file hashes and reviewed parliamentary records, tribunal and court findings, named actors and timings in both languages. Verified the final B212 and B237 clarification."
   }
 }

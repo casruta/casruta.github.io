@@ -35,7 +35,11 @@ def inputs():
              *(ROOT / "sources").glob("*.py"), *HERE.glob("*.csv"), HERE / "review-report.md",
              ROOT / "README.md", ROOT / "methods.md", ROOT / "guide.md", ROOT / "check.py",
              ROOT / "review.json", ROOT / "sources/reader.template", REPO / "translations/projects.fr.json",
-             REPO / "src/js/project-approval.js", REPO / "src/js/research.js",
+             ROOT / "report.md", *(ROOT/"narrative").glob("*.md"),
+             *(ROOT/"narrative").glob("*.csv"), *(ROOT/"narrative").glob("*.json"),
+             ROOT / "narrative/article.py", REPO / "scripts/french.js", REPO / "src/js/report.js",
+             *(REPO/"docs/analysis/tools"/f"check_{name}.py" for name in
+               ("citations","coherence","structure","semantics","readability")), REPO / "src/js/research.js",
              REPO / "src/research.njk", *HERE.glob("*.py")]
     hashes = {str(p.relative_to(REPO)): digest(p) for p in sorted(files)}
     # Changes to unrelated French menus should not invalidate the research review.

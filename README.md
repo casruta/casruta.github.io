@@ -77,7 +77,7 @@ The English research README supplies the article and its section order. Follow t
 The five entries in `scripts/reports.js` set the public questions, URLs and source
 repositories. Only the top-level heading is replaced. Four reports come from
 external main-branch READMEs. The [Canadian development projects article](reports/projects/README.md)
-and its supporting files live here. For this entry, `directory` sets the folder
+and its supporting files live here. Edit the [narrative drafts and citations](reports/projects/narrative/README.md) and regenerate both editions. The [complete report](reports/projects/report.md) preserves the case accounts. For this entry, `directory` sets the folder
 for the local build, GitHub links, images and browser refresh. Keep the trailing
 slash. Check the published extracts with `python3 reports/projects/check.py`.
 

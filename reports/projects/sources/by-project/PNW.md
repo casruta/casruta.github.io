@@ -4,13 +4,48 @@
 
 Canada approved the terminal with conditions in September 2016. In July 2017, PETRONAS and its partners cancelled the project, citing prolonged low prices and changes in the industry.
 
+## D358 · PETRONAS and Partners Will Not Proceed with Pacific Northwest LNG Project
+
+[PETRONAS](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>) · 2017-07-26
+
+PETRONAS and its partners cited prolonged low prices and industry changes when declining to build.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
+
+**D358** · Kuala Lumpur dateline, July 26 and first three paragraphs, decision and reasons
+
+> the extremely challenging environment brought about by the prolonged depressed prices and shifts in the energy industry
+
+**D359** · Opening and fourth paragraph, specific site, continuing development options
+
+> PETRONAS and its partners have decided not to proceed with the Pacific NorthWest LNG project at Port Edward
+
+**Use in the analysis**
+
+- [Project outcome · PNW](../../data/outcomes.csv) · D358, D359 — Declined to proceed after approval. The partners cited weak prices and industry changes.
+- [Evidence review · R2-34](../../data/reviews.csv) · D358 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
+
+## D307 · Pacific Northwest LNG Project, Comments on Draft Environmental Impact Statement Guidelines
+
+[Gitanyow Hereditary Chiefs](<https://projects.eao.gov.bc.ca/api/public/document/5886904be036fb0105768a50/download>) · 2013-05-08
+
+Gitanyow Hereditary Chiefs requested wider assessment and consultation over salmon and fishing rights.
+
+**D307** · Pp. 1–2, Flora Bank, fishing rights, draft section 9.2 and requested change
+
+> broaden the scope of the Impact Assessment, and accordingly the First Nations that are to be consulted
+
+**Use in the analysis**
+
+- [Project outcome · PNW](../../data/outcomes.csv) · D307 — Declined to proceed after approval. The partners cited weak prices and industry changes.
+- [Request · R2-33](../../data/participants.csv) · D307 — Gitanyow Hereditary Chiefs · Consultation list · 2016-01
+- [Evidence review · R2-33](../../data/reviews.csv) · D307 — Gitanyow Hereditary Chiefs · The Chiefs identified risks to Kitwanga salmon and upriver fishing rights in May 2013 (D307 pp. 1–2). The Agency expressly attributed its January 2016 addition of four groups, naming the Chiefs, to those concerns (D332 printed p. 22 and PDF pp. 173, 176). Consultation began late. The funding invitation proves no payment, and reliance on this letter alone is unproved.
+
 ## D341 · B.C. First Nations Leaders Set Record Straight on Misleading Claims of Support for Petronas’ Pacific Northwest LNG – Call on Trudeau to reject project
 
 [Union of BC Indian Chiefs](<https://www.ubcic.bc.ca/petronas_skeenasalmon>) · 2016-04-19
 
 Gitwilgyoots hereditary chief Yahaan and other leaders called for rejection of the terminal.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [Gitwilgyoots hereditary chief Yahaan](<https://www.ubcic.bc.ca/petronas_skeenasalmon>)
 
 **D341** · Opening three paragraphs and quote attributed to Gitwilgyoots hereditary chief Yahaan
 
@@ -31,10 +66,6 @@ Gitwilgyoots hereditary chief Yahaan and other leaders called for rejection of t
 [Canadian Environmental Assessment Agency](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf>) · 2016-09
 
 The assessment records design changes and extension of consultation to communities upriver.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [a plant on Lelu Island in Port Edward, British Columbia](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=14>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [expanded consultation to communities upriver](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf#page=35>)
 
 **D312** · Section 2.2, printed p. 11, public comments, October 6 changes, camp and berths
 
@@ -87,59 +118,6 @@ The assessment records design changes and extension of consultation to communiti
 - [Evidence review · R2-34](../../data/reviews.csv) · D334, D345 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
 - [Group action · A-fdc2dd2b62e0](../../data/actions.csv) · D346 — Metlakatla First Nation and Gitxaała Nation · Asked that any development include monitoring with Indigenous participation.
 
-## D349 · Press Statement on Conditional Approval by the Government of Canada for the PNW LNG Project
-
-[PETRONAS](<https://www.petronas.com/media/media-releases/press-statement-conditional-approval-government-canada-pnw-lng-project>) · 2016-09-28
-
-PETRONAS said it would review the conditions before deciding whether to invest.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [approved the terminal with conditions](<https://www.petronas.com/media/media-releases/press-statement-conditional-approval-government-canada-pnw-lng-project>)
-
-**D349** · Response on September 28, 2016 to conditional approval
-
-> study the conditions imposed by the Canadian authorities and conduct a total review of the proposed project
-
-**Use in the analysis**
-
-- [Project outcome · PNW](../../data/outcomes.csv) · D349 — Declined to proceed after approval. The partners cited weak prices and industry changes.
-
-## D358 · PETRONAS and Partners Will Not Proceed with Pacific Northwest LNG Project
-
-[PETRONAS](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>) · 2017-07-26
-
-PETRONAS and its partners cited prolonged low prices and industry changes when declining to build.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#three-withdrawals-and-two-cancellations) · [PETRONAS and its partners cancelled the project](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
-
-**D358** · Kuala Lumpur dateline, July 26 and first three paragraphs, decision and reasons
-
-> the extremely challenging environment brought about by the prolonged depressed prices and shifts in the energy industry
-
-**D359** · Opening and fourth paragraph, specific site, continuing development options
-
-> PETRONAS and its partners have decided not to proceed with the Pacific NorthWest LNG project at Port Edward
-
-**Use in the analysis**
-
-- [Project outcome · PNW](../../data/outcomes.csv) · D358, D359 — Declined to proceed after approval. The partners cited weak prices and industry changes.
-- [Evidence review · R2-34](../../data/reviews.csv) · D358 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
-
-## D307 · Pacific Northwest LNG Project, Comments on Draft Environmental Impact Statement Guidelines
-
-[Gitanyow Hereditary Chiefs](<https://projects.eao.gov.bc.ca/api/public/document/5886904be036fb0105768a50/download>) · 2013-05-08
-
-Gitanyow Hereditary Chiefs requested wider assessment and consultation over salmon and fishing rights.
-
-**D307** · Pp. 1–2, Flora Bank, fishing rights, draft section 9.2 and requested change
-
-> broaden the scope of the Impact Assessment, and accordingly the First Nations that are to be consulted
-
-**Use in the analysis**
-
-- [Project outcome · PNW](../../data/outcomes.csv) · D307 — Declined to proceed after approval. The partners cited weak prices and industry changes.
-- [Request · R2-33](../../data/participants.csv) · D307 — Gitanyow Hereditary Chiefs · Consultation list · 2016-01
-- [Evidence review · R2-33](../../data/reviews.csv) · D307 — Gitanyow Hereditary Chiefs · The Chiefs identified risks to Kitwanga salmon and upriver fishing rights in May 2013 (D307 pp. 1–2). The Agency expressly attributed its January 2016 addition of four groups, naming the Chiefs, to those concerns (D332 printed p. 22 and PDF pp. 173, 176). Consultation began late. The funding invitation proves no payment, and reliance on this letter alone is unproved.
-
 ## D348 · British Columbia welcomes federal decision on PNW LNG
 
 [Government of British Columbia](<https://news.gov.bc.ca/releases/2016PREM0114-001829>) · 2016-09-27
@@ -157,6 +135,20 @@ B.C. welcomed the federal decision to approve the terminal subject to conditions
 - [Group action · A-8150155442bc](../../data/actions.csv) · D348 — Union of BC Indian Chiefs president and Office of the Wet’suwet’en Chief NaMoks · Opposed development and challenged claims of widespread consent.
 - [Group action · A-a2e8e3e01dae](../../data/actions.csv) · D348 — Gitwilgyoots hereditary chief Yahaan · Challenged the adequacy of consultation and called for federal rejection.
 - [Evidence review · R2-34](../../data/reviews.csv) · D348 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
+
+## D349 · Press Statement on Conditional Approval by the Government of Canada for the PNW LNG Project
+
+[PETRONAS](<https://www.petronas.com/media/media-releases/press-statement-conditional-approval-government-canada-pnw-lng-project>) · 2016-09-28
+
+PETRONAS said it would review the conditions before deciding whether to invest.
+
+**D349** · Response on September 28, 2016 to conditional approval
+
+> study the conditions imposed by the Canadian authorities and conduct a total review of the proposed project
+
+**Use in the analysis**
+
+- [Project outcome · PNW](../../data/outcomes.csv) · D349 — Declined to proceed after approval. The partners cited weak prices and industry changes.
 
 ## D331 · 80 voices strong: No LNG on Lelu Island, BC
 
