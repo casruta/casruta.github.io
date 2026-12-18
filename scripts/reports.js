@@ -57,3 +57,13 @@ export function readReport(key) {
 }
 
 export const digest = text => createHash("sha256").update(text).digest("hex");
+
+export function translateDraft(key, text, translations) {
+  return text.split(/\r?\n/).map((line, i) => {
+    if (Object.hasOwn(translations, line)) return translations[line];
+    if (/[a-z]/i.test(line) && !["<details>", "</details>"].includes(line)) {
+      throw Error(key + ": missing French translation on line " + (i + 1));
+    }
+    return line;
+  }).join("\n");
+}

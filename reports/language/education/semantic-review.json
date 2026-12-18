@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "en": "be2ab5bb2c919510056d39768cee61fbf43128253818f4e2789fc1df6826e654",
+    "fr": "cdcfbfc62d47f8cc715d65a8dcb38548f77b08f87cb434088295eaedc08f5a49",
+    "lexicon": "100a1bce4b50c53fc1a844283b6434ef6bea1fd0423a57ce2be83ede389ef15c",
+    "passages": "bea301b6b39f5f1230d100df07c778eb4c616d55499bdae486af07697119dad4"
+  },
+  "reader": {
+    "name": "Independent AI reader (four_reader)",
+    "decision": "pass",
+    "notes": "From 2018–19 to 2025–26, Alberta’s education spending per resident rose 4.7% in current dollars and fell 14.6% after inflation. The school comparisons measure expenses and allocations separately."
+  },
+  "verifier": {
+    "name": "Independent AI source verifier (cross_verifier)",
+    "decision": "pass",
+    "notes": "The fiscal records cover schools and post-secondary education. The 79 continuing school authorities reported expenses per pupil excluding amortization. Revised allocations use annual lists and preliminary 2025–26 enrolment. Budget 2026 compares a proposal for 2026–27 with a forecast for 2025–26."
+  }
+}

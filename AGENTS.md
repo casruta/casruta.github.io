@@ -10,7 +10,7 @@ The Alberta Weather post mirrors the upstream README. Keep its figure links, asp
 
 ## Review vocabulary and meaning
 
-For Bill C-39, read the [project lexicon](reports/projects/review/lexicon.json) before drafting. Compare source usage with `python -B docs/analysis/tools/build_lexicon.py reports/projects/review/lexicon.json reports/projects/sources/passages.csv`. Run `python -B docs/analysis/tools/check_semantics.py reports/projects/review/lexicon.json en reports/projects/README.md` and repeat with `fr` and the translated Markdown. Follow the [independent review](docs/analysis/SEMANTIC_REVIEW.md). Run `npm run verify:projects` for both editions. Recheck changed evidence and both readings before recording new hashes. For other articles, build a [lexicon](docs/analysis/LEXICON.md) from their own records.
+For Bill C-39, read the [project lexicon](reports/projects/review/lexicon.json) before drafting. Compare source usage with `python -B docs/analysis/tools/build_lexicon.py reports/projects/review/lexicon.json reports/projects/sources/passages.csv`. Run `python -B docs/analysis/tools/check_semantics.py reports/projects/review/lexicon.json en reports/projects/README.md` and repeat with `fr` and the translated Markdown. Follow the [independent review](docs/analysis/SEMANTIC_REVIEW.md). Run `npm run verify:projects` for both editions. Recheck changed evidence and both readings before recording new hashes. For the four mirrored articles, use their [reviewed vocabulary and sources](reports/language/README.md). Check the exact upstream README and French translation together. Build a [lexicon](docs/analysis/LEXICON.md) from the underlying records when adding a new report.
 
 ## Review AI assistance
 

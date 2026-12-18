@@ -1,0 +1,5 @@
+source_id,excerpt,source_url
+P1,"""Violent crime, total budget in current dollars"",13,8,8,4",https://github.com/casruta/AB-EPS-SPENDING/blob/90c46ec2f1767c60c69299137c601ba10085424f/output/tables/readme_2_budget_declines.csv#L2
+P2,"""Violent crime, inflation-adjusted budget per resident"",9,6,7,4",https://github.com/casruta/AB-EPS-SPENDING/blob/90c46ec2f1767c60c69299137c601ba10085424f/output/tables/readme_2_budget_declines.csv#L3
+P3,"""Real operating spending per resident, 2025 CAD"",2025 CAD per resident,524.6300946,491.5767244,-6.300319119",https://github.com/casruta/AB-EPS-SPENDING/blob/90c46ec2f1767c60c69299137c601ba10085424f/output/tables/readme_1_endpoints.csv#L5
+P4,"All incident rate fields are per 100,000 residents.",https://github.com/casruta/AB-EPS-SPENDING/blob/90c46ec2f1767c60c69299137c601ba10085424f/data/metadata/crime/data_dictionary.md#L22

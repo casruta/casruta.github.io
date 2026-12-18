@@ -321,10 +321,10 @@ describe("Blog build", () => {
             .map(el => el.getAttribute(attr));
           assert.deepEqual(values(fr), values(en));
         }
-        for (const a of en.querySelectorAll('.post-content a[href^="#"]')) {
-          assert.ok(en.getElementById(a.hash.slice(1)), a.hash);
-        }
         for (const doc of [en, fr]) {
+          for (const a of doc.querySelectorAll('.post-content a[href^="#"]')) {
+            assert.ok(doc.getElementById(a.hash.slice(1)), a.hash);
+          }
           const charts = doc.querySelectorAll(".post-content img");
           assert.ok(charts.length);
           const style = doc.createElement("style");

@@ -1,0 +1,5 @@
+source_id,excerpt,source_url
+C1,"2019,Canada,2021A000011124,Total,v44312461,Index,79.72,",https://github.com/casruta/CRIME-SEVERITY-INDEX/blob/0ae5e873a39c2be370d8d0b75dc71d5738b9488e/Analysis/data/statcan-csi-2019-2025.csv#L16
+C2,"2025,Canada,2021A000011124,Total,v44312461,Index,75.01,",https://github.com/casruta/CRIME-SEVERITY-INDEX/blob/0ae5e873a39c2be370d8d0b75dc71d5738b9488e/Analysis/data/statcan-csi-2019-2025.csv#L17
+C3,"2016,Canada,Perceived national crime rate change,Increased,45,percent,,,Previous five years,Self-administered online or paper,4200 survey respondents aged 18 and older",https://github.com/casruta/CRIME-SEVERITY-INDEX/blob/0ae5e873a39c2be370d8d0b75dc71d5738b9488e/docs/crime-perception-data.csv#L17
+C4,"2016,Canada,Perceived national crime rate change,Increased,58,percent,,,Previous five years,Self-administered online or paper,Survey respondents who had been a victim of violent crime",https://github.com/casruta/CRIME-SEVERITY-INDEX/blob/0ae5e873a39c2be370d8d0b75dc71d5738b9488e/docs/crime-perception-data.csv#L21

@@ -1,0 +1,70 @@
+{
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "terms": {
+    "index": {
+      "forms": [
+        "Total",
+        "Index"
+      ],
+      "evidence": {
+        "C1": "2019,Canada,2021A000011124,Total,v44312461,Index,79.72,",
+        "C2": "2025,Canada,2021A000011124,Total,v44312461,Index,75.01,"
+      },
+      "en": {
+        "meaning": "Name the index, geographic level and years. Canada is the national aggregate.",
+        "example": "Canada’s total Crime Severity Index fell from 79.72 in 2019 to 75.01 in 2025."
+      },
+      "fr": {
+        "meaning": "Nommer l’indice, les territoires comparés et les années. Le Canada constitue le total national.",
+        "example": "Au Canada, l’indice global est passé de 79,72 en 2019 à 75,01 en 2025."
+      }
+    },
+    "survey": {
+      "forms": [
+        "perceived national crime rate change",
+        "survey respondents"
+      ],
+      "evidence": {
+        "C3": "2016,Canada,Perceived national crime rate change,Increased,45,percent,,,Previous five years,Self-administered online or paper,4200 survey respondents aged 18 and older",
+        "C4": "2016,Canada,Perceived national crime rate change,Increased,58,percent,,,Previous five years,Self-administered online or paper,Survey respondents who had been a victim of violent crime"
+      },
+      "en": {
+        "meaning": "Compare subgroups at the same date. Name the question respondents answered.",
+        "example": "In 2016, 45% overall and 58% of respondents who reported violent victimization thought the national crime rate had risen."
+      },
+      "fr": {
+        "meaning": "Comparer les groupes à la même date et préciser la question posée.",
+        "example": "En 2016, 45 % des répondants et 58 % des victimes de crimes violents estimaient que le taux national avait augmenté."
+      }
+    }
+  },
+  "terminology": {
+    "scope": {
+      "term": "index",
+      "en": [
+        "14 geographies|measure different things",
+        "Which geographic units or measures are you comparing?"
+      ],
+      "fr": [
+        "14 régions géographiques|phénomènes différents",
+        "Quelles régions ou quelles mesures comparez-vous?"
+      ]
+    }
+  },
+  "reasoning": {
+    "group-vs-time": {
+      "term": "survey",
+      "en": [
+        "(?:that|the share) rose to 58\\s*% among",
+        "Is this a different subgroup of the same survey or a change over time?"
+      ],
+      "fr": [
+        "(?:proportion|part) (?:atteignait|est passée à) 58\\s*% chez",
+        "Comparez-vous deux groupes interrogés en même temps ou deux années?"
+      ]
+    }
+  }
+}

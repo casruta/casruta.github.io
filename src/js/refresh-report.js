@@ -13,9 +13,14 @@ export async function refreshReport() {
   const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
   const hash = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, "0")).join("");
   if (hash === reportHash) return;
+  // Only refresh from a README that passed the published bilingual review.
+  const manifest = await fetch("/report-hashes.json", {
+    cache: "no-cache", credentials: "omit", signal: AbortSignal.timeout(3500)
+  });
+  if (!manifest.ok || (await manifest.json())[reportKey] !== hash) return;
   await import("./markdown-it.min.js");
   const french = document.documentElement.lang === "fr";
-  const translations = french ? await (await fetch("/fr/" + reportKey + ".json")).json() : null;
+  const translations = french ? await (await fetch("/fr/" + reportKey + ".json", { cache: "no-cache" })).json() : null;
   const body = renderReport(window.markdownit, text, reportRepo, translations, reportDirectory);
   const content = document.querySelector(".post-content");
   content.innerHTML = body;

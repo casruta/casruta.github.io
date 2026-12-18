@@ -2,7 +2,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { readReport, reports } from "./reports.js";
+import { readReport, reports, translateDraft } from "./reports.js";
 
 const tool = "docs/analysis/tools/check_ai_writing.py";
 const env = ".ai-review";
@@ -36,13 +36,7 @@ const results = {};
 for (const key of keys) {
   const text = readReport(key);
   const translations = JSON.parse(readFileSync("translations/" + key + ".fr.json", "utf8"));
-  const french = text.split(/\r?\n/).map((line, i) => {
-    if (Object.hasOwn(translations, line)) return translations[line];
-    if (/[a-z]/i.test(line) && !["<details>", "</details>"].includes(line)) {
-      throw Error(key + ": missing French translation on line " + (i + 1));
-    }
-    return line;
-  }).join("\n");
+  const french = translateDraft(key, text, translations);
   results[key] = {};
   for (const [lang, input] of Object.entries({ en: text, fr: french })) {
     const flags = models ? ["--models", "--cache", cache] : [];

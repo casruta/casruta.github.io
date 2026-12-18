@@ -1,0 +1,81 @@
+{
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "terms": {
+    "allocation": {
+      "forms": [
+        "revised allocation",
+        "forecast"
+      ],
+      "evidence": {
+        "E1": "Revised allocation including in-year adjustments",
+        "E2": "of $722 million or 7.2 per cent from the 2025-26 forecast"
+      },
+      "en": {
+        "meaning": "Identify the funding decision, fiscal year and enrolment vintage. Check the baseline for a budget proposal.",
+        "example": "Budget 2026 compared the proposed amount with the 2025–26 forecast."
+      },
+      "fr": {
+        "meaning": "Nommer l’exercice et préciser la date des effectifs et des prévisions.",
+        "example": "Le budget de 2026 compare la somme proposée aux prévisions de 2025–26."
+      }
+    },
+    "expenses": {
+      "forms": [
+        "per matched pupil",
+        "basic and advanced education"
+      ],
+      "evidence": {
+        "E3": "Inflation-adjusted reported actual expenses excluding amortization per matched pupil, 79 continuing authorities",
+        "E4": "basic and advanced education expense row"
+      },
+      "en": {
+        "meaning": "Specify the institutions covered and whether the denominator counts residents or pupils.",
+        "example": "I compared expenses per pupil at the same 79 school authorities, excluding amortization."
+      },
+      "fr": {
+        "meaning": "Préciser les établissements et distinguer les habitants des élèves.",
+        "example": "J’ai comparé les dépenses par élève des 79 mêmes autorités scolaires, hors amortissement."
+      }
+    }
+  },
+  "terminology": {
+    "timing": {
+      "term": "allocation",
+      "en": [
+        "preliminary later enrolment|the prior-year forecast|the last row shows",
+        "Which year, allocation or forecast does this refer to?"
+      ],
+      "fr": [
+        "effectifs provisoires pour la seconde année|prévisions de l’exercice précédent|la dernière ligne porte",
+        "Quels effectifs, quelle année et quelles prévisions?"
+      ]
+    },
+    "coverage": {
+      "term": "expenses",
+      "en": [
+        "in both expense comparisons",
+        "Which two populations and periods did you compare?"
+      ],
+      "fr": [
+        "dans les deux comparaisons de dépenses",
+        "Quelles populations et quelles périodes avez-vous comparées?"
+      ]
+    }
+  },
+  "reasoning": {
+    "funding-inference": {
+      "term": "allocation",
+      "en": [
+        "allocations (?:rose|increased).{0,50}(?:so|therefore|proves?).{0,35}(?:spent more|spending rose)",
+        "Can the allocation records show what school authorities spent?"
+      ],
+      "fr": [
+        "allocations ont augmenté.{0,60}(?:donc|prouve).{0,40}(?:dépensé plus|dépenses ont augmenté)",
+        "Les allocations permettent-elles de connaître les dépenses réelles?"
+      ]
+    }
+  }
+}

@@ -85,6 +85,7 @@ For a reproducible local build set `REPORT_DIR` to a folder containing weather.m
 police.md, csi.md, education.md and projects.md. Individual paths such as
 `WEATHER_README` take precedence. Without overrides the build downloads the
 external reports and reads the local article directly. GitHub Actions checks
-all five hashes every 15 minutes. When a README changes it publishes the same
-snapshots it checked. The browser also checks the current article when it opens
-and retains the static copy if the refresh fails.
+all five hashes every 15 minutes. For each mirrored report, the build checks both editions against its
+[reviewed terminology and sources](reports/language/README.md). A changed
+draft requires a fresh review. Browser refreshes keep the published article
+until the incoming README matches the latest deployed report hash.

@@ -1,0 +1,6 @@
+source_id,excerpt,source_url
+W1,Annual means describe typical monthly extent.,https://github.com/casruta/AB-WEATHER-CHANGE/blob/23d266817bebd1bb1355f0a2745e96c13b2974fc/climate/drought/methods.md#L3
+W2,"2023,55.7717,26.4095,8.7136,1.7597,76.7573,5,9",https://github.com/casruta/AB-WEATHER-CHANGE/blob/23d266817bebd1bb1355f0a2745e96c13b2974fc/climate/drought/annual.csv#L22
+W3,A rainy day has at least 1 mm.,https://github.com/casruta/AB-WEATHER-CHANGE/blob/23d266817bebd1bb1355f0a2745e96c13b2974fc/climate/rain/README.md#L17
+W4,Uneven coverage prevents a provincial estimate from these stations alone.,https://github.com/casruta/AB-WEATHER-CHANGE/blob/23d266817bebd1bb1355f0a2745e96c13b2974fc/climate/rain/README.md#L3
+W5,"It also reports total precipitation in millimetres of water, including the water in snow.",https://github.com/casruta/AB-WEATHER-CHANGE/blob/23d266817bebd1bb1355f0a2745e96c13b2974fc/climate/grid/README.md#L3

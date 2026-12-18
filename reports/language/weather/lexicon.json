@@ -1,0 +1,82 @@
+{
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "terms": {
+    "drought": {
+      "forms": [
+        "monthly extent",
+        "annual means"
+      ],
+      "evidence": {
+        "W1": "Annual means describe typical monthly extent.",
+        "W2": "2023,55.7717,26.4095,8.7136,1.7597,76.7573,5,9"
+      },
+      "en": {
+        "meaning": "Use the mean of 12 monthly shares of provincial area for moderate or worse drought.",
+        "example": "In 2023 the monthly maps showed moderate or worse drought across 56% of Alberta on average."
+      },
+      "fr": {
+        "meaning": "Préciser le seuil de sécheresse et la moyenne des douze relevés mensuels.",
+        "example": "En 2023, la sécheresse modérée ou plus intense touchait en moyenne 56 % de la superficie albertaine."
+      }
+    },
+    "rain": {
+      "forms": [
+        "rainy day",
+        "provincial estimate"
+      ],
+      "evidence": {
+        "W3": "A rainy day has at least 1 mm.",
+        "W4": "Uneven coverage prevents a provincial estimate from these stations alone.",
+        "W5": "It also reports total precipitation in millimetres of water, including the water in snow."
+      },
+      "en": {
+        "meaning": "Name the rain threshold and the stations. Total precipitation also includes water from snow.",
+        "example": "I counted days with at least 1 mm of rain at five stations."
+      },
+      "fr": {
+        "meaning": "Préciser le seuil de pluie et les stations. Les précipitations comprennent aussi l’eau de la neige.",
+        "example": "J’ai compté les jours avec au moins 1 mm de pluie à cinq stations."
+      }
+    }
+  },
+  "terminology": {
+    "annual-mean": {
+      "term": "drought",
+      "en": [
+        "mapped drought coverage peaked",
+        "Which annual average, severity threshold and period did you compare?"
+      ],
+      "fr": [
+        "sécheresse cartographiée a atteint son étendue maximale",
+        "Quel seuil et quelle moyenne annuelle avez-vous comparés?"
+      ]
+    },
+    "threshold": {
+      "term": "rain",
+      "en": [
+        "days reaching \\d+ mm",
+        "How much rain fell and was this a minimum?"
+      ],
+      "fr": [
+        "jours atteignant \\d+ mm",
+        "Quel seuil de pluie avez-vous retenu?"
+      ]
+    }
+  },
+  "reasoning": {
+    "coverage": {
+      "term": "rain",
+      "en": [
+        "five stations.{0,55}(?:represent|prove|show).{0,40}(?:all of Alberta|province-wide|across Alberta)",
+        "Can five stations support a provincial rainfall estimate?"
+      ],
+      "fr": [
+        "cinq stations.{0,60}(?:représentent|montrent|prouvent).{0,45}(?:toute la province|ensemble de l’Alberta)",
+        "Ces cinq stations représentent-elles toute la province?"
+      ]
+    }
+  }
+}
