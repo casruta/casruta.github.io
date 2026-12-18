@@ -1,0 +1,163 @@
+{
+  "terms": {
+    "suspension": {
+      "forms": [
+        "suspending"
+      ],
+      "evidence": {
+        "A077": "As a result of the decisions quashing the Certificates, the Board is suspending indefinitely"
+      },
+      "en": {
+        "meaning": "A pause in one proceeding",
+        "example": "The board suspended its review of the extension request."
+      },
+      "fr": {
+        "meaning": "La suspension concerne une procédure précise.",
+        "example": "L’Office a suspendu son examen de la demande de prolongation."
+      }
+    },
+    "withdrawal": {
+      "forms": [
+        "delays"
+      ],
+      "evidence": {
+        "D268": "existing and likely future delays resulting from the regulatory process, the associated cost implications"
+      },
+      "en": {
+        "meaning": "The developers ended their applications.",
+        "example": "The companies cited delays and costs."
+      },
+      "fr": {
+        "meaning": "Les promoteurs ont retiré leurs demandes.",
+        "example": "Les promoteurs ont invoqué les coûts et les délais."
+      }
+    },
+    "ruling": {
+      "forms": [
+        "dismissed"
+      ],
+      "evidence": {
+        "D030": "The OW’s petition is dismissed."
+      },
+      "en": {
+        "meaning": "A judge rejected a petition.",
+        "example": "The judge dismissed the challenge to the extension."
+      },
+      "fr": {
+        "meaning": "Le tribunal a rejeté la requête.",
+        "example": "La Cour a rejeté la contestation de la prolongation."
+      }
+    },
+    "segment": {
+      "forms": [
+        "Section 8"
+      ],
+      "evidence": {
+        "D020": "the start of the Section 8 right-of-way was delayed by approximately two months"
+      },
+      "en": {
+        "meaning": "Only the stated portion of the work.",
+        "example": "A two-month delay affected the start of work on Section 8."
+      },
+      "fr": {
+        "meaning": "Le délai concerne le début des travaux sur un tronçon précis.",
+        "example": "Le début des travaux sur le tronçon 8 a pris environ deux mois de retard."
+      }
+    },
+    "request": {
+      "forms": [
+        "denies"
+      ],
+      "evidence": {
+        "D256": "Therefore, the Board denies GCT3’s request."
+      },
+      "en": {
+        "meaning": "An applicant may seek more time without obtaining it.",
+        "example": "The board declined to extend the comment period."
+      },
+      "fr": {
+        "meaning": "La décision peut rejeter une demande de délai.",
+        "example": "L’Office a refusé un délai supplémentaire."
+      }
+    },
+    "route": {
+      "forms": [
+        "longer"
+      ],
+      "evidence": {
+        "A197": "2.85 km longer in length (18.31 km versus 15.46 km)"
+      },
+      "en": {
+        "meaning": "The difference in length between alternative routes.",
+        "example": "The western route was 2.85 km longer."
+      },
+      "fr": {
+        "meaning": "La différence porte sur la longueur de deux tracés.",
+        "example": "Le tracé ouest mesurait 2,85 kilomètres de plus."
+      }
+    }
+  },
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "terminology": {
+    "decision": {
+      "term": "ruling",
+      "en": [
+        "court (?:cancelled|terminated|scrapped|killed) (?:the |Northern|Trans)",
+        "What did the judge actually set aside?"
+      ],
+      "fr": [
+        "cour a (?:annulé|rejeté) (?:le projet|la construction|Northern Gateway)",
+        "Que visait le jugement ?"
+      ]
+    },
+    "whole": {
+      "term": "segment",
+      "en": [
+        "delayed (?:Coastal GasLink|the pipeline|the project) by (?:about )?(?:two|2) months",
+        "Which work and which section?"
+      ],
+      "fr": [
+        "retardé (?:le projet|le gazoduc|Coastal GasLink) (?:d’environ|de) (?:2|deux) mois",
+        "Quel tronçon et quels travaux ?"
+      ]
+    }
+  },
+  "reasoning": {
+    "eas": {
+      "term": "withdrawal",
+      "en": [
+        "(?:Nipissing|Grand Council|Indigenous activists) (?:forced|caused|killed|ended)",
+        "Who decided to withdraw?"
+      ],
+      "fr": [
+        "(?:Nipissing|Grand Conseil|militants autochtones) (?:a|ont) (?:forcé|causé|mis fin)",
+        "Qui a pris la décision de retrait ?"
+      ]
+    },
+    "period": {
+      "term": "suspension",
+      "en": [
+        "(?:added|cost|delayed.{1,44}by) 292 days",
+        "Is there a verified counterfactual opening date?"
+      ],
+      "fr": [
+        "(?:retard de|retardé.{1,44}de|ajouté) 292 jours",
+        "Quels événements délimitent cet intervalle ?"
+      ]
+    },
+    "route": {
+      "term": "route",
+      "en": [
+        "Coldwater (?:therefore )?(?:backed|endorsed|supported) (?:Trans Mountain|the expansion)",
+        "Did the band endorse a location or the whole project?"
+      ],
+      "fr": [
+        "Coldwater a (?:donc )?(?:appuyé|soutenu) (?:le projet|Trans Mountain|l’agrandissement)",
+        "La bande a-t-elle appuyé le tracé ou le projet ?"
+      ]
+    }
+  }
+}

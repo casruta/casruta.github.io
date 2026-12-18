@@ -70,7 +70,23 @@ page identifies the article as available in English only.
 
 ## Report structure
 
-The English research README supplies the article and its section order. Follow the [report standard](docs/analysis/PLAIN_LANGUAGE.md#data-report-structure). Translate each changed line and check both outlines with `npm test`. Keep the public slug when a repository changes its name.
+Use the [current report template](docs/analysis/templates/research-report.md) for a standalone research post or a new mirror. The blog uses [DATA-HARNESS at 8b0e94d](https://github.com/casruta/DATA-HARNESS/tree/8b0e94dad3a9c9efe386fdcb39a08094d178c95a). Give the article a question title and use the headings below in order.
+
+| English | French |
+| --- | --- |
+| Introduction | Introduction |
+| Key Findings | Faits saillants |
+| Data | Données |
+| Results | Résultats |
+| Conclusion | Conclusion |
+
+Include three to five bullet points under Key Findings. Explain source selection and calculations under Data. Use at least one H3 topic in Results and keep all H3s there. Answer the opening question in the Conclusion.
+
+Mark a research post with `researchReport: true`. Every new mirror, bilingual post and AI-assisted article also gets this check automatically. Plain single-language notes still work with just a title. The build checks both rendered editions after translation, before GitHub Pages can publish. The four original mirrors and the Bill C-39 essay keep their earlier outlines only for their [reviewed source hashes](scripts/report-structure.js). Check the English and French editions together when updating those reports.
+
+For the [pipeline article](src/posts/indigenous-pipeline-challenges.md), edit the [French edition](translations/indigenous-pipeline-challenges.fr.md) alongside it. Keep corresponding links and shared section IDs. Compare the records in the [Bill C-39 archive](reports/projects/sources/passages.csv) with the [project lexicon](reports/language/pipelines/lexicon.json). After [independent review](docs/analysis/SEMANTIC_REVIEW.md), record the verified drafts and reviewers in [the review file](reports/language/pipelines/semantic-review.json). The build checks those fingerprints and never renews them.
+
+Run `npm test` and `npm run build`. When upgrading the harness, copy the documented adoption bundle into `docs/analysis/`, update the revision in this file and `AGENTS.md`, and run `python -B docs/analysis/tools/check_release.py` with Matplotlib and the [research requirements](docs/analysis/tools/research-requirements.txt) installed.
 
 ## Mirrored research
 

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "study_id": "",
+  "planned_on": "",
+  "question": "",
+  "motivation": "",
+  "audience": "",
+  "purpose": "",
+  "prior_knowledge": "",
+  "scope": {
+    "population": "",
+    "geography": "",
+    "period": "",
+    "unit": "",
+    "inclusion": "",
+    "exclusion": "",
+    "missing_data": ""
+  },
+  "method": "",
+  "robustness": "",
+  "independent_check": "",
+  "tests": [
+    {
+      "id": "",
+      "proposition": "",
+      "alternative": "",
+      "distinguishing_evidence": "",
+      "withhold_if": ""
+    }
+  ],
+  "amendments": []
+}

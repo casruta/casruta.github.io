@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "study_id": "",
+  "findings": [
+    {
+      "id": "",
+      "test_id": "",
+      "verdict": "",
+      "statement": "",
+      "inference": "",
+      "supporting": [],
+      "contrary": [],
+      "assessment": "",
+      "confidence": "",
+      "uncertainty": "",
+      "rating": "",
+      "basis": {
+        "quality": "",
+        "coverage": "",
+        "consistency": "",
+        "directness": "",
+        "robustness": "",
+        "causality": ""
+      }
+    }
+  ],
+  "key_findings": [],
+  "conclusion": []
+}

@@ -6,7 +6,9 @@ Use the [reverse outline](../COHERENCE.md#reverse-outline) for the editor’s re
 
 ## Data report review
 
-Check the [seven sections](../PLAIN_LANGUAGE.md#data-report-structure) in order. Record the original and final length for revisions. Ask a reader to find the input series, explain one calculation and locate its result. Check translated headings and links. Keep each source qualification with the number it describes.
+Check the [research question and five section headings](../PLAIN_LANGUAGE.md#data-report-structure) in order. Record the original and final length for revisions. Ask a reader to find the input series in Data, explain one calculation and locate its result. Check translated headings and links. Keep each qualification with the number it describes.
+
+Have the reader read the Introduction and Conclusion together. Ask what question or expectation opened the report, what the answer is and what remains uncertain. Record the reader’s answers. Have the verifier locate the supporting result and check that the population, place, period and comparison stayed the same. If the conclusion changes the question, adds evidence or claims more than the results support, revise and repeat this check.
 
 ## Heading review
 
@@ -46,7 +48,7 @@ Run `python -B docs/tools/check_readability.py --check-attribution README.md` on
 
 The attribution scan also asks “Who made the decision?” for common English and French findings that put the author before a decision, such as “I identified proposals that stopped.” Cover the rest of the paragraph and ask the reader who acted and what they did. For a total, verify the breakdown immediately after the opening. Keep methods, quotations and statements about missing evidence accurate. Review the meaning even when no pattern matches.
 
-Run the [AI writing review](ai-writing-review.md) separately. Verify what assistance the author received against notes or version history. Record only concrete editorial issues and how the reviewer resolved them. A detector cannot certify authorship.
+Run the [AI writing review](ai-writing-review.md) separately. Record only concrete editorial issues and how the reviewer resolved them. A detector cannot certify authorship.
 
 ## Review active voice
 

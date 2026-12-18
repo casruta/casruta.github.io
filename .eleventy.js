@@ -2,6 +2,7 @@ import { reports } from "./scripts/reports.js";
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { buildFrench } from "./scripts/french.js";
+import { checkReports, sectionAnchors } from "./scripts/report-structure.js";
 import site from "./src/_data/site.js";
 import markdownIt from "markdown-it";
 import markdownItFootnote from "markdown-it-footnote";
@@ -18,7 +19,12 @@ const slugifyTag = (tag) =>
 export default function (eleventyConfig) {
   eleventyConfig.dataFilterSelectors.add("french");
   eleventyConfig.dataFilterSelectors.add("noindex");
-  eleventyConfig.on("eleventy.after", buildFrench);
+  eleventyConfig.dataFilterSelectors.add("authorship");
+  eleventyConfig.dataFilterSelectors.add("researchReport");
+  eleventyConfig.on("eleventy.after", event => {
+    buildFrench(event);
+    checkReports(event);
+  });
   eleventyConfig.addWatchTarget("translations/");
   eleventyConfig.addWatchTarget("reports/");
   eleventyConfig.addPassthroughCopy({
@@ -85,6 +91,7 @@ export default function (eleventyConfig) {
 
   // Configure markdown-it with footnote support
   const md = markdownIt({ html: true, linkify: true, typographer: true })
+    .use(sectionAnchors)
     .use(markdownItFootnote);
   eleventyConfig.setLibrary("md", md);
 

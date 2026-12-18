@@ -1,4 +1,5 @@
 import { reports, readReport } from "../scripts/reports.js";
+import { isArchivedReport } from "../scripts/report-structure.js";
 import { refreshReport } from "../src/js/refresh-report.js";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert/strict";
@@ -13,6 +14,8 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 const SITE = join(ROOT, "_site");
 const pipelineSlug = "indigenous-pipeline-challenges";
+const reportSections = ["Introduction", "Key Findings", "Data", "Results", "Conclusion"];
+const frenchSections = ["Introduction", "Faits saillants", "Données", "Résultats", "Conclusion"];
 const postSlugs = [
   ...Object.values(reports).map(report => report.slug),
   ...readdirSync(join(ROOT, "src", "posts"))
@@ -76,21 +79,57 @@ describe("Blog build", () => {
   describe("English and French editions", () => {
     const read = file => new JSDOM(readFileSync(join(SITE, file), "utf8")).window.document;
 
-    it("publishes the pipeline essay with matching citations in both languages", () => {
+    it("publishes the five-section pipeline report with both sets of citations and bookmarks", () => {
       const path = "/posts/" + pipelineSlug + "/";
       const en = read(path + "index.html");
       const fr = read("/fr" + path + "index.html");
-      const citations = doc => [...doc.querySelectorAll(".post-content .citation a")].map(a => a.href);
+      const citations = doc => [...doc.querySelectorAll(".post-content .citation a")]
+        .map(a => a.href.replace("casruta.github.io/fr/posts/", "casruta.github.io/posts/"));
       assert.match(en.querySelector("h1").textContent, /Which Indigenous groups/);
       assert.match(fr.querySelector("h1").textContent, /Quels groupes autochtones/);
-      assert.equal(citations(en).length, 41);
+      assert.equal(new Set(citations(en)).size, 41);
       assert.deepEqual(citations(fr), citations(en));
+      for (const [doc, headings] of [[en, reportSections], [fr, frenchSections]]) {
+        const article = doc.querySelector(".post-content");
+        assert.deepEqual([...article.querySelectorAll("h2")].map(h => h.textContent), headings);
+        assert.equal(article.querySelectorAll("#key-findings + ul > li").length, 3);
+        assert.deepEqual([...article.querySelectorAll("h2,h3")].map(h => h.id), [
+          "introduction", "key-findings", "data", "results", "northern-gateway",
+          "trans-mountain", "delays", "coastal-gaslink", "energy-east", "conclusion",
+        ]);
+        assert.deepEqual([...article.querySelectorAll("h3")].map(h => h.id),
+          ["northern-gateway", "trans-mountain", "delays", "coastal-gaslink", "energy-east"]);
+      }
+      const body = en.querySelector(".post-content").cloneNode(true);
+      body.querySelectorAll("h2, h3, .citation, p:last-child em").forEach(el => el.remove());
+      const words = body.textContent.trim().split(/\s+/).length;
+      assert.ok(words >= 700 && words <= 800, words + " words of English prose");
       for (const prefix of ["", "/fr"]) {
         const link = 'a[href="' + prefix + path + '"]';
         assert.ok(read(prefix + "/ai-assisted/index.html").querySelector(link));
         assert.ok(read(prefix + "/archive/index.html").querySelector(link));
         const feed = readFileSync(join(SITE, prefix, "feed.xml"), "utf8");
         assert.ok(feed.includes("https://casruta.github.io" + prefix + path));
+      }
+    });
+
+    it("shows five top-level contents links with the case studies inside Results", async () => {
+      for (const prefix of ["", "/fr"]) {
+        const path = prefix + "/posts/" + pipelineSlug + "/";
+        const html = readFileSync(join(SITE, path, "index.html"), "utf8");
+        const { window } = new JSDOM(html, { url: "https://casruta.github.io" + path, runScripts: "outside-only" });
+        try {
+          window.matchMedia = () => ({ matches: false });
+          window.eval(readFileSync(join(SITE, "js/main.js"), "utf8"));
+          await new Promise(resolve => window.document.addEventListener("DOMContentLoaded", resolve));
+          const links = selector => [...window.document.querySelectorAll(selector)].map(a => a.hash);
+          assert.deepEqual(links(".toc > ol > li > a"),
+            ["#introduction", "#key-findings", "#data", "#results", "#conclusion"]);
+          assert.deepEqual(links('.toc a[href="#results"] + ol a'),
+            ["#northern-gateway", "#trans-mountain", "#delays", "#coastal-gaslink", "#energy-east"]);
+        } finally {
+          window.close();
+        }
       }
     });
 
@@ -390,7 +429,11 @@ If there is one takeaway to think about after reading the article its this: shou
         assert.equal(fr.querySelector("h1").textContent, report.fr);
         const outline = doc => [...doc.querySelectorAll(".post-content h2")].map(h => h.textContent.trim());
         const translatedUrls = new Map();
-        if (key === "projects") {
+        const archived = isArchivedReport(key, en.querySelector("[data-report-hash]").dataset.reportHash);
+        if (!archived) {
+          assert.deepEqual(outline(en), reportSections);
+          assert.deepEqual(outline(fr), frenchSections);
+        } else if (key === "projects") {
           const headings = [
             "Introduction", "What happened to the 17 projects?", "Who opposed the projects and why?",
             "How did opponents influence decisions?", "Why did Northern Gateway and Trans Mountain end differently?",
@@ -742,6 +785,19 @@ If there is one takeaway to think about after reading the article its this: shou
       if (existsSync(tempPost)) unlinkSync(tempPost);
       if (existsSync(tempImage)) unlinkSync(tempImage);
       build();
+    });
+
+    it("blocks a new AI-assisted research post with the former narrative outline at build time", () => {
+      writeFileSync(tempPost, [
+        "---", "title: What did the board decide?", "authorship: ai-assisted", "---",
+        "## Introduction", "A consultation took place.", "## What happened?",
+        "The board held hearings.", "## Conclusion", "The board approved the project.",
+      ].join("\n\n"));
+      try {
+        assert.throws(build, error => /__test_dropin.*Use these H2 headings in order/.test(String(error.stderr)));
+      } finally {
+        unlinkSync(tempPost);
+      }
     });
 
     it("a markdown file with only a title is picked up", () => {

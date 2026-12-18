@@ -48,6 +48,8 @@
     toc.appendChild(title);
 
     var list = document.createElement('ol');
+    var fiveSections = content.querySelectorAll('h2').length === 5;
+    var topics;
 
     headings.forEach(function (heading) {
       var li = document.createElement('li');
@@ -56,7 +58,17 @@
       // Strip the § anchor character from display text
       a.textContent = heading.textContent.replace(/\s*§\s*$/, '').trim();
       li.appendChild(a);
-      list.appendChild(li);
+      if (heading.tagName === 'H3' && fiveSections && list.lastElementChild) {
+        if (!topics) {
+          topics = document.createElement('ol');
+          topics.type = 'a';
+          list.lastElementChild.appendChild(topics);
+        }
+        topics.appendChild(li);
+      } else {
+        topics = null;
+        list.appendChild(li);
+      }
     });
 
     toc.appendChild(list);

@@ -179,7 +179,8 @@ def check_publication():
     root = DATA.parent
     sys.path.insert(0, str(root.parents[1] / "docs/analysis/tools"))
     from check_editorial import check_editorial
-    from check_structure import validate
+    # The separate historical report retains its reviewed six-section outline.
+    from verification.legacy_structure import validate
 
     check_meaning(root, (root / "README.md").read_text(encoding="utf8"))
     record = json.loads((root / "review.json").read_text(encoding="utf8"))

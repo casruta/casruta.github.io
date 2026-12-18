@@ -2,11 +2,21 @@
 
 A reusable workflow for data-heavy projects using official Government of Canada and Government of Alberta sources. Apply it to briefings, reports, tables, charts, and exploratory analysis. This guide is independent of the repository's topic, folder layout, and plotting library.
 
+Before starting an article, follow [question confirmation](RESEARCH_DESIGN.md#confirm-the-article-question). Wait for explicit confirmation of the question alone. Apply the user's answers directly without summarizing them or asking for approval of a brief.
+
 ## Publication checks
 
 Use the [claims adapter](templates/claims.md) for endpoint comparisons. Run the [robustness checks](ROBUSTNESS.md) and [critical review](CRITICAL_REVIEW.md) before publication and after revisions. Connect tools/check_release.py to the project build. Stop publication on mismatches, stale files or unresolved flags. Check independent calculations and prose separately.
 
 For changes over time, follow the [annual trend and sample review](ROBUSTNESS.md#review-annual-trends-and-changing-samples). Record source revisions and changes to previous conclusions before publishing an update.
+
+## Research design
+
+Start each investigation with the [research design guide](RESEARCH_DESIGN.md). In the project notes, define the main question and supporting questions, who or what counts, the primary comparison and the evidence that could change the answer. Record competing explanations and any prior knowledge of the results. Revisit the plan when reviewing each claim.
+
+The optional [research JSON templates](templates/research/README.md) connect each planned question to source files, competing explanations, sensitivity checks and independent review. Set the motivation and audience in each project. Preserve the plan before collecting evidence. Use the [writing guide](WRITING_GUIDE.md) and shared [editorial guidance](templates/research/writing.json) to prepare a brief. Older three-file studies can use `--draft` while migrating to the eight records required for release.
+
+Use [sentence-by-sentence composition](templates/research/COMPOSITION.md) by default for research articles. Read the accepted text and reader context before drafting each sentence. Introduce unfamiliar names with their role and relevance. Review each paragraph, section and manuscript, then obtain a fresh reading. For research JSON releases with a report or article, include the four composition records and the reviewed manuscript.
 
 ## Research tool selection
 
@@ -14,7 +24,7 @@ For every research task, follow [the tool-selection guide](TOOL_SELECTION.md). U
 
 ## 1. Define the question and verify the evidence
 
-Apply the [statistical reporting standard](STATISTICAL_REPORTING.md) before choosing a chart or headline.
+Use the [research plan](RESEARCH_DESIGN.md#define-the-question) to choose the comparison. Apply the [statistical reporting standard](STATISTICAL_REPORTING.md) before choosing a chart or headline.
 
 - Follow the [public records guide](PUBLIC_RECORDS.md) to register sources, check comparability and reproduce headline calculations. Run its offline checker for local snapshots.
 - Identify the decision or question, audience, and requested output. Ask only for missing details that would materially change the result.
@@ -45,6 +55,7 @@ A standalone [narrative article](NARRATIVE_STYLE.md) can draw on a full report a
 
 When publishing a full data report on GitHub, use the adopting repository's root `README.md` as the complete report. Follow the [data report standard](PLAIN_LANGUAGE.md#data-report-structure) and [report template](templates/research-report.md) for the exact order. The data report standard governs these publications, including website mirrors. Keep the original length when revising a report. Run the [structure checker](tools/check_structure.py) before release.
 
+- Use the research question as the H1 title. Follow it with **Introduction**, **Key Findings**, **Data**, **Results** and **Conclusion**. Explain sources and methods together in Data. Return to the opening question in the conclusion and explain how the results bear on the initial expectation. Add an unheaded disclosure note after the answer.
 - Follow the shared [report and table design guidance](DATA_VISUALIZATION_STYLE.md#reports-and-tables) for headings, captions, and tables. Use native Markdown for the report and apply the Velocity fonts and palette to chart exports.
 - Include every final visualization and results table in the README body where it supports a finding. Use a readable static view for an interactive figure and link to its interactive version.
 - Give each figure or table an informative title or caption and explain the pattern, comparison, or uncertainty it shows. Provide meaningful alt text for figures and link the exact plotted or tabulated data and its source. State units, coverage, comparison period, and any scale or baseline the reader needs to interpret the result.
@@ -59,13 +70,13 @@ When publishing a full data report on GitHub, use the adopting repository's root
 
 **Lead findings about decisions with the people or institutions that acted.** Ask “Who made the decision?” An opening such as “I found three refusals” names the researcher and hides the decision makers. Reserve first person for the author’s work and the limits of the evidence. Check the opening on its own in every edition.
 
-**Verify the disclosure against the work the author and assistants actually did.** Follow the [AI writing review](templates/ai-writing-review.md) in each language. Review stray replies, citation markers, repeated openings, transitions, sentence rhythm and unsupported generalizations in context. Compare personal style only with confirmed independent writing in the same language. Treat optional model output only as a prompt for another reading. Preserve the author’s own phrasing and quotations.
+Follow the [AI writing review](templates/ai-writing-review.md) in each language. Review stray replies, citation markers, repeated openings, transitions, sentence rhythm and unsupported generalizations in context. Compare personal style only with confirmed independent writing in the same language. Treat optional model output only as a prompt for another reading. Preserve the author’s own phrasing and quotations.
 
 **When a draft credits “a group” with an outcome, stop and ask “A group of who, or a group of what?”** Answer from the primary record in the passage itself. Identify the participants, what they did and who made the decision. [Review attribution](templates/comprehension-review.md#review-attribution) before approving the draft.
 
 Apply the [plain-language standard](PLAIN_LANGUAGE.md) throughout the report. Write complete sentences in explanatory prose, bullets and captions. Name what changed and what the reader should compare it with. When shortening a passage, keep the context needed to interpret the finding. Test comprehension before publication and after substantive edits.
 
-Use [compact headings](PLAIN_LANGUAGE.md#compact-headings) for reports and mirrored articles. Give each section a short subject label in sentence case. Keep the main research question in the title and the finding in the opening sentence.
+Use [compact headings](PLAIN_LANGUAGE.md#compact-headings) for reports and mirrored articles. Preserve the fixed report headings. Give each Results topic a short subject label in sentence case and lead with the finding.
 
 **Put the point first in each report paragraph.** Answer a section’s question in the first sentence. Each subsequent paragraph must open with its own finding, reason, method or limit. Keep essential qualifications in that sentence. Follow the [first-sentence review](PLAIN_LANGUAGE.md#read-only-the-first-sentences) before release. Block publication if the openings alone misrepresent the findings or leave the reader guessing. Record the [review evidence](templates/comprehension-review.md#review-the-first-sentences) for each revised report.
 
@@ -276,10 +287,10 @@ SOFTWARE.
 
 ## 4. Review and hand off
 
-- For a GitHub report, check the rendered README against the final figure inventory and research questions. Verify that every final visualization appears in the report and that its interpretation, data, source, and limitation links work. Check the rendered figures against the [visualization style guide](DATA_VISUALIZATION_STYLE.md#export-and-publication).
+- For a GitHub report, [read the introduction and conclusion together](templates/comprehension-review.md#data-report-review). Check the rendered README against the final figure inventory and research questions. Verify that every final visualization appears in the report and that its interpretation, data, source, and limitation links work. Check the rendered figures against the [visualization style guide](DATA_VISUALIZATION_STYLE.md#export-and-publication).
 - Fix only authorized, evidence-backed issues. Rerun the failing check after each fix, with at most two corrective attempts. Stop if evidence is missing or conflicting, or the fix would require an unapproved change to inputs or methodology or a weaker test.
 - Report what changed, what passed, and what remains unverified. Have a human reviewer confirm changed source values or methods against the original publication. Passing tests are not proof that the correct source or methodology was selected.
 
 ## Adopt this guide in another repository
 
-Copy this guide together with `DATA_VISUALIZATION_STYLE.md`, `styles/velocity.mplstyle`, `TOOL_SELECTION.md`, `tools/registry.yml`, `PUBLIC_RECORDS.md`, `tools/sources.csv`, `tools/check_sources.py`, and `benchmarks/README.md`, preserving their relative paths. Link the guide and tool-selection workflow from the destination repository’s root `AGENTS.md`. Keep these details local instead of changing the guide: the source snapshot and evidence paths, approved scopes and definitions, build and test commands, preferred rendering tools, output locations, and review requirements. Reuse the destination repository's existing checks before adding new ones.
+Use the adoption command in the harness repository’s README to copy the harness, research design guide, templates and tools together. Link the harness, [research design](RESEARCH_DESIGN.md) and [tool selection](TOOL_SELECTION.md) from the destination repository’s root `AGENTS.md`. Document the local source paths, approved scope, build commands, outputs and review requirements there. Reuse the destination repository's existing checks before adding new ones.

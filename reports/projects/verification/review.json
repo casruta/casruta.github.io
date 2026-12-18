@@ -28,9 +28,9 @@
     "docs/analysis/tools/check_coherence.py": "a9713dd3a99919731104617b395d11b5f3634baf9af97fbdfdf339a89e90713f",
     "docs/analysis/tools/check_readability.py": "c345293bbca140a03e04150983d9dd4dbe203c42a581ace4c60b9f96bf70bfc0",
     "docs/analysis/tools/check_semantics.py": "5a679d318ec162f85edfe82a5eea997a76daa35b540a8ca35ea954a895a66517",
-    "docs/analysis/tools/check_structure.py": "4c22af4cef4d99facba0fa4d81f71f5e09d15ef8948c1aa4a42ea215f44535aa",
+    "docs/analysis/tools/check_structure.py": "e1ca96e9d51e34781c8faf444615c571062c41ddd302534fd61289073b772295",
     "reports/projects/README.md": "cd0fc857d0f2a047c1725b2d7f810f50d32655c83358da6e021177c59bdb4f21",
-    "reports/projects/check.py": "c4bc21d19f7d8f56415c412d7c2f7733ec2c4c86b88fbc14825d168825800e41",
+    "reports/projects/check.py": "a6e0a5d5d07c88b80a4949fca623f0feeace165c07f0d00b1666f6ff6a7f17d8",
     "reports/projects/data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "reports/projects/data/clean/approvals.csv": "52cfbe494df419eb2dbd56cf32424ab69991a75687cb201d1df9e91c95bf1c68",
     "reports/projects/data/clean/judgments.csv": "63e34a897c24d523e7a39c42d6352be9a1a1abed23b88165bd50df839af80660",
@@ -79,6 +79,7 @@
     "reports/projects/verification/claims.csv": "dc1662cca5bc69449c5c14a47427d33f2eaa029defd6680d2e47fb7bffaee573",
     "reports/projects/verification/derive.py": "6c17b24d78749ca332d446fbbc51c08c87ba4713d5cd5c4abb22c93435a780c0",
     "reports/projects/verification/discrepancies.csv": "d6480689f3152bf549a3bce378cc2ac5a7f04ab84df75adbcb716d9d5c75d3d3",
+    "reports/projects/verification/legacy_structure.py": "4c22af4cef4d99facba0fa4d81f71f5e09d15ef8948c1aa4a42ea215f44535aa",
     "reports/projects/verification/receipts.csv": "78862cba7880dfb4b4edd42f6acf1939e471a5dea9b31b35adca9a88d5f8eb11",
     "reports/projects/verification/review-report.md": "3f3d9aa13f80a1541b57f39058b8489b601dfb3be000ebfbd556b4aed3cf2895",
     "reports/projects/verification/validation.py": "ebdcc226304157a5f0a11dc3824eeee5c78a0f373fa60ba1f9ddb2ea5bd1f74e",
@@ -106,5 +107,6 @@
     "figures": "graphics (AI)",
     "rendering": "Local Chromium at 375 and 1280 pixels",
     "notes": "See review/reading.md and verification/review-report.md for the readings, corrections, source checks and limits."
-  }
+  },
+  "structure_review": "18 December 2026. The independent archive verifier checked the new report validator and the historical report against its byte-identical original validator. The English and French articles, source records and analysis are unchanged."
 }

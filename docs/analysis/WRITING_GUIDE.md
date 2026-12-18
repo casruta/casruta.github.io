@@ -1,0 +1,42 @@
+# Write from the research question
+
+The shared aim is to understand the available evidence and answer the question as well as that evidence allows. Each project supplies its own reason for asking. A useful answer can be a description of what a dataset contains, a revised understanding of a pattern or an explanation of why the evidence leaves the question open.
+
+For articles, follow [question confirmation](RESEARCH_DESIGN.md#confirm-the-article-question) first. Use the original answers when deciding what to explain and which evidence to lead with. If parents want to know whether spending kept up with enrolment and prices, compare total spending with inflation-adjusted spending per student and explain why the trends can differ. Report the result even when it contradicts the user's expectation. Keep the writing brief internal and omit any recap of the user's answers.
+
+## Compose one sentence at a time
+
+Use [sentence-by-sentence composition](templates/research/COMPOSITION.md) by default for research articles. Read the accepted text and reader context before drafting each sentence. Introduce unfamiliar names with their role and relevance. Review each paragraph, section and manuscript, then obtain a fresh reading. For research JSON releases with a report or article, include the four composition records and the reviewed manuscript.
+
+## Prepare the brief
+
+Use [writing.json](templates/research/writing.json) unchanged across repositories. It contains instructions for the writer. Keep the question, motivation, audience, purpose and scope together in the project's [research design](RESEARCH_DESIGN.md). Select the language and format for the current publication. No reader, subject, stance, locale or desired result is built into the writing guidance.
+
+Run the [research checker](templates/research/README.md#prepare-a-writing-brief) to combine the shared instructions with the current study. A plan can guide an opening question. Wait for the findings before writing the answer. Use `--draft` for work in progress. In the reviewed brief, read the challenges, alternative results and reasons for withholding claims before choosing the lead. Rebuild the brief and repeat affected checks when the design or evidence changes.
+
+## Decide what the reader needs
+
+1. In one sentence, describe what the reader wants to understand. Identify a term, comparison or assumption that could lead them astray. Treat guesses about their background as guesses.
+2. Try opening with the question and with a concrete detail. Choose the opening that best explains why this question matters to this audience. Explain unfamiliar terms when readers first need them.
+3. For a [full report](templates/research-report.md), keep the research question as the title and use Introduction, Key Findings, Data, Results and Conclusion in that order. For a [narrative](NARRATIVE_STYLE.md), let each example raise the next question. In a signed opinion piece, confirm the author's position and distinguish judgments from reported facts. Never invent personal experience or a change of mind.
+4. Make the strongest competing reading intelligible. Show what would distinguish it from the proposed answer. For exploratory work, examine whether missing observations, changing definitions or uneven coverage could explain a pattern.
+
+## Join the ideas
+
+Before each important turn, ask what the previous paragraph leaves unresolved. Carry forward one familiar detail. Name the relationship to the new information. When explaining a change over time, identify the baseline. When making a comparison, preserve the unit. When suggesting cause, trace the mechanism and check the design. A connector cannot supply missing evidence.
+
+Choose verbs that describe what the records support. Repeat a precise term when switching synonyms would change its meaning. Use the [source lexicon](LEXICON.md) for distinctions particular to the subject. Keep qualifications next to the claims they affect.
+
+Read the draft aloud. Combine related fragments and pause after a complex explanation. Split a sentence if readers have to work out who took the next action. Use parallel phrasing for comparisons when it makes the difference easier to hear. Avoid sentence-length quotas.
+
+## Check the answer
+
+Read the opening and the conclusion together. Both should address the same question within the same scope. Preserve a qualified finding's uncertainty. If all candidate answers were withheld, explain the gap and what evidence would resolve it.
+
+Use the [reverse outline](COHERENCE.md#reverse-outline) and [meaning review](SEMANTIC_REVIEW.md) on the actual text. Ask a reader to retell the question, answer and limitation, then point to the first sentence they had to reread. Ask a verifier to check the inferences against the evidence. A valid brief verifies the structure of the inputs. Readers judge whether the writing works.
+
+## Editorial references
+
+- [Reuters Standards and Values](https://reutersagency.com/about/standards-values/) covers accuracy, fair sourcing, attribution and the distinction between reporting and opinion.
+- The [Canada.ca Content Style Guide](https://design.canada.ca/style-guide/) covers audience, tone, vocabulary and reading aloud. The public [ISO 24495-1 abstract](https://www.iso.org/standard/78907.html) describes the scope of plain-language guidance.
+- The [Harvard Writing Center](https://writingcenter.fas.harvard.edu/transitions) illustrates how familiar information helps connect sentences. [The OpEd Project](https://www.theopedproject.org/resources) discusses credibility, objections and endings.
