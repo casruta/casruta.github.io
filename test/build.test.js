@@ -3,7 +3,7 @@ import { refreshReport } from "../src/js/refresh-report.js";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync, execSync } from "node:child_process";
-import { readFileSync, writeFileSync, unlinkSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync, unlinkSync, existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -12,6 +12,7 @@ import { JSDOM } from "jsdom";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 const SITE = join(ROOT, "_site");
+const postCount = readdirSync(join(ROOT, "src/posts")).filter(name => /\.(md|njk)$/.test(name)).length;
 
 function build() {
   execSync("npx @11ty/eleventy --quiet", { cwd: ROOT, stdio: "pipe" });
@@ -407,6 +408,28 @@ If there is one takeaway to think about after reading the article its this: shou
     }
   });
 
+  it("publishes the separate pipeline study with matching evidence in both languages", () => {
+    const links = [];
+    for (const [prefix, headings] of [
+      ["", ["Introduction", "Key Findings", "Data", "Results", "Conclusion"]],
+      ["/fr", ["Introduction", "Faits saillants", "Données", "Résultats", "Conclusion"]],
+    ]) {
+      const url = prefix + "/posts/canadian-pipeline-delays/";
+      const doc = new JSDOM(readFileSync(join(SITE, url, "index.html"), "utf8")).window.document;
+      const body = doc.querySelector(".post-content");
+      assert.deepEqual([...body.querySelectorAll("h2")].map(el => el.textContent), headings);
+      assert.deepEqual([...body.querySelectorAll("tbody")].map(el => el.rows.length), [5, 7, 2]);
+      assert.match(doc.querySelector("h1").textContent, prefix ? /cinq projets/ : /five Canadian/);
+      assert.match(doc.querySelector(".post-subtitle").textContent, prefix ? /quatre projets/ : /four projects/);
+      assert.equal(doc.querySelector("link[rel=canonical]").href, "https://casruta.github.io" + url);
+      assert.equal(doc.querySelector(".post-meta a").getAttribute("href"), prefix + "/ai-assisted/");
+      links.push([...body.querySelectorAll("a")].map(a => a.href));
+      doc.defaultView.close();
+    }
+    assert.ok(links[0].length > 0);
+    assert.deepEqual(links[0], links[1]);
+  });
+
   describe("Home page", () => {
     it("renders the masthead, skip link, and current navigation state", () => {
       const html = readFileSync(join(SITE, "index.html"), "utf-8");
@@ -428,7 +451,7 @@ If there is one takeaway to think about after reading the article its this: shou
       assert.deepEqual(links.map((link) => link.textContent), [
         "Goodreads", "RateYourMusic", "RSS",
       ]);
-      assert.equal(document.querySelectorAll(".post-list a").length, Object.keys(reports).length);
+      assert.equal(document.querySelectorAll(".post-list a").length, postCount);
       assert.equal(document.querySelector(".post-filter").hidden, true);
     });
 
@@ -516,7 +539,7 @@ If there is one takeaway to think about after reading the article its this: shou
 
     it("restores all posts when cleared", () => {
       type("");
-      assert.equal(visibleTitles().length, Object.keys(reports).length);
+      assert.equal(visibleTitles().length, postCount);
       const empty = window.document.querySelector(".post-filter-empty");
       assert.equal(empty.hidden, true, "empty message should be hidden");
     });
