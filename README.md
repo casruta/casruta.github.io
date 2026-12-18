@@ -89,3 +89,34 @@ all five hashes every 15 minutes. For each mirrored report, the build checks bot
 [reviewed terminology and sources](reports/language/README.md). A changed
 draft requires a fresh review. Browser refreshes keep the published article
 until the incoming README matches the latest deployed report hash.
+
+## Private style review
+
+Run the [bilingual writing checks](docs/analysis/templates/ai-writing-review.md) from the blog root. Report names are `projects`, `weather`, `police`, `education` and `csi`. For a review branch with unpublished upstream edits, use the [matching report snapshots](reports/language/README.md#reviewing-a-revision).
+
+    npm run review:ai -- projects
+    npm run --silent review:ai -- projects weather police education csi --json
+    npm run review:ai -- police --language=fr
+
+The report lists the starting line of each flagged paragraph. Use the numbers to find the same passage in either language. The frequencies and prompts are editorial aids. A repeated term may protect the meaning of a comparison. Preserve quotations, primary evidence and accurate AI disclosures.
+
+### Compare with personal writing
+
+Use at least three original, independently written samples per language. Each needs 200 words, eight sentences and three paragraphs of eligible prose. Keep all private files under `.ai-review/` and out of Git. The five AI-assisted articles are ineligible as references.
+
+    npm run profile:style -- --language en --confirm-independent --output .ai-review/profiles/en.json .ai-review/samples/en/*.md
+    npm run profile:style -- --language fr --confirm-independent --output .ai-review/profiles/fr.json .ai-review/samples/fr/*.md
+
+Build only the profiles for which you have confirmed samples. The review automatically reads the matching profile when present. Without one, it reports `no_profile` and runs the general checks. Review the recorded ranges with the [comparison guide](docs/analysis/templates/ai-writing-review.md#personal-writing-profile).
+
+### Compare with Pangram
+
+Use one article and one language at a time. This optional workflow stays on your computer.
+
+    npm run review:ai -- projects --language=en --export-prose
+
+The command writes the eligible article text to `.ai-review/pangram/projects.en.txt`. Inspect it before deciding whether to use an external service. The script never uploads the text. If you obtain a completed [Pangram 4 task response](https://docs.pangram.com/api-reference/ai-detection) for that text, save the private JSON response as `.ai-review/pangram/projects.en.json`.
+
+    npm run review:ai -- projects --language=en --pangram-result
+
+The importer checks the text and offsets and displays the relevant paragraph lines. If the prose changed, archive the old export and result together before exporting again. Both files can contain the full draft. Never publish them.

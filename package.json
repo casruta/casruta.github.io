@@ -5,6 +5,7 @@
   "description": "A minimal Eleventy blog",
   "scripts": {
     "start": "eleventy --serve",
+    "profile:style": "python3 -B docs/analysis/tools/build_style_profile.py",
     "review:ai": "node scripts/review-ai.js",
     "setup:ai": "node scripts/review-ai.js --prepare",
     "verify:projects": "python3 -B reports/projects/verification/validation.py",

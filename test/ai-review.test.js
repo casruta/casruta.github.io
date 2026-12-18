@@ -14,9 +14,47 @@ test("reviews both drafts locally without enabling a classifier or printing arti
     assert.notEqual(en.sha256, fr.sha256);
     for (const result of [en, fr]) {
       assert.ok(result.paragraphs > 0);
+      assert.ok(result.style.sentences > 0);
+      assert.ok(result.style.metrics.words_per_sentence > 0);
+      assert.equal(result.pangram.status, "not_requested");
       assert.equal(result.detector.status, "not_requested");
       for (const flag of result.flags) console.log(key, result.language, flag);
     }
   }
   assert.doesNotMatch(output, /Ostrander Point/);
+});
+
+test("Pangram exports and imports are local and scoped to one language", async () => {
+  const { mkdtempSync, mkdirSync, readFileSync, writeFileSync, symlinkSync, rmSync } = await import("node:fs");
+  const { join, resolve } = await import("node:path");
+  const { tmpdir } = await import("node:os");
+  const cwd = mkdtempSync(join(tmpdir(), "style-review-"));
+  try {
+    // Exercise the CLI in an isolated project without using the editor's private files.
+    symlinkSync(resolve("docs"), join(cwd, "docs"), "dir");
+    mkdirSync(join(cwd, "translations"));
+    writeFileSync(join(cwd, "translations/weather.fr.json"), JSON.stringify({ "Sample prose.": "Texte privé." }));
+    const draft = join(cwd, "weather.md");
+    writeFileSync(draft, "Sample prose.");
+    const scan = (...opts) => JSON.parse(execFileSync(process.execPath, [
+      resolve("scripts/review-ai.js"), "weather", "--language=fr", "--json", ...opts,
+    ], { cwd, env: { ...process.env, WEATHER_README: draft }, encoding: "utf8" }));
+    const output = scan("--export-prose");
+    assert.deepEqual(Object.keys(output.weather), ["fr"]);
+    assert.equal(output.weather.fr.profile.status, "no_profile");
+    const base = join(cwd, ".ai-review/pangram/weather.fr");
+    const text = readFileSync(base + ".txt", "utf8");
+    assert.equal(text, "Texte privé.");
+    writeFileSync(base + ".json", JSON.stringify({
+      stage: "STAGE_SUCCESS", version: "4.1", text,
+      windows: [{ text, label: "AI-Assisted", confidence: "Low", start_index: 0, end_index: text.length }],
+    }));
+    const result = scan("--pangram-result");
+    assert.equal(result.weather.fr.pangram.status, "imported");
+    assert.equal(result.weather.fr.detector.status, "not_requested");
+    assert.doesNotMatch(JSON.stringify(result), /Texte privé/);
+    assert.equal(scan().weather.fr.pangram.status, "not_requested");
+  } finally {
+    rmSync(cwd, { force: true, recursive: true });
+  }
 });

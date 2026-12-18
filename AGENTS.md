@@ -2,7 +2,7 @@
 
 ## Data analysis and charts
 
-For analysis tasks, use the [data analysis harness](docs/analysis/data-analysis-harness.md) and [Velocity chart guide](docs/analysis/DATA_VISUALIZATION_STYLE.md#aligned-bar-values) from [the reviewed revision](https://github.com/casruta/DATA-HARNESS/tree/0d77a022b13f0c8a50429a21bc06d785c8f961bc). Keep clean chart inputs separate from source data. Use Python for charts and align values under categories or in a right-hand column. Check the full image and a 375 px preview. Run `python -B docs/analysis/tools/check_release.py` with Matplotlib installed when changing the analysis tools.
+For analysis tasks, use the [data analysis harness](docs/analysis/data-analysis-harness.md) and [Velocity chart guide](docs/analysis/DATA_VISUALIZATION_STYLE.md#aligned-bar-values) from [the reviewed revision](https://github.com/casruta/DATA-HARNESS/tree/1e5e7c1f7816c9c43b566d01253c90703f62eb2b). Keep clean chart inputs separate from source data. Use Python for charts and align values under categories or in a right-hand column. Check the full image and a 375 px preview. Run `python -B docs/analysis/tools/check_release.py` with Matplotlib installed when changing the analysis tools.
 
 Write in the [active voice](docs/analysis/PLAIN_LANGUAGE.md#active-voice) whenever possible in both languages. Ask “Who did what?” For a finding about a decision, read the opening alone and ask “Who made the decision?” Lead with those responsible and keep “I” for methods and limits. Keep the level of certainty the source supports. Run `python -B docs/analysis/tools/check_readability.py --check-attribution --check-active-voice reports/projects/README.md` on the Canadian projects draft. For other articles, substitute the draft path. When a passage says “a group”, ask “A group of who, or a group of what?” Check the names, actions and decision maker against the primary source in each edition before sign-off.
 
@@ -17,6 +17,8 @@ For Bill C-39, read the [project lexicon](reports/projects/review/lexicon.json) 
 Run `npm run review:ai -- projects` for the Bill C-39 drafts. Substitute any report key from `scripts/reports.js` or provide several keys. For mirrored reports, set `REPORT_DIR` to reuse local snapshots, otherwise the script reads the upstream README. The test suite scans both languages of all reports when snapshots are available. Read the [review guide](docs/analysis/templates/ai-writing-review.md). Verify the author’s account and disclosures from the drafting history. Never set the article label, edit quotations or block publication based on detector results.
 
 For optional local classifiers, run `npm run setup:ai` once with Python 3.11 or 3.12. It installs dependencies and verifies model assets under the ignored `.ai-review/` directory. Run `npm run review:ai -- projects --models` or `npm run --silent review:ai -- projects --models --json`. The script uses English and French Markdown line numbers, with shared line positions across the two languages. Keep output out of the public site.
+
+Check the [style review instructions](README.md#private-style-review) before comparing the author’s voice. Use only confirmed independent originals for profiles. Keep profiles, exports and detector results under the ignored `.ai-review/` folder. Leave comparisons off when samples are unavailable. Never submit an article to an external detector without explicit permission.
 
 ## AI-assisted essay headlines
 
