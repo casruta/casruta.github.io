@@ -3,7 +3,7 @@ import { refreshReport } from "../src/js/refresh-report.js";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync, execSync } from "node:child_process";
-import { readFileSync, writeFileSync, unlinkSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync, unlinkSync, existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -12,6 +12,13 @@ import { JSDOM } from "jsdom";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 const SITE = join(ROOT, "_site");
+const pipelineSlug = "indigenous-pipeline-challenges";
+const postSlugs = [
+  ...Object.values(reports).map(report => report.slug),
+  ...readdirSync(join(ROOT, "src", "posts"))
+    .filter(file => file.endsWith(".md"))
+    .map(file => file.slice(0, -3)),
+];
 
 function build() {
   execSync("npx @11ty/eleventy --quiet", { cwd: ROOT, stdio: "pipe" });
@@ -69,6 +76,24 @@ describe("Blog build", () => {
   describe("English and French editions", () => {
     const read = file => new JSDOM(readFileSync(join(SITE, file), "utf8")).window.document;
 
+    it("publishes the pipeline essay with matching citations in both languages", () => {
+      const path = "/posts/" + pipelineSlug + "/";
+      const en = read(path + "index.html");
+      const fr = read("/fr" + path + "index.html");
+      const citations = doc => [...doc.querySelectorAll(".post-content .citation a")].map(a => a.href);
+      assert.match(en.querySelector("h1").textContent, /Which Indigenous groups/);
+      assert.match(fr.querySelector("h1").textContent, /Quels groupes autochtones/);
+      assert.equal(citations(en).length, 41);
+      assert.deepEqual(citations(fr), citations(en));
+      for (const prefix of ["", "/fr"]) {
+        const link = 'a[href="' + prefix + path + '"]';
+        assert.ok(read(prefix + "/ai-assisted/index.html").querySelector(link));
+        assert.ok(read(prefix + "/archive/index.html").querySelector(link));
+        const feed = readFileSync(join(SITE, prefix, "feed.xml"), "utf8");
+        assert.ok(feed.includes("https://casruta.github.io" + prefix + path));
+      }
+    });
+
     // The author speaks collectively about citizens in this specific opening.
     // Check those four paragraphs separately in both languages.
     function projectOpening(article) {
@@ -107,7 +132,8 @@ If there is one takeaway to think about after reading the article its this: shou
     it("checks attribution and single-author voice in every published research article", t => {
       const dir = mkdtempSync(join(tmpdir(), "article-review-"));
       t.after(() => rmSync(dir, { recursive: true, force: true }));
-      for (const [key, { slug }] of Object.entries(reports)) {
+      const articles = { ...reports, pipelines: { slug: pipelineSlug } };
+      for (const [key, { slug }] of Object.entries(articles)) {
         for (const lang of ["en", "fr"]) {
           const doc = read((lang === "fr" ? "/fr" : "") + "/posts/" + slug + "/index.html");
           const article = doc.querySelector(".post-content");
@@ -452,7 +478,8 @@ If there is one takeaway to think about after reading the article its this: shou
       assert.deepEqual(links.map((link) => link.textContent), [
         "Goodreads", "RateYourMusic", "RSS",
       ]);
-      assert.equal(document.querySelectorAll(".post-list a").length, Object.keys(reports).length);
+      assert.deepEqual([...document.querySelectorAll(".post-list a")].map(a => a.getAttribute("href")).sort(),
+        postSlugs.map(slug => "/posts/" + slug + "/").sort());
       assert.equal(document.querySelector(".post-filter").hidden, true);
     });
 
@@ -540,7 +567,7 @@ If there is one takeaway to think about after reading the article its this: shou
 
     it("restores all posts when cleared", () => {
       type("");
-      assert.equal(visibleTitles().length, Object.keys(reports).length);
+      assert.equal(visibleTitles().length, postSlugs.length);
       const empty = window.document.querySelector(".post-filter-empty");
       assert.equal(empty.hidden, true, "empty message should be hidden");
     });
