@@ -17,6 +17,7 @@ const slugifyTag = (tag) =>
 
 export default function (eleventyConfig) {
   eleventyConfig.dataFilterSelectors.add("french");
+  eleventyConfig.dataFilterSelectors.add("noindex");
   eleventyConfig.on("eleventy.after", buildFrench);
   eleventyConfig.addWatchTarget("translations/");
   eleventyConfig.addWatchTarget("reports/");

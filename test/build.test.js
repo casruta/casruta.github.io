@@ -143,6 +143,30 @@ If there is one takeaway to think about after reading the article its this: shou
       }
     });
 
+    it("keeps both review drafts separate from the published article and feeds", () => {
+      const article = "/posts/canadian-development-projects/";
+      const draft = article + "review/";
+      for (const prefix of ["", "/fr"]) {
+        const doc = read(prefix + draft + "index.html");
+        const body = doc.querySelector(".post-content");
+        assert.equal(doc.querySelector('meta[name="robots"]').content, "noindex");
+        assert.equal(doc.querySelector(".post-subtitle").textContent, prefix ? "Version pour relecture" : "Review draft");
+        assert.match(doc.querySelector("h1").textContent, prefix ? /dernier mot/ : /last word/);
+        assert.match(body.querySelector("#introduction + p").textContent, /2016.*Northern Gateway/);
+        assert.equal(body.querySelectorAll("table tbody tr").length, 5);
+        assert.ok(body.querySelector("img.report-chart[alt]"));
+        assert.ok(body.querySelector('a[href$="' + (prefix ? "/sanction-royal" : "/royal-assent") + '"]'));
+        assert.ok(body.querySelector('a[href="' + prefix + article + '"]'));
+        assert.equal(doc.querySelector(".languages [aria-current]").getAttribute("href"), prefix + draft);
+        assert.equal(doc.querySelector("[data-report-hash]"), null);
+        doc.defaultView.close();
+        for (const file of ["index.html", "archive/index.html", "feed.xml", "ai-assisted/index.html"]) {
+          assert.ok(!readFileSync(join(SITE, prefix, file), "utf8").includes(draft), prefix + file);
+        }
+      }
+      assert.ok(!readFileSync(join(SITE, "sitemap.xml"), "utf8").includes(draft));
+    });
+
     it("links each edition of the narrative to the project evidence and reconciles its outcomes", async t => {
       const doc = read("/posts/canadian-development-projects/index.html");
       assert.equal(doc.querySelector("time").dateTime, "2026-12-17");

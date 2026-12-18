@@ -15,6 +15,7 @@
       {% set ogImage = thumbnail if "://" in thumbnail else site.url + thumbnail %}
     {% endif %}
     <meta name="description" content="{{ pageDesc }}" />
+    {% if noindex %}<meta name="robots" content="noindex" />{% endif %}
     <meta name="author" content="{{ site.author }}" />
     <link rel="alternate" hreflang="en" href="{{ pageUrl }}" />
     <link rel="alternate" hreflang="fr" href="{{ site.url }}/fr{{ page.url }}" />

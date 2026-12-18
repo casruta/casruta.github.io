@@ -125,7 +125,7 @@ export function buildFrench({ results, dir }) {
   }
   const sitemap = results.find(p => p.url === "/sitemap.xml");
   if (sitemap) {
-    const urls = pages.filter(p => p.url !== "/404.html").map(p => "<url><loc>" + site.url + "/fr" + p.url + "</loc></url>");
+    const urls = pages.filter(p => p.url !== "/404.html" && !p.data?.noindex).map(p => "<url><loc>" + site.url + "/fr" + p.url + "</loc></url>");
     save(sitemap.outputPath, sitemap.content.replace("</urlset>", urls.join("\n") + "\n</urlset>"));
   }
 }

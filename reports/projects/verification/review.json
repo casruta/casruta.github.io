@@ -2,6 +2,7 @@
   "date": "2026-12-18",
   "status": "reviewed",
   "scope": "Archive review of 17 December and independent AI reviews of the bilingual article, figures and cited evidence on 18 December 2026. No human peer review.",
+  "sitemap_review": "18 December 2026. The independent AI verifier checked the French sitemap change. It omits pages marked noindex and leaves the published article, translations, citations and evidence unchanged. The separate review draft is outside this archive.",
   "reviews": {
     "sources": {
       "author": "library editor",
@@ -82,7 +83,7 @@
     "reports/projects/verification/review-report.md": "3f3d9aa13f80a1541b57f39058b8489b601dfb3be000ebfbd556b4aed3cf2895",
     "reports/projects/verification/validation.py": "ebdcc226304157a5f0a11dc3824eeee5c78a0f373fa60ba1f9ddb2ea5bd1f74e",
     "reports/projects/verification/web.py": "13cd47a3da05165c7f9bd7c7f7cd336bbc38c6fae1c5effdb327fefd4846bb0a",
-    "scripts/french.js": "d0ac339e7c5091fe55caf767c0c8c9b73d62a67e52d3d621e5c55e931c464703",
+    "scripts/french.js": "3a89b3abb458816b17b6b3065a67d899a402ca54dd00dd6ea2e41534f728cc51",
     "src/js/report.js": "d9237edf074db9ee45c6f60c08d6f317d727d0b3fbfe45f266cfe14fe8873807",
     "src/js/research.js": "b713cfcc8397a1d845832e120c3fac2274792e0e5e6e467cdea220343a1dd429",
     "src/research.njk": "b849b058dc9559fc723b569f7ff18fcfb68e1f86c57db2d61e2d893fa5bb2c37",
