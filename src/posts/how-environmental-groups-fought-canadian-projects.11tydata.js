@@ -5,7 +5,7 @@ const text = readFileSync("translations/how-environmental-groups-fought-canadian
 
 export default {
   french: {
-    title: "Groupes environnementaux : quatre façons dont ils ont combattu des projets canadiens",
+    title: "Groupes environnementaux : leur rôle dans huit combats contre des projets canadiens",
     body: markdownIt().render(text),
   },
 };
