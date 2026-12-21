@@ -1,6 +1,6 @@
 {
   "reviewed_files": {
-    "README.md": "08f87479f52f62c7e907b9c352175c7186e9f4ec3ce054ec1ca7edad790ab8fe",
+    "README.md": "a98276415f956d86df663aa5050e4af9129233aabc71c9ad8c1885d43587e4e1",
     "brief.pdf": "a78ca085e9ff27de89da709ac636f9f43c898381cd074276a437b309372864a8",
     "data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "data/costs.csv": "8d7f50bf3bc23abd11ee43cfdad6cfa1cad3e52036ec2253a695c74f5b67b61d",
@@ -23,19 +23,21 @@
     "guide.md": "04a1936d493227bfc1f5db43c6c7df6cf1dc2ddf1b142fecca8148d157cea06b",
     "methods.md": "0695afc2169e31f1db15c894ed9b4cb05ab7faabf5217defba4c29b2d8c75e68",
     "review/draft-reading.txt": "f1c383ed70f995bf94708a35340023b867036c563d9f8225d582248bb166bc30",
-    "review/openings.txt": "4c58b847661047c4d4dad809d02ad638319319f7c999dcbd836c1cd7839d23e6",
-    "review/reading.md": "6c52999a12e036840b3288ca8edec4b3ef4a851475c2b623b9e670e2a1e87457",
+    "review/openings.txt": "d7a59d29c0888594bce02aa5305ca3cb1f5d36098ca834207ed99b5d3c41cab5",
+    "review/reading.md": "f9f7f40a5bcefeea501f8dc5bdd2c96e4c7431a7e6b1156ba82099cf55b30230",
     "review/lexicon.json": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
-    "review/semantic-review.json": "1ec71e5f23fa76a26e1796ff2f184aa27bc9c4da5dcfc036ba5d7c55dcc5976d",
-    "review/semantic-changes.md": "b86590ffc779291d588664bcad278d3537901d44ef3ad51e077610e8c47ecb1b"
+    "review/semantic-review.json": "5c852e78b512723d8dcfc2e5a3e8a931a301d4be697164440cbcb2384c25e1e6",
+    "review/semantic-changes.md": "b86590ffc779291d588664bcad278d3537901d44ef3ad51e077610e8c47ecb1b",
+    "narrative/argument.md": "45561d734ce9e95f40b882c993a4f4a7fc60c8019386fb783bf26f5bb11cad0c",
+    "narrative/original-opening.md": "98374a114d8c80ffadc695491032f6cacfcef2d8487adf5e2fbdf6245fdff9b5"
   },
   "editorial": {
-    "report_sha256": "08f87479f52f62c7e907b9c352175c7186e9f4ec3ce054ec1ca7edad790ab8fe",
+    "report_sha256": "a98276415f956d86df663aa5050e4af9129233aabc71c9ad8c1885d43587e4e1",
     "record": "review/reading.md",
     "decision": "pass",
     "point_first": {
       "outline": "review/openings.txt",
-      "reading": "The reader traced 16 objections to 12 decisions on 10 projects and distinguished the vote and two appeals from changes to the review process.",
+      "reading": "Opponents made a documented difference where a community vote activated the developer’s commitment or a legal challenge persuaded a tribunal. A restarted review or overturned approval does not itself establish who caused a cancellation.",
       "decision": "pass"
     },
     "figures": {

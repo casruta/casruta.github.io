@@ -61,7 +61,7 @@ export function checkReports({ results, dir }) {
     const editions = { en: page.content, fr: readFileSync(fr, "utf8") };
     for (const [lang, html] of Object.entries(editions)) {
       try {
-        drafts.push({ path: page.url, lang, text: outline(html) });
+        drafts.push({ path: page.url, lang, format: page.data.publicationFormat, text: outline(html) });
       } catch (error) {
         throw Error(page.url + " (" + lang + "): " + error.message);
       }

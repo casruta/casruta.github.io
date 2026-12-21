@@ -1,5 +1,17 @@
 # Reading the narrative editions
 
+## December 21, 2026: timeline edition
+
+The independent bilingual reader first checked the opening, then the timelines, causal wording, and chart. The reading was:
+
+> Opponents made a documented difference where a community vote activated the developer’s commitment or a legal challenge persuaded a tribunal. A restarted review or overturned approval does not itself establish who caused a cancellation.
+
+The reader confirmed that objections, authorizations, the later project outcome and the reason for that outcome stay distinct. The cases open with Kincardine and Ostrander Point, return to the named Indigenous and environmental actors, and contrast the two pipeline rulings with later executive decisions. Both editions specify the Kincardine commitment, the Coastal GasLink Section 8 timing, and the study’s time and decision criteria. The chart’s bars count projects and can overlap. Its French prose and alternative text match the English; the shared chart image labels remain English.
+
+The separate source verifier checked new dates and attribution against the archived and public decision records. The [argument map](../narrative/argument.md) links the decisions. The verifier distinguished the 292 days to Cabinet’s Trans Mountain reapproval from the 295 days to the regulator’s certificate, and confirmed that the Energy East withdrawal letter does not attribute the decision to a named group. The prior review counts, source records, and figure inputs were not changed.
+
+The original author’s opening is now [archived](../narrative/original-opening.md), not part of the results-first published edition. The prior review below is retained as history. No independent human peer or legal review took place.
+
 On 18 December 2026 three AI reviewers independently checked the argument, the visuals and the evidence in English and French. No human peer review or legal review took place in this round.
 
 ## Five-section edition

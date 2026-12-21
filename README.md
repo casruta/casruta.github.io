@@ -70,7 +70,7 @@ page identifies the article as available in English only.
 
 ## Report structure
 
-Use the [current report template](docs/analysis/templates/research-report.md) for every standalone research post or mirror. The blog uses [DATA-HARNESS at 8b0e94d](https://github.com/casruta/DATA-HARNESS/tree/8b0e94dad3a9c9efe386fdcb39a08094d178c95a). Give the article a question title and use the headings below in order.
+Use the [current report template](docs/analysis/templates/research-report.md) by default for standalone research posts and mirrors. The blog uses [DATA-HARNESS at 8b0e94d](https://github.com/casruta/DATA-HARNESS/tree/8b0e94dad3a9c9efe386fdcb39a08094d178c95a). Give the article a question title and use the headings below in order.
 
 | English | French |
 | --- | --- |
@@ -81,6 +81,8 @@ Use the [current report template](docs/analysis/templates/research-report.md) fo
 | Conclusion | Conclusion |
 
 Include three to five bullet points under Key Findings. Explain source selection and calculations under Data. Use at least one H3 topic in Results and keep all H3s there. Answer the opening question in the Conclusion.
+
+The [Bill C-39 narrative](reports/projects/narrative/README.md) opts into `publicationFormat: "news-analysis"`. Its subject-first headline states the finding. The article omits the standalone Data section, leads with dated outcomes and retains the case headings, links and necessary qualifications. The evidence and independent review remain in the repository.
 
 Mark a research post with `researchReport: true`. Every mirror, bilingual post and AI-assisted article also gets this check automatically. Plain single-language notes still work with just a title. The build checks both rendered editions after translation, before GitHub Pages can publish. The [outline checker](scripts/report-structure.js) applies to all published reports, including Bill C-39, regardless of source revision. Check the English and French editions together when updating those reports.
 

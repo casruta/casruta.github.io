@@ -7,6 +7,7 @@ const reportBookmarks = {
 };
 const projectBookmarks = {
   ...reportBookmarks,
+  conclusion: [...reportBookmarks.conclusion, "data", ...reportBookmarks.data],
   "what-happened-to-the-17-projects": [
     "nine-proposals-stopped-by-public-authorities",
     "ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals",

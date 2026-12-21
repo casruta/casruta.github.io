@@ -10,7 +10,7 @@ The utility gave notice on 20 February that it would end its agreement with Kinc
 
 The review panel records Ontario Power Generation’s promise to obtain Saugeen Ojibway Nation consent.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Joint Review Panel, 2015, p. 302](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=326>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [Joint Review Panel, 2015, p. 302](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=326>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2015, p. i](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=11>)
 
@@ -36,6 +36,8 @@ The review panel records Ontario Power Generation’s promise to obtain Saugeen 
 [Chiefs and Councils, Saugeen Ojibway Nation](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Press-Release-Vote_Page_1-791x1024.jpg>) · 2020-01-31
 
 The councils report 1,058 votes against the repository and 170 in favour.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [Saugeen Ojibway Nation councils, 2020, p. 1](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Press-Release-Vote_Page_1-791x1024.jpg>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Saugeen Ojibway Nation councils, 2020, p. 1](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Press-Release-Vote_Page_1-791x1024.jpg>)
 
@@ -89,6 +91,8 @@ Ontario Power Generation describes the proposed repository and the minister’s 
 
 The utility records the minister’s decision to terminate assessment at its request.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [Ontario Power Generation, 2021, p. 43](<https://www.opg.com/documents/2020-annual-report/#page=45>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ontario Power Generation, 2021, p. 43](<https://www.opg.com/documents/2020-annual-report/#page=45>)
 
 **C231** · MD&A, p. 43, Deep Geologic Repository for Low and Intermediate Level Waste, first paragraph, June 2020 (PDF p. 45)
@@ -114,7 +118,7 @@ The utility records the minister’s decision to terminate assessment at its req
 
 The municipal accounts connect the community vote to notice ending the host agreement.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Kincardine, 2021, p. 23](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [Kincardine, 2021, p. 23](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Kincardine (notice), 2021, p. 23](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
 

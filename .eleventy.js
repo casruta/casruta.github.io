@@ -21,6 +21,7 @@ export default function (eleventyConfig) {
   eleventyConfig.dataFilterSelectors.add("noindex");
   eleventyConfig.dataFilterSelectors.add("authorship");
   eleventyConfig.dataFilterSelectors.add("researchReport");
+  eleventyConfig.dataFilterSelectors.add("publicationFormat");
   eleventyConfig.on("eleventy.after", event => {
     buildFrench(event);
     checkReports(event);

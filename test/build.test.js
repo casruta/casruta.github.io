@@ -132,39 +132,26 @@ describe("Blog build", () => {
       }
     });
 
-    // The author speaks collectively about citizens in this specific opening.
-    // Check those four paragraphs separately in both languages.
-    function projectOpening(article) {
-      const paragraphs = [];
-      let node = article.querySelector("#introduction").nextElementSibling;
-      while (node && node.tagName === "P") {
-        paragraphs.push(node);
-        node = node.nextElementSibling;
+    it("opens each C-39 edition with named groups and documented decisions", () => {
+      const expected = [
+        ["", /Ontario Power Generation.*Kincardine.*2020.*Saugeen Ojibway Nation.*2016.*Ostrander Point/],
+        ["/fr", /2020.*Ontario Power Generation.*Kincardine.*Nation ojibwée de Saugeen.*2016.*Ostrander Point/],
+      ];
+      for (const [locale, chronology] of expected) {
+        const doc = read(locale + "/posts/canadian-development-projects/index.html");
+        const article = doc.querySelector(".post-content");
+        const opening = article.querySelector("#introduction + p");
+        assert.match(opening.textContent, chronology);
+        assert.ok(opening.querySelector('a[href^="https://"]'));
+        assert.deepEqual([...article.querySelectorAll(":scope > h2")].map(node => node.id),
+          ["introduction", "key-findings", "results", "conclusion"]);
+        assert.equal(article.querySelector("#results + h3")?.id, "how-did-opponents-influence-decisions");
+        assert.ok(article.querySelector('#conclusion #data-sources'));
+        doc.defaultView.close();
       }
-      assert.equal(paragraphs.length, 4);
-      assert.ok(node?.matches("nav.research-mobile"));
-      return paragraphs;
-    }
-
-    it("preserves the four author-written opening paragraphs in source and on the page", () => {
-      // C-39 at 32ac773, with the editing markers and trailing spaces removed.
-      const expected = `An unexpected point of agreement between the Canadian right and left piqued my interest. I noticed voters on both the left and the right expressed great concern with giving Ottawa more control over which projects proceed (those that are aligned with Canadian national interests) and those which get cancelled and abandoned.
-
-It was my initial assumption that most roadblocks were installed by unions and environmental groups, but this wasn't *exactly* the case.
-
-The main theme explored in this text relates to finding out which groups, people, government bodies, and stakeholders more broadly are responsible for stalling or out right cancelling projects of national interest - the key projects that enable us to remain independent and sovereign whilst being able to fund the groups that very often create said roadblocks in the first place.
-
-If there is one takeaway to think about after reading the article its this: should Canadians be more concerned with centralizing power in our elected federal government, when on the flip side, as it currently stands, this power remains in stakeholders we have no power to elect?`;
-      const markdown = readReport("projects");
-      const source = markdown.match(/^## Introduction\n+([\s\S]*?)\n+## /m);
-      assert.ok(source);
-      assert.equal(source[1], expected);
-      assert.doesNotMatch(markdown, /<\/?#!#>/);
-      const doc = read("/posts/canadian-development-projects/index.html");
-      const paragraphs = projectOpening(doc.querySelector(".post-content"));
-      assert.equal(paragraphs.map(p => p.innerHTML).join("\n\n"),
-        expected.replace("*exactly*", "<em>exactly</em>"));
-      doc.defaultView.close();
+      const archived = readFileSync(join(ROOT, "reports/projects/narrative/original-opening.md"), "utf8");
+      assert.match(archived, /An unexpected point of agreement between the Canadian right and left piqued my interest./);
+      assert.match(archived, /Un point d’accord inattendu entre la droite et la gauche canadiennes a piqué ma curiosité./);
     });
 
     it("checks attribution and single-author voice in every published research article", t => {
@@ -179,12 +166,12 @@ If there is one takeaway to think about after reading the article its this: shou
           const elements = [...article.querySelectorAll("h2,h3,p,li,tr,figcaption,img")];
           const text = el => el.alt || el.textContent.trim();
           const prose = elements.map(text).join("\n\n");
-          const opening = key === "projects" ? projectOpening(article) : [];
-          const outsideOpening = elements.filter(el => !opening.includes(el)).map(text).join("\n\n");
+
+
           doc.defaultView.close();
           assert.ok(prose.length, file);
           assert.doesNotMatch(prose, /Certains passages récemment modifiés sont encore en anglais/, file);
-          assert.doesNotMatch(outsideOpening, lang === "fr" ? /\b(nous|notre|nos)\b/i : /\b(We|we|Our|our|ourselves|us)\b/, file);
+          assert.doesNotMatch(prose, lang === "fr" ? /\b(nous|notre|nos)\b/i : /\b(We|we|Our|our|ourselves|us)\b/, file);
           writeFileSync(file, prose);
           execFileSync("python3", ["-B", "docs/analysis/tools/check_readability.py", "--check-attribution", "--check-active-voice", file],
             { cwd: ROOT, stdio: "inherit" });
@@ -244,10 +231,10 @@ If there is one takeaway to think about after reading the article its this: shou
         assert.equal(article.querySelector("h2#abstract, h2#disclosures, .approval-flow"), null);
         const opening = article.querySelector("#introduction + p");
         assert.equal(opening, article.querySelector(":scope > p:first-of-type:not(:has(img))"));
-        assert.match(opening.textContent, edition === doc ? /left.*right|right.*left/i : /gauche.*droite|droite.*gauche/i);
-        const intro = projectOpening(article);
-        assert.match(intro[1].textContent, edition === doc ? /unions and environmental groups/ : /syndicat/i);
-        assert.match(intro[3].textContent, edition === doc ? /elected federal government/ : /gouvernement fédéral/);
+        assert.match(opening.textContent, /Kincardine.*Ostrander Point/);
+        assert.match(opening.nextElementSibling.textContent, /(?:Energy East|Énergie Est).*Northern Gateway.*Trans Mountain/);
+        const scope = opening.nextElementSibling.nextElementSibling.textContent;
+        assert.match(scope, /17.*(?:November 4, 2015|4 novembre 2015)/);
         assert.doesNotMatch(article.textContent, /<\/?#!#>/);
         const base = (edition === doc ? "" : "/fr") + "/posts/canadian-development-projects/";
         assert.deepEqual([...edition.querySelectorAll(".research-nav a")].map(a => a.href),
@@ -357,7 +344,10 @@ If there is one takeaway to think about after reading the article its this: shou
         const sources = read(base + "sources/index.html");
         for (const page of [data, sources]) {
           const prefix = page === sources ? "Sources" : language ? "Données" : "Data";
-          const title = prefix + (language ? "\u00a0: " + reports.projects.fr : ": " + reports.projects.title);
+          // Keep the technical research pages stable when the news headline changes.
+          const title = prefix + (language
+            ? "\u00a0: Projet de loi C-39\u00a0: qui fait obstacle aux projets au Canada?"
+            : ": Bill C-39: Who’s standing in the way of Canadian projects?");
           assert.equal(page.querySelector("h1").textContent, title);
           assert.equal(page.title, title + " | casruta");
           assert.equal(page.querySelector('meta[property="og:title"]').content, title);
@@ -428,8 +418,8 @@ If there is one takeaway to think about after reading the article its this: shou
         assert.equal(fr.querySelector("h1").textContent, report.fr);
         const outline = doc => [...doc.querySelectorAll(".post-content h2")].map(h => h.textContent.trim());
         const translatedUrls = new Map();
-        assert.deepEqual(outline(en), reportSections);
-        assert.deepEqual(outline(fr), frenchSections);
+        assert.deepEqual(outline(en), key === "projects" ? reportSections.filter(h => h !== "Data") : reportSections);
+        assert.deepEqual(outline(fr), key === "projects" ? frenchSections.filter(h => h !== "Données") : frenchSections);
         for (const doc of [en, fr]) {
           const article = doc.querySelector(".post-content");
           const ids = [...article.querySelectorAll("[id]")].map(node => node.id);
@@ -437,12 +427,13 @@ If there is one takeaway to think about after reading the article its this: shou
           for (const anchor of ["abstract", "key-findings", "introduction", "data-sources",
             "statistical-methods", "results", "disclosures"]) assert.ok(ids.includes(anchor), anchor);
           assert.deepEqual([...article.querySelectorAll("h2")].map(node => node.id),
-            ["introduction", "key-findings", "data", "results", "conclusion"]);
+            key === "projects" ? ["introduction", "key-findings", "results", "conclusion"]
+              : ["introduction", "key-findings", "data", "results", "conclusion"]);
         }
         if (key === "projects") {
           const topics = [
-            "What happened to the 17 projects?", "Who opposed the projects and why?",
             "How did opponents influence decisions?", "Why did Northern Gateway and Trans Mountain end differently?",
+            "What happened to the 17 projects?", "Who opposed the projects and why?",
             "What would Bill C-39 change?",
           ];
           const translations = JSON.parse(readFileSync(join(ROOT, "translations/projects.fr.json"), "utf8"));
@@ -721,7 +712,7 @@ If there is one takeaway to think about after reading the article its this: shou
   });
 
   describe("Publication infrastructure", () => {
-    it("publishes each bilingual report with the five sections in both Atom feeds", () => {
+    it("publishes the selected outlines in both Atom feeds", () => {
       for (const [prefix, expected] of [["", reportSections], ["/fr", frenchSections]]) {
         const xml = readFileSync(join(SITE, prefix, "feed.xml"), "utf8");
         const feed = new JSDOM(xml, { contentType: "application/xml" });
@@ -731,7 +722,8 @@ If there is one takeaway to think about after reading the article its this: shou
           const entry = entries.find(e => new URL(e.querySelector("id").textContent).pathname === path);
           assert.ok(entry, path);
           const body = JSDOM.fragment(entry.querySelector("content").textContent);
-          assert.deepEqual([...body.querySelectorAll("h2")].map(h => h.textContent.trim()), expected, path);
+          const headings = slug === reports.projects.slug ? expected.filter(h => !["Data", "Données"].includes(h)) : expected;
+          assert.deepEqual([...body.querySelectorAll("h2")].map(h => h.textContent.trim()), headings, path);
           const count = body.querySelectorAll("#key-findings + ul > li").length;
           assert.ok(count >= 3 && count <= 5, path);
           assert.ok(body.querySelector("#results ~ h3"), path);

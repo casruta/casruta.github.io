@@ -1,6 +1,6 @@
 # Editing the Bill C-39 essay
 
-Use the [five-section outline](../../../README.md#report-structure) in both languages. Keep the author’s four opening paragraphs together. Place the five case questions under Results as H3 headings so links from the source library still reach the relevant passages.
+Use the site’s opt-in news analysis outline in both languages: Introduction, Key Findings, Results and Conclusion. Lead with the dated decision and the participants who influenced it. Keep separate what changed at that stage and what later happened to the project. Place the five case questions under Results as H3 headings to retain the source library’s links. The [original author opening](original-opening.md) is preserved separately. The [argument map](argument.md) ties the results-first account to the records.
 
 Edit [English](en.md) and [French](fr.md) in parallel, one Markdown block per matching line. The site uses the generated [article](../README.md) and [French translations](../../../translations/projects.fr.json). The [full report](../report.md) keeps all 17 case accounts. Its comparison with the narrative edition appears in the [review](../review/reading.md).
 

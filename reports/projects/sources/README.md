@@ -1,4 +1,4 @@
-# Sources: Bill C-39: Who’s standing in the way of Canadian projects?
+# Sources: Canadian projects: Indigenous and environmental challenges stopped some proposals
 
 [Article](../README.md) · [Methods](../methods.md) · [Source index](../data/sources.csv) · [File guide](../guide.md)
 
