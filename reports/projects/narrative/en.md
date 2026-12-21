@@ -4,7 +4,7 @@
 
 Ontario Power Generation dropped its proposed nuclear waste site at Kincardine in 2020 after the Saugeen Ojibway Nation voted against it. {{C208,C226,C228,C231}} The Prince Edward County Field Naturalists, a local conservation group, appealed the Ostrander Point wind farm approval. {{C332}} Ontario’s Environmental Review Tribunal revoked it in 2016. {{C345}} Those two cases show how opponents helped stop proposals: one company honoured a promise; one tribunal withdrew an approval.
 
-Stratégies Énergétiques and the Association québécoise de lutte contre la pollution atmosphérique asked all three members of the Energy East hearing panel to step aside. A new panel ordered the hearing to start again, and the developers later withdrew their applications. {{D247,D292,D267}} In two other pipeline cases, the Federal Court of Appeal overturned the approvals for Northern Gateway and Trans Mountain. Cabinet rejected Northern Gateway and reapproved Trans Mountain. {{A039,A081,A163,A180}}
+Stratégies Énergétiques and the Association québécoise de lutte contre la pollution atmosphérique asked all three members of the Energy East hearing panel to step aside. A new panel ordered the hearing to start again, and the developers later withdrew their applications. {{D247,D292,D267}} The Federal Court of Appeal overturned the approvals for Northern Gateway and Trans Mountain, but Cabinet rejected Northern Gateway and gave Trans Mountain a new approval. {{A039,A081,A163,A180}}
 
 I examined 17 Canadian projects that drew objections, following decisions from November 4, 2015 to December 16, 2026. I included earlier events where they help explain those decisions.
 
@@ -49,7 +49,7 @@ On **Energy East**, all three National Energy Board panel members stepped aside 
 
 On January 27, 2017, the new panel set aside its predecessors’ decisions and ordered the hearing to start again, keeping the existing application. {{D250,D292}} Nipissing First Nation wanted the board to consider emissions from producing and using oil. The Centre québécois du droit de l’environnement called for a fuller accounting of methane leaks. On August 23, the board added emissions from oil production and use to the review. {{D257,D258,D261}}
 
-On October 5, 2017, the developers withdrew their applications. In their letter, company counsel Kristine Delkus cited uncertainty about the scope, timing and cost of the regulatory review. {{D267}} The board closed the hearing record. {{D276}}
+The developers withdrew their applications on October 5, 2017, and the National Energy Board then closed the hearing record. {{D267,D276}} In the withdrawal letter, company counsel Kristine Delkus cited uncertainty about the scope, timing and cost of the regulatory review. {{D267}}
 
 On February 23, 2020, Teck withdrew its application for the **Frontier** oil sands mine before Cabinet could decide. {{D517,D522}} Kátł’odeeche First Nation, the Alberta Wilderness Association and the Union of BC Indian Chiefs had urged Ottawa to reject the mine. {{D466,D508,D509}}
 
@@ -65,9 +65,9 @@ TC Energy suspended work in January 2021 when U.S. President Joe Biden revoked t
 
 On **Coastal GasLink**, Unist’ot’en and Gitdumt’en checkpoints restricted access. Crews missed road surveys and later had to arrange for additional bridges. The court record describes a delay of about two months in starting work on Section 8. {{D018,D055,D020}}
 
-Wet’suwet’en hereditary chiefs ordered workers off the territory in 2020. The Wet’suwet’en Treaty Office Society also challenged a five-year extension of the environmental certificate. Justice Norell of the Supreme Court of British Columbia dismissed the petition in 2021. The extension stood. {{D031,D028,D030}}
+Wet’suwet’en hereditary chiefs ordered workers off the territory in 2020. The Wet’suwet’en Treaty Office Society also challenged a five-year extension of the environmental certificate. Justice Norell of the Supreme Court of British Columbia dismissed the petition in 2021, and the extension stood. {{D031,D028,D030}}
 
-At **Northern Pulp**, the mill’s own schedule put the start of replacement wastewater treatment months past the legal deadline. Nova Scotia required the mill to stop treating wastewater at Boat Harbour by January 31, 2020. The mill planned to commission the new plant between October and December 2020. {{C102,C110}} Without a way to treat its wastewater, Northern Pulp stopped making pulp on January 12, 2020. {{C125}}
+Nova Scotia required the **Northern Pulp** mill to stop treating wastewater at Boat Harbour by January 31, 2020, but the mill planned to bring its replacement plant online between October and December of that year. {{C102,C110}} Without a way to treat its wastewater, Northern Pulp stopped making pulp on January 12, 2020. {{C125}}
 
 Pictou Landing First Nation asked the province for a fuller assessment of the new plant. Environment Minister Gordon Wilson required one, citing concerns from the First Nation and other reviewers. {{C116,C121}}
 

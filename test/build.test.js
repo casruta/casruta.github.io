@@ -126,9 +126,9 @@ describe("Blog build", () => {
     it("keeps the Energy East hearing decision separate from the developers’ withdrawal", () => {
       for (const [locale, order, exit, closure] of [
         ["", /January 27, 2017.*ordered the hearing to start again.*August 23/s,
-          /October 5, 2017.*developers withdrew.*scope, timing and cost/s, /board closed the hearing record/],
+          /developers withdrew.*October 5, 2017.*scope, timing and cost/s, /National Energy Board then closed the hearing record/],
         ["/fr", /27 janvier 2017.*décidé de reprendre l’audience.*23 août/s,
-          /5 octobre 2017.*promoteurs ont retiré.*portée, au calendrier et au coût/s, /Office a clos le dossier d’audience/],
+          /promoteurs ont retiré.*5 octobre 2017.*portée, au calendrier et au coût/s, /Office national de l’énergie a clos le dossier d’audience/],
       ]) {
         const doc = read(locale + "/posts/canadian-development-projects/index.html");
         const paragraphs = [...doc.querySelectorAll(".post-content p")];

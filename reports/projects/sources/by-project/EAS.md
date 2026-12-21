@@ -125,6 +125,8 @@ The applicants cited uncertainty over scope, time and cost when withdrawing thei
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
 
 **D267** · English p. 1, penultimate paragraph and jurisdiction
