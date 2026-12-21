@@ -1,6 +1,6 @@
 {
   "reviewed_files": {
-    "README.md": "d4f65af9bebd777670f1b1e6895058997faee44b5c2f49cb6159dc8d8e9c598b",
+    "README.md": "8b1c11ba3df432ae8991a65c2688ffb2bc56ce00dd824719f54b024509a2f9a0",
     "brief.pdf": "a78ca085e9ff27de89da709ac636f9f43c898381cd074276a437b309372864a8",
     "data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "data/costs.csv": "8d7f50bf3bc23abd11ee43cfdad6cfa1cad3e52036ec2253a695c74f5b67b61d",
@@ -23,16 +23,16 @@
     "guide.md": "04a1936d493227bfc1f5db43c6c7df6cf1dc2ddf1b142fecca8148d157cea06b",
     "methods.md": "0695afc2169e31f1db15c894ed9b4cb05ab7faabf5217defba4c29b2d8c75e68",
     "review/draft-reading.txt": "f1c383ed70f995bf94708a35340023b867036c563d9f8225d582248bb166bc30",
-    "review/openings.txt": "d7a59d29c0888594bce02aa5305ca3cb1f5d36098ca834207ed99b5d3c41cab5",
+    "review/openings.txt": "7fc97fd573630bd0ab5212fe2b7ca2b1f906e727e3c8ba23ddcf4d86347f53df",
     "review/reading.md": "f9f7f40a5bcefeea501f8dc5bdd2c96e4c7431a7e6b1156ba82099cf55b30230",
     "review/lexicon.json": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
-    "review/semantic-review.json": "ed8ee26f5aca9a2e3d13e935b80c8a0c30058b0bbca2c0cca0799aaf1c5ccb6e",
+    "review/semantic-review.json": "a38c8ae085d5649919e57e2a388b8518acff8f93f25722bcadc18eb8605078d7",
     "review/semantic-changes.md": "b86590ffc779291d588664bcad278d3537901d44ef3ad51e077610e8c47ecb1b",
     "narrative/argument.md": "45561d734ce9e95f40b882c993a4f4a7fc60c8019386fb783bf26f5bb11cad0c",
     "narrative/original-opening.md": "98374a114d8c80ffadc695491032f6cacfcef2d8487adf5e2fbdf6245fdff9b5"
   },
   "editorial": {
-    "report_sha256": "d4f65af9bebd777670f1b1e6895058997faee44b5c2f49cb6159dc8d8e9c598b",
+    "report_sha256": "8b1c11ba3df432ae8991a65c2688ffb2bc56ce00dd824719f54b024509a2f9a0",
     "record": "review/reading.md",
     "decision": "pass",
     "point_first": {
