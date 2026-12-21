@@ -295,6 +295,39 @@ html:lang(fr) .tabs a {
   margin: 0;
 }
 
+.home-writing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5em;
+}
+
+.home-writing > .post-directory {
+  margin-block-start: 0;
+  border-inline-start: 1px solid var(--abstract-rule);
+  padding-inline-start: 1.5em;
+}
+
+.home-notes .section-title {
+  margin-block-start: 0;
+}
+
+.notes-empty {
+  color: var(--muted);
+}
+
+@media (max-width: 899px) {
+  .home-writing {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-writing > .post-directory {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--abstract-rule);
+    padding-inline-start: 0;
+    padding-block-start: 1em;
+  }
+}
+
 .post-directory {
   margin-block-start: 1.5em;
 }

@@ -3,7 +3,7 @@ import { refreshReport } from "../src/js/refresh-report.js";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync, execSync } from "node:child_process";
-import { readdirSync, readFileSync, writeFileSync, unlinkSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { readFileSync, writeFileSync, unlinkSync, existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -15,12 +15,7 @@ const SITE = join(ROOT, "_site");
 const pipelineSlug = "indigenous-pipeline-challenges";
 const reportSections = ["Introduction", "Key Findings", "Data", "Results", "Conclusion"];
 const frenchSections = ["Introduction", "Faits saillants", "Données", "Résultats", "Conclusion"];
-const postSlugs = [
-  ...Object.values(reports).map(report => report.slug),
-  ...readdirSync(join(ROOT, "src", "posts"))
-    .filter(file => file.endsWith(".md"))
-    .map(file => file.slice(0, -3)),
-];
+const reportSlugs = Object.values(reports).map(report => report.slug);
 
 function build() {
   execSync("npx @11ty/eleventy --quiet", { cwd: ROOT, stdio: "pipe" });
@@ -488,8 +483,13 @@ describe("Blog build", () => {
       assert.deepEqual(links.map((link) => link.textContent), [
         "Goodreads", "RateYourMusic", "RSS",
       ]);
-      assert.deepEqual([...document.querySelectorAll(".post-list a")].map(a => a.getAttribute("href")).sort(),
-        postSlugs.map(slug => "/posts/" + slug + "/").sort());
+      const right = [...document.querySelectorAll(".home-writing .post-directory .post-list a")]
+        .map(a => a.getAttribute("href"));
+      const ai = new JSDOM(readFileSync(join(SITE, "ai-assisted/index.html"), "utf8")).window;
+      assert.deepEqual(right, [...ai.document.querySelectorAll(".post-list a")].map(a => a.getAttribute("href")));
+      for (const slug of reportSlugs) assert.ok(right.includes("/posts/" + slug + "/"));
+      ai.close();
+      assert.equal(document.querySelector(".home-writing").previousElementSibling.className, "profile");
       assert.equal(document.querySelector(".post-filter").hidden, true);
     });
 
@@ -512,6 +512,91 @@ describe("Blog build", () => {
           assert.equal(row.firstElementChild.children.length, 0, path);
           assert.match(row.firstElementChild.getAttribute("href"), /^\/posts\//);
           assert.ok(row.firstElementChild.textContent.trim(), path);
+        }
+      }
+    });
+  });
+
+  describe("Notes", () => {
+    const read = (prefix, file) => new JSDOM(readFileSync(join(SITE, prefix, file), "utf8")).window;
+    const entries = [["", "No notes yet."], ["fr", "Aucune note pour le moment."]];
+    const fixtureTitles = ["Newest", "Une note de lecture"];
+    const fixtures = fixtureTitles.map((_, i) => join(ROOT, "src", "notes", "__test_note_" + i + ".md"));
+
+    it("links the homepage left column to the dedicated localized index", () => {
+      for (const [prefix, empty] of entries) {
+        const sitePrefix = prefix ? "/" + prefix : "";
+        const home = read(prefix, "index.html");
+        const notes = read(prefix, "notes/index.html");
+        try {
+          const columns = home.document.querySelector(".home-writing").children;
+          assert.equal(columns[0].querySelector("h2 a").getAttribute("href"), sitePrefix + "/notes/");
+          assert.ok(columns[1].matches(".post-directory"));
+          assert.equal(notes.document.querySelector("h1").textContent, "Notes");
+          assert.equal(notes.document.querySelector('.languages [lang="en"]').getAttribute("href"), "/notes/");
+          assert.equal(notes.document.querySelector('.languages [lang="fr"]').getAttribute("href"), "/fr/notes/");
+          if (!notes.document.querySelector(".note-list")) {
+            assert.equal(notes.document.querySelector(".notes-empty").textContent, empty);
+            assert.equal(columns[0].querySelector(".notes-empty").textContent, empty);
+          }
+        } finally {
+          home.close();
+          notes.close();
+        }
+      }
+    });
+
+    it("keeps author text, punctuation, order and language separate from the essay feed and filter", () => {
+      const body = `"I wrote this" -- and it's mine... {{ exact }}`;
+      try {
+        fixtures.forEach((file, i) => writeFileSync(file,
+          "---\ntitle: " + fixtureTitles[i] + "\nnoteLanguage: " + ["en", "fr"][i]
+            + "\ndate: 2099-01-0" + (i + 1) + "\n---\n\n" + body + "\n"));
+        build();
+        for (const [prefix] of entries) {
+          const home = read(prefix, "index.html");
+          const notes = read(prefix, "notes/index.html");
+          const essay = read(prefix, "ai-assisted/index.html");
+          const archive = read(prefix, "archive/index.html");
+          const fixturesOnly = doc => [...doc.querySelectorAll(".note-list a")]
+            .filter(a => a.getAttribute("href").includes("__test_note_")).map(a => a.textContent);
+          try {
+            assert.deepEqual(fixturesOnly(home.document), [...fixtureTitles].reverse());
+            assert.deepEqual(fixturesOnly(notes.document), [...fixtureTitles].reverse());
+            for (const doc of [home.document.querySelector(".post-directory"), essay.document, archive.document])
+              assert.equal(doc.querySelector('a[href*="__test_note_"]'), null);
+            assert.doesNotMatch(readFileSync(join(SITE, prefix, "feed.xml"), "utf8"), /__test_note_/);
+            for (const [i, title] of fixtureTitles.entries()) {
+              const noteWindow = read(prefix, "notes/__test_note_" + i + "/index.html");
+              const { document } = noteWindow;
+              try {
+                const note = document.querySelector(".post-content");
+                assert.equal(note.textContent.trim(), body);
+                assert.equal(note.lang, ["en", "fr"][i]);
+                assert.equal(document.querySelector("h1").textContent, title);
+                assert.equal(document.title, title + " | casruta");
+                assert.equal(document.querySelector('.post-meta a').getAttribute("href"),
+                  (prefix ? "/fr" : "") + "/notes/");
+                assert.equal(document.querySelector(".post-meta a").textContent,
+                  prefix ? "Note rédigée par l’auteur" : "Human-written note");
+              } finally { noteWindow.close(); }
+            }
+          } finally {
+            for (const w of [home, notes, essay, archive]) w.close();
+          }
+        }
+      } finally {
+        fixtures.forEach(file => { if (existsSync(file)) unlinkSync(file); });
+        for (const [prefix] of entries) {
+          for (const i of fixtureTitles.keys()) {
+            rmSync(join(SITE, prefix, "notes", "__test_note_" + i), { recursive: true, force: true });
+          }
+        }
+        build();
+        for (const [prefix] of entries) {
+          for (const i of fixtureTitles.keys()) {
+            assert.ok(!existsSync(join(SITE, prefix, "notes", "__test_note_" + i, "index.html")));
+          }
         }
       }
     });
@@ -577,7 +662,7 @@ describe("Blog build", () => {
 
     it("restores all posts when cleared", () => {
       type("");
-      assert.equal(visibleTitles().length, postSlugs.length);
+      assert.equal(visibleTitles().length, window.document.querySelectorAll(".post-directory .post-list li").length);
       const empty = window.document.querySelector(".post-filter-empty");
       assert.equal(empty.hidden, true, "empty message should be hidden");
     });
@@ -791,10 +876,8 @@ describe("Blog build", () => {
       assert.ok(html.includes("post-content"), "post-content class missing");
 
       const home = readFileSync(join(SITE, "index.html"), "utf-8");
-      assert.ok(
-        home.includes("Dropin Test"),
-        "drop-in post not listed on home page"
-      );
+      assert.ok(!home.includes("Dropin Test"), "untagged essay leaked into AI-assisted home column");
+      assert.ok(readFileSync(join(SITE, "archive/index.html"), "utf-8").includes("Dropin Test"));
     });
 
     it("a sibling image with the same basename becomes the header image", () => {

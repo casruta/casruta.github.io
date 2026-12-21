@@ -3,6 +3,7 @@
   "status": "reviewed",
   "scope": "Existing source and data archive reviews retained. Independent review of revised English and French timeline editions on 21 December 2026; no human peer review.",
   "sitemap_review": "18 December 2026. The independent AI verifier checked the French sitemap change. It omits pages marked noindex and leaves the published article, translations, citations and evidence unchanged. The separate review draft is outside this archive.",
+  "notes_renderer_review": "21 December 2026. Independent AI release reviewer checked the note-only French renderer change. The C-39 article, data, sources and review HTML are unchanged in both languages after excluding the CSS cache version; both Atom entries are unchanged. No evidence or conclusions changed.",
   "reviews": {
     "sources": {
       "author": "library editor",
@@ -86,7 +87,7 @@
     "reports/projects/verification/review-report.md": "3f3d9aa13f80a1541b57f39058b8489b601dfb3be000ebfbd556b4aed3cf2895",
     "reports/projects/verification/validation.py": "3224b1db808256403916569c1caaf1967c385d65a8a37e1cf106da9674a2a666",
     "reports/projects/verification/web.py": "13cd47a3da05165c7f9bd7c7f7cd336bbc38c6fae1c5effdb327fefd4846bb0a",
-    "scripts/french.js": "990ceb00e62d3463bc458cbc2e7527e39819756a14cd87d8a56474a91a1e536c",
+    "scripts/french.js": "7e4779fa35c87196430f15a5a45c743986e50ff1f2d531a95eee4b0fbd6e1a05",
     "scripts/report_outline.py": "243f26be0036907a25b6e072b808fd94ab18b7a631bccb1bef9db2c428cce727",
     "src/js/report.js": "e0ad829f3354963af8421dd57e4974ca678422ec69dab66a566a9d9d88ba032a",
     "src/js/research.js": "b713cfcc8397a1d845832e120c3fac2274792e0e5e6e467cdea220343a1dd429",

@@ -21,5 +21,12 @@ title: Essays
   </p>
 </section>
 
-{% set posts = collections.post | reverse %}
-{% include "essay-directory.njk" %}
+<div class="home-writing">
+  <section class="home-notes" aria-labelledby="home-notes">
+    <h2 class="section-title" id="home-notes"><a href="/notes/">Notes</a></h2>
+    {% set notes = collections.note | reverse %}
+    {% include "note-list.njk" %}
+  </section>
+  {% set posts = collections.post | byAuthorship("ai-assisted") | reverse %}
+  {% include "essay-directory.njk" %}
+</div>

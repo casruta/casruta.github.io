@@ -36,6 +36,7 @@ function translateSources(payload, body) {
 
 function translatePage(page, labels, reports) {
   const report = reports.get(site.url + page.url);
+  const isNote = page.data?.authorNote === true;
   const dom = new JSDOM(page.content);
   const doc = dom.window.document;
   doc.documentElement.lang = "fr";
@@ -47,14 +48,15 @@ function translatePage(page, labels, reports) {
   const walker = doc.createTreeWalker(doc.body, dom.window.NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
     const node = walker.currentNode;
-    if (!node.parentElement.closest(".post-content, script, .languages")) node.data = translate(node.data);
+    if (!node.parentElement.closest(".post-content, .note-title, script, .languages")) node.data = translate(node.data);
   }
   for (const attr of ["aria-label", "placeholder", "data-search", "title", "content"]) {
     for (const element of doc.querySelectorAll("[" + attr + "]")) {
+      if (isNote && element.matches('meta[property="og:title"], meta[name="twitter:title"]')) continue;
       element.setAttribute(attr, translate(element.getAttribute(attr)));
     }
   }
-  doc.title = translate(doc.title.replace(/ \| casruta$/, "")) + " | casruta";
+  if (!isNote) doc.title = translate(doc.title.replace(/ \| casruta$/, "")) + " | casruta";
   doc.querySelector('link[rel="canonical"]').href = url;
   doc.querySelector('meta[property="og:url"]').content = url;
   doc.querySelector('.languages [lang="en"]').removeAttribute("aria-current");
@@ -69,7 +71,7 @@ function translatePage(page, labels, reports) {
   const article = doc.querySelector(".post-content");
   if (article) {
     if (report) article.innerHTML = report.body;
-    else {
+    else if (!isNote) {
       article.lang = "en";
       article.insertAdjacentHTML("beforebegin", "<p>Cet article est disponible en anglais seulement.</p>");
     }

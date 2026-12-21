@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Notes
+---
+<header class="page-header">
+  <h1>{{ title }}</h1>
+</header>
+<p class="section-description">Short notes written by the author, in their original language.</p>
+{% set notes = collections.note | reverse %}
+{% include "note-list.njk" %}

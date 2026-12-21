@@ -3,7 +3,7 @@ layout: base.njk
 ---
 <article>
   <header class="page-header post-header">
-    <h1>{{ title }}</h1>
+    <h1{% if authorNote %} class="note-title" lang="{{ noteLanguage }}"{% endif %}>{{ title }}</h1>
     {% if subtitle %}
       <p class="post-subtitle">{{ subtitle }}</p>
     {% endif %}
@@ -12,7 +12,12 @@ layout: base.njk
     {% endif %}
     <div class="post-meta">
       <span>By {{ site.author }}</span>
-      {% if authorship and sections[authorship] %}
+      {% if authorNote %}
+        <span>·</span>
+        <a href="/notes/">Human-written note</a>
+        <span>·</span>
+        <span>{{ noteLanguageLabel }}</span>
+      {% elif authorship and sections[authorship] %}
         <span>·</span>
         <a href="/{{ authorship }}/">{{ sections[authorship].name }}</a>
       {% endif %}
@@ -26,7 +31,7 @@ layout: base.njk
       <img src="{{ heroImage }}" alt="{{ title }}" />
     </figure>
   {% endif %}
-  <div class="post-content prose">
+  <div class="post-content prose"{% if authorNote %} lang="{{ noteLanguage }}"{% endif %}>
     {{ content | safe }}
   </div>
 
