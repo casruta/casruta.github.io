@@ -1,5 +1,26 @@
 # Reading the narrative editions
 
+## December 21, 2026: point-first edition
+
+Claude, an AI model, rewrote the article at the author's request. Two separate AI agents then reviewed it. Neither wrote it, and neither saw the drafting conversation. No human peer, legal or language review took place.
+
+The reader first read the title, introduction and key findings, then both full editions and the chart, without access to the records. After corrections, the reader gave this account:
+
+> Among 17 contested projects, governments, regulators, courts or developers made every final decision, while opponents sometimes shaped those decisions, most clearly in three cases. The sample was chosen for its objections, so it gives no national rate, and the blame placed on opponents is the author's judgment, which the records cannot prove.
+
+The first reading returned "fix first". The reader asked for the three clearest cases to be named, for federal and provincial decisions to be separated, for the lifted Keystone XL order and Teck's full reason to be stated, and for several French corrections. The reader's rereadings were no longer blind. The final one passed.
+
+The source verifier worked offline from the register, excerpts and data tables. The first check also returned "fix first" and found four errors:
+
+- The draft said no blockade had stopped a project. Item R1-22 and sources C104 and C105 link Pictou Landing First Nation's 2014 blockade to the Boat Harbour deadline. The article now explains this and keeps the limit that the province set the deadline.
+- The counting rule omitted the requirement that the objection fall within the period.
+- The Bill C-39 transition was tied to the wrong date.
+- The Kiggavik warning had lost its 2015 date, which falls before the study period.
+
+The verifier recomputed the outcomes, the 16 objections, 12 decisions and 10 projects, and the chart totals, and confirmed that the French matches. The final check passed. After it, one sentence in the conclusion changed to wording that both reviewers had proposed ("Unelected bodies had the final say on three").
+
+**Limits.** The verifier used excerpts, locators and review notes, not the original documents. The word "blockade" comes from the C104 locator and item R1-22. Nobody checked the author's personal statements in the introduction.
+
 ## December 21, 2026: timeline edition
 
 The independent bilingual reader first checked the opening, then the timelines, causal wording, and chart. The reading was:

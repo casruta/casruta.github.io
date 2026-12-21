@@ -36,6 +36,8 @@ The court halted work pending additional environmental analysis, including oil m
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [U.S. District Court, Montana, 2018, p. 54](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [U.S. District Court, Montana, 2018, p. 52](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf>)
+
 **D121** · Doc. 218, pp. 1–2 and 51, Claim 1, economics, cumulative emissions, cultural resources and spill analysis
 
 > The effects of current oil prices on the viability of Keystone
@@ -63,6 +65,8 @@ The court halted work pending additional environmental analysis, including oil m
 [U.S. Court of Appeals for the Ninth Circuit](<https://climatecasechart.com/wp-content/uploads/case-documents/2019/20190606_docket-18-36068_order.pdf>) · 2019-06-06
 
 The appeals court dissolved the injunction after the original permit dispute became moot.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ninth Circuit, 2019, p. 4](<https://climatecasechart.com/wp-content/uploads/case-documents/2019/20190606_docket-18-36068_order.pdf>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ninth Circuit, 2019, p. 4](<https://climatecasechart.com/wp-content/uploads/case-documents/2019/20190606_docket-18-36068_order.pdf>)
 

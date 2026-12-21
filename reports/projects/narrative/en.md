@@ -6,14 +6,14 @@ An unexpected point of agreement between the Canadian right and left piqued my i
 
 So who stops projects now? I assumed that unions and environmental groups put up most of the roadblocks. That wasn’t *exactly* the case.
 
-I examined 17 Canadian projects that drew objections, following decisions from November 4, 2015 to December 16, 2026. Environmental organizations objected to 15 of them. So did Indigenous participants. Labour organizations objected to only four. But objecting and deciding turned out to be different things. Fourteen proposals ended: public authorities refused or struck down nine, and developers walked away from the other five.
+I examined 17 Canadian projects that drew objections, following decisions from November 4, 2015 to December 16, 2026. Environmental organizations opposed 15 of them or asked for changes. So did Indigenous participants. Labour organizations did so on only four. But objecting and deciding turned out to be different things. Fourteen proposals ended: public authorities refused or struck down nine, and developers walked away from the other five.
 
 I chose these projects because they drew objections, so they cannot show how often opposition stops projects across Canada. I included earlier events where they help explain a decision.
 
 ## Key Findings
 
 - Across the 17 Canadian projects I examined, 14 proposals ended. Ministers or cabinets had the final say on six, developers on five, and a regulator, a tribunal and a court on one each.
-- Opponents had the clearest effect in three cases. A community vote led one developer to drop its site, and two legal challenges cancelled an approval.
+- Opponents had the clearest effect in three cases, where their own action led directly to the ending. A community vote at Kincardine led the developer to drop its site. Legal challenges at Ostrander Point and Clyde River each cancelled an approval, and neither project regained it.
 - I traced 16 objections to 12 decisions across 10 projects. No labour objection was among them.
 
 ## Results
@@ -34,7 +34,7 @@ The table groups the projects by how they ended. Northern Gateway appears with t
 
 [Project records and outcomes](data/clean/outcomes.csv) · [Who intervened and how](data/clean/mechanisms.csv) · [Decisions and construction records](data/clean/approvals.csv)
 
-The Trans Mountain expansion and Coastal GasLink both entered commercial service in 2024. I counted each project once, so Trans Mountain appears here even though a court overturned its first approval. {{A163,A306,D042}}
+The Trans Mountain expansion and Coastal GasLink both entered commercial service in 2024. I counted each project once, so Trans Mountain appears here even though a court overturned its first approval. {{A163,A306,D042}} Northern Pulp closed an operating mill, so it is not among the 14 proposals that ended.
 
 ### How did opponents influence decisions?
 
@@ -63,28 +63,30 @@ On January 27, 2017, a new panel set aside its predecessors’ decisions and ord
 
 The developers withdrew their applications on October 5, 2017, and the National Energy Board then closed the hearing record. {{D267,D276}} Their letter cited uncertainty about the scope, timing and cost of the regulatory review. {{D267}} Opponents changed that review. Whether they ended the project is a claim the records don’t settle.
 
-The remaining cases show the same gap between objecting and deciding.
+Ten other cases show the same gap between objecting and deciding. The two pipelines whose approvals a court overturned, and the Mary River mine, follow in the next sections.
 
-| Project | Who objected, and what decided the outcome |
+| Project | Who objected, and how it ended |
 | --- | --- |
 | **Ajax** mine | The Stk’emlúpsemc te Secwépemc Nation withheld consent. British Columbia’s ministers cited its assessment when they refused the mine. {{B300,B306,B305}} |
 | **Morrison** mine | Lake Babine Nation asked the province to end its review. British Columbia’s ministers refused the mine over unresolved risks to fish and water. {{B695,B720,B727}} |
-| **Grassy Mountain** mine | The Alberta Wilderness Association and the Grassy Mountain Group argued that the developer understated risks to trout. The review panel agreed and denied the mine over risks to water and fish. {{B021,B022,B027,B028}} |
-| **Kiggavik** mine | The Baker Lake Hunters and Trappers Organization warned that the studies could go out of date. Federal ministers declined to approve the mine because it had no firm start date, and left the developer free to reapply. {{B349,B373,B573,B577}} |
+| **Grassy Mountain** mine | The Alberta Wilderness Association and the Grassy Mountain Group argued that the developer understated risks to trout. Federal fisheries scientists raised similar concerns. The review panel agreed and denied the mine over risks to water and fish. {{B021,B022,B023,B027,B028}} |
+| **Kiggavik** mine | In 2015, before the period I studied, the Baker Lake Hunters and Trappers Organization warned that the studies could go out of date. In 2016, federal ministers declined to approve the mine because it had no firm start date, and left the developer free to reapply. {{B349,B373,B573,B577}} |
 | **Énergie Saguenay** gas terminal | Équiterre and the Innu councils of Essipit, Mashteuiatsh and Pessamit opposed the terminal. Quebec’s cabinet refused it. {{C008,C015,C025}} |
 | **Frontier** oil sands mine | Kátł’odeeche First Nation, the Alberta Wilderness Association and the Union of BC Indian Chiefs urged Ottawa to reject the mine. {{D466,D508,D509}} Teck withdrew its application before Cabinet could decide, citing a wider conflict over energy, climate and Indigenous rights. {{D517,D522}} |
-| **Pacific NorthWest LNG** gas terminal | The Gitanyow Hereditary Chiefs asked for wider consultation, and the federal agency extended it. {{D307,D332}} Ottawa approved the terminal. PETRONAS and its partners cancelled it over low prices and changes in the industry. {{D348,D349,D358}} |
+| **Pacific NorthWest LNG** gas terminal | The Gitanyow Hereditary Chiefs asked for wider consultation, and the federal agency extended it after several communities raised concerns. {{D307,D332}} Ottawa approved the terminal. PETRONAS and its partners cancelled it over low prices and changes in the industry. {{D348,D349,D358}} |
 | **Keystone XL** pipeline | The Indigenous Environmental Network, North Coast Rivers Alliance and others won a U.S. court order halting work, which an appeals court later lifted. {{D115,D123,D127}} TC Energy ended the project after the U.S. president revoked its border permit. {{D153,D157}} |
 | **Coastal GasLink** pipeline | Unist’ot’en and Gitdumt’en checkpoints restricted access, and one section started about two months late. {{D018,D055,D020}} A court dismissed the Wet’suwet’en Treaty Office Society’s challenge, and the pipeline opened. {{D028,D030,D042}} |
-| **Northern Pulp** mill | Pictou Landing First Nation asked for a fuller assessment of a new wastewater plant, and the province required one. {{C116,C121}} The mill’s own schedule already missed the legal deadline to stop using Boat Harbour. {{C102,C110}} It stopped making pulp. {{C125}} |
+| **Northern Pulp** mill | A 2014 blockade by Pictou Landing First Nation led the province to promise a legal deadline for ending wastewater treatment at Boat Harbour. {{C104,C105,C102}} The mill’s own schedule had its new treatment plant opening after that deadline. {{C110}} The Nation also asked for a fuller assessment of the new plant, and the province required one. {{C116,C121}} The mill stopped making pulp in January 2020. {{C125}} |
 
 **I put more blame on opponents than the official decisions do.** A company can sign its own withdrawal letter and still have been worn down. When a developer quits after its opponents have tied the project up in challenges, I hold those opponents responsible. That is my judgment. The records can show the order of events, but they cannot prove why a company gave up.
 
-That view fits two of the five developer exits. Challenges to the Energy East panel restarted the hearing, and the developers left citing uncertainty about its scope, timing and cost. {{D247,D292,D267}} Lawsuits halted work on Keystone XL in 2018, although TC Energy ended it only after losing its border permit in 2021. {{D115,D123,D153,D157}} The strongest answer to my view is that these challenges had some merit: the panel members did step aside, and a judge did find fault with the U.S. review.
+That view fits two of the five developer exits. Challenges to the Energy East panel restarted the hearing, and the developers left citing uncertainty about its scope, timing and cost. {{D247,D292,D267}} Keystone XL is the weaker example. Lawsuits halted work in 2018 until an appeals court lifted the order in 2019, after a new permit replaced the old one. TC Energy ended the project only after losing its border permit in 2021. {{D115,D123,D127,D153,D157}} The strongest counterargument, I think, is that these challenges had some merit. The panel members did step aside, and a judge sent the U.S. decision back for a reasoned explanation. {{D122}}
 
-My view does not fit the other three. Ontario Power Generation kept a promise, PETRONAS and its partners blamed prices, and Teck pointed to climate policy. {{C231,D358,D517}} Nor did I find a blockade that stopped any of the 17 projects. The checkpoints on Coastal GasLink cost it time, and it opened anyway. {{D020,D042}}
+My view does not fit the other three. Ontario Power Generation kept a promise, PETRONAS and its partners blamed prices, and Teck pointed to a wider conflict over energy, climate and Indigenous rights. {{C231,D358,D517}} No blockade on record ended any of the 14 proposals either. Checkpoints on Coastal GasLink contributed to a delay of about two months on one section, and the pipeline opened anyway. {{D020,D042}}
 
-**I could trace 16 objections to 12 decisions across 10 projects.** I counted a shared ruling once and kept only documented links to Canadian decisions within the period. Indigenous participants had a hand in nine of those decisions and environmental organizations in five, with two counted for both. Labour organizations had none. [Requests](data/participants.csv) · [Decisions and reasons](data/rulings-reviewed.csv) · [How the count changes](data/decisions.csv)
+The best case for blaming a blockade is Northern Pulp, then an operating mill. The 2014 blockade by Pictou Landing First Nation led to the deadline that the mill’s new treatment plant was not scheduled to meet. {{C104,C105,C102,C110}} The province set that deadline in law, and the Nation did not order the mill to close. But without the blockade, I doubt the mill would have faced it.
+
+**I could trace 16 objections to 12 decisions across 10 projects.** I counted a shared ruling once and kept only documented links where the objection and the Canadian decision both fell within the period and the result was clear. The ten projects are Ajax, Clyde River, Energy East, Grassy Mountain, Kincardine, Mary River, Northern Gateway, Northern Pulp, Ostrander Point and Trans Mountain. Indigenous participants had a hand in nine of those decisions and environmental organizations in five, with two counted for both. Labour organizations had none. Unifor shared in the Northern Gateway court win, for instance, but it had filed its challenge in 2014, so I did not count it. {{A050,A039}} [Requests](data/participants.csv) · [Decisions and reasons](data/rulings-reviewed.csv) · [How the count changes](data/decisions.csv)
 
 ### Why did Northern Gateway and Trans Mountain end differently?
 
@@ -110,14 +112,14 @@ An objection did not always mean “no”. The Coldwater Indian Band favoured a 
 
 ### What would Bill C-39 change?
 
-Bill C-39 sorts federal pipeline applications by how much **new right of way** they need, not by total length. Below 300 km, the Canada Energy Regulator’s Commission decides. At 300 km or more, the Commission sends a report to the minister, and Cabinet directs approval or dismissal. The bill also sets deadlines for both. It received royal assent on December 16, 2026, but these rules take effect only once an order brings them into force. Applications the regulator deemed complete before that date stay under the earlier rules. {{C39-HISTORY,C39-TEXT}}
+Bill C-39 sorts federal pipeline applications by how much **new right of way** they need, not by total length. Below 300 km, the Canada Energy Regulator’s Commission decides. At 300 km or more, the Commission sends a report to the minister, and Cabinet directs approval or dismissal. The bill also sets deadlines for both, which can be extended, including for consultation with Indigenous peoples. It received royal assent on December 16, 2026, but these rules take effect only once an order brings them into force. Applications the regulator deems complete before they take effect stay under the earlier rules. {{C39-HISTORY,C39-TEXT}}
 
 The new deadlines do not cover the mines, wind farm or waste site discussed here, and they do not remove the Crown’s duty to consult Indigenous peoples. A failure to meet that duty helped undo the first approvals of Northern Gateway and Trans Mountain. {{A039,A159}} [Pipeline decision rules and exceptions](data/clean/legislation.csv)
 
 ## Conclusion
 
-Who stops Canadian projects? In the cases I studied, it was usually a minister, a cabinet or the company itself. Environmental groups and Indigenous participants objected to most of them, but an objection ended a proposal only when someone with authority acted on it. At Kincardine, that was a company keeping its promise. At Ostrander Point and Clyde River, it was a tribunal and a court. I would also hold opponents responsible for wearing down the developers of Energy East and Keystone XL, though the records cannot prove it.
+Who stops Canadian projects? In the cases I studied, it was usually a minister, a cabinet or the company itself. Environmental groups and Indigenous participants objected to most of them, but an objection ended a proposal only when someone with authority acted on it. At Kincardine, that was a company keeping its promise. At Ostrander Point and Clyde River, it was a tribunal and a court. I would also hold opponents responsible for tying up Energy East and Keystone XL in challenges, though the records cannot prove that this is why the developers quit.
 
-I started with a question: should Canadians worry more about concentrating power in a federal government they elect, or about leaving it with stakeholders they can’t? These cases complicate the choice. Ministers and cabinets already had the final say on six of the 14 proposals that ended. Unelected bodies had it on three, and companies on five. Opponents never held it themselves. What they had was the right to be heard, and the courts when they weren’t.
+This began with a worry about giving Ottawa more control. Should Canadians be more concerned about concentrating power in a federal government they elect, or about leaving it with stakeholders they cannot elect? These cases complicate the choice. Ministers and cabinets already had the final say on six of the 14 proposals that ended, three federal and three provincial. Ottawa later refused two of the provincial ones as well. Unelected bodies had the final say on three, and companies on five. Opponents never held it themselves. What they had was the right to be heard, and the courts when they weren’t.
 
 *Artificial intelligence tools helped collect records, check calculations, and draft, translate and review this article. No independent human peer review has taken place. [Methods and limitations](methods.md) · [Full research report](report.md)*
