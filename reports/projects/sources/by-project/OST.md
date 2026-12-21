@@ -26,6 +26,8 @@ The approval covers nine wind turbines with a combined capacity of 22.5 megawatt
 
 The tribunal considered proposed safeguards and revoked approval for the wind farm.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [Ostrander Point, 2016, ¶144](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=48>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ontario Environmental Review Tribunal, 2016, ¶72](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=26>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ostrander Point, 2016, ¶130](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=44>)
@@ -104,6 +106,8 @@ The tribunal considered proposed safeguards and revoked approval for the wind fa
 [Court of Appeal for Ontario](<https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf>) · 2015-04-20
 
 The appeal court restored the finding of serious and irreversible harm to Blanding’s turtles and returned the remedy to the tribunal.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [2015 ONCA 269, ¶101](<https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf#page=32>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2015 ONCA 269, ¶101](<https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf#page=32>)
 

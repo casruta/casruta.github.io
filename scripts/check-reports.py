@@ -1,4 +1,4 @@
-"""Apply the pinned five-section harness to both rendered editions."""
+"""Validate both rendered editions with the chosen site publication format."""
 import json
 from pathlib import Path
 import sys
@@ -25,7 +25,7 @@ if __name__ == "__main__":
     drafts = json.load(sys.stdin)
     for draft in drafts:
         try:
-            check(draft["text"], draft["lang"])
+            check(draft["text"], draft["lang"], draft.get("format"))
         except ValueError as error:
             sys.exit(f'{draft["path"]} ({draft["lang"]}): {error}')
     if {d["lang"] for d in drafts if d["path"] == f"/posts/{PIPELINES}/"} != {"en", "fr"}:

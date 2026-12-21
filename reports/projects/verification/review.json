@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "status": "reviewed",
-  "scope": "Archive review of 17 December and independent AI reviews of the bilingual article, figures and cited evidence on 18 December 2026. No human peer review.",
+  "scope": "Existing source and data archive reviews retained. Independent review of revised English and French timeline editions on 21 December 2026; no human peer review.",
   "sitemap_review": "18 December 2026. The independent AI verifier checked the French sitemap change. It omits pages marked noindex and leaves the published article, translations, citations and evidence unchanged. The separate review draft is outside this archive.",
   "reviews": {
     "sources": {
@@ -29,7 +29,7 @@
     "docs/analysis/tools/check_readability.py": "c345293bbca140a03e04150983d9dd4dbe203c42a581ace4c60b9f96bf70bfc0",
     "docs/analysis/tools/check_semantics.py": "5a679d318ec162f85edfe82a5eea997a76daa35b540a8ca35ea954a895a66517",
     "docs/analysis/tools/check_structure.py": "e1ca96e9d51e34781c8faf444615c571062c41ddd302534fd61289073b772295",
-    "reports/projects/README.md": "08f87479f52f62c7e907b9c352175c7186e9f4ec3ce054ec1ca7edad790ab8fe",
+    "reports/projects/README.md": "a98276415f956d86df663aa5050e4af9129233aabc71c9ad8c1885d43587e4e1",
     "reports/projects/check.py": "a6e0a5d5d07c88b80a4949fca623f0feeace165c07f0d00b1666f6ff6a7f17d8",
     "reports/projects/data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "reports/projects/data/clean/approvals.csv": "52cfbe494df419eb2dbd56cf32424ab69991a75687cb201d1df9e91c95bf1c68",
@@ -61,16 +61,18 @@
     "reports/projects/data/time.csv": "f3daa1f6e87084ac4f2c960b38427b17bd945c0550ef163c71335e0fc0f19df8",
     "reports/projects/guide.md": "04a1936d493227bfc1f5db43c6c7df6cf1dc2ddf1b142fecca8148d157cea06b",
     "reports/projects/methods.md": "0695afc2169e31f1db15c894ed9b4cb05ab7faabf5217defba4c29b2d8c75e68",
-    "reports/projects/narrative/README.md": "1127b259aec4863366c703f1d5f170e1f746504b9d81bbe1792cb188a0d6540a",
-    "reports/projects/narrative/article.py": "7cf3d98147b156f7139ee774c42603b9a991b06ba48d6a759b116af0fb8b988b",
-    "reports/projects/narrative/en.md": "4126ab73fababd8f31e582ecfd3d2b5059e606e6f0d55fd43d4c43de66a76d3c",
+    "reports/projects/narrative/README.md": "883199ed4388802953f25aaa199726b8eb1e9217aec933850a15ef807cddf39f",
+    "reports/projects/narrative/argument.md": "45561d734ce9e95f40b882c993a4f4a7fc60c8019386fb783bf26f5bb11cad0c",
+    "reports/projects/narrative/article.py": "8fa34e5befd7e87c3471d9dec263f5ae6f458bac4ac7ec3e896d11deba0631c9",
+    "reports/projects/narrative/en.md": "d0a1010569d2e4f446b3baf4b0720dfc8b6fce090572b880523bee59b4205f04",
     "reports/projects/narrative/extra.csv": "4059e6bfea45292c3cb89be94f3831f4f2a5bed57e3429fd88bcb5ae77a764aa",
-    "reports/projects/narrative/fr.md": "08c038a6ff9ea2b873b7525580ad632f55121796d5a54412d7a478cfcaaac061",
+    "reports/projects/narrative/fr.md": "1b782460d8cf723d3e7254a75f115baece4aee2cde9dcb500aa54c1e8377a503",
     "reports/projects/narrative/labels.csv": "41a07578553c17551d2d4f0d97daa037ca8cb5aec91c18d49f673927848415f9",
-    "reports/projects/narrative/outline.json": "daf25fea314c1c915de2c3debc534dec6f99dacbae7f40972b654f68d3821851",
-    "reports/projects/narrative/resolutions.json": "9ff444b0bb530680226301a7800e87f38bda4a9b7517d6a703bfac2ba15cc04f",
+    "reports/projects/narrative/original-opening.md": "98374a114d8c80ffadc695491032f6cacfcef2d8487adf5e2fbdf6245fdff9b5",
+    "reports/projects/narrative/outline.json": "62ff7c4a5d6d4630e95246352c2c077261079d3be1a56de0663b268f4dcd49fb",
+    "reports/projects/narrative/resolutions.json": "c10b1d09bbc77be06104ed3719b288674e6c7dd1d30ce68b718f04d86e02ee40",
     "reports/projects/report.md": "237614d7e0bcf7525863dc049735c492646c2fdafe846976e721dd2d02ec30d5",
-    "reports/projects/review.json": "030f6b884d0eafedd05d14d32028edf073d133475284d7352c52a2e1ecc9e198",
+    "reports/projects/review.json": "8b94433ccfe067e5be4a297695f0580a4c6f6f4f7b87b2eaa9710b9eb61923de",
     "reports/projects/sources/build.py": "b874c947d7cc8122045376407b99aab893260175341f9ff1db99fb676617f4f8",
     "reports/projects/sources/introductions.csv": "d9835a33f7906696b1a6bb5205bd85c4437491b0301cf8f2b9ee52afbb708acd",
     "reports/projects/sources/passages.csv": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb",
@@ -85,29 +87,29 @@
     "reports/projects/verification/validation.py": "3224b1db808256403916569c1caaf1967c385d65a8a37e1cf106da9674a2a666",
     "reports/projects/verification/web.py": "13cd47a3da05165c7f9bd7c7f7cd336bbc38c6fae1c5effdb327fefd4846bb0a",
     "scripts/french.js": "990ceb00e62d3463bc458cbc2e7527e39819756a14cd87d8a56474a91a1e536c",
-    "scripts/report_outline.py": "ee7a3b4ce57d89a2e0a19cc024d6e6c3899893c31394c1cb8c8536a9282bfe58",
-    "src/js/report.js": "588ee340ae124dd26a3a1b98139c463f2ddfb150d30ef348997f0aaa8d9646b1",
+    "scripts/report_outline.py": "243f26be0036907a25b6e072b808fd94ab18b7a631bccb1bef9db2c428cce727",
+    "src/js/report.js": "e0ad829f3354963af8421dd57e4974ca678422ec69dab66a566a9d9d88ba032a",
     "src/js/research.js": "b713cfcc8397a1d845832e120c3fac2274792e0e5e6e467cdea220343a1dd429",
     "src/research.njk": "b849b058dc9559fc723b569f7ff18fcfb68e1f86c57db2d61e2d893fa5bb2c37",
-    "translations/projects.fr.json": "d0261603addb9674fc9550a35e299ccdc2763dc9ec5e6fdbc93ed497a6a15667",
+    "translations/projects.fr.json": "8c8b8ad5a6cb097e3827cf83c73bd642526184a6ef902f171beed865889a7cd5",
     "translations/ui.fr.json#research": "c448128e6901790405f64bb12767a5b09e4ca198798149f91024f9a3fe8f5ca7"
   },
   "editorial_review": {
-    "reviewer": "authority_review",
+    "reviewer": "Independent AI reader (harness)",
     "result": "pass",
-    "scope": "Opening sentences and bilingual attribution of three overturned approvals and six refusals, checked against original decisions."
+    "scope": "Read the case timelines and opening-to-ending logic in both exact editions. Verified date and scope statements are clear, and chart counts are correctly characterized."
   },
   "title_review": {
-    "reviewer": "authority_review",
+    "reviewer": "Independent AI source verifier (article)",
     "result": "pass",
-    "scope": "English and French research page titles, Ajax letter display title and original metadata, B300 and B301 excerpts and article citation."
+    "scope": "The headline qualifies the documented result as applying to only some proposals. The article distinguishes court remedies, review changes, company exits and Cabinet choices."
   },
   "narrative": {
-    "reader": "Independent AI reader (c39_reader)",
-    "verifier": "Independent AI source verifier (c39_verification)",
+    "reader": "Independent AI reader (harness)",
+    "verifier": "Independent AI source verifier (article)",
     "figures": "graphics (AI)",
-    "rendering": "Local Chromium at 375 and 1280 pixels",
+    "rendering": "See the automated bilingual site checks; prior Chromium sizes pertain to the December 18 edition.",
     "notes": "See review/reading.md and verification/review-report.md for the readings, corrections, source checks and limits."
   },
-  "structure_review": "18 December 2026. The English and French narrative editions use the shared five-section validator. The reader checked both openings and full drafts. The verifier checked the revised findings against the retained evidence. The separate historical report and its original validator remain unchanged."
+  "structure_review": "21 December 2026. This article opts into the results-first four-section format in both languages. The historical full report and source records are unchanged."
 }

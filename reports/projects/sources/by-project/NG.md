@@ -30,6 +30,8 @@ The application specifies design capacity for the proposed oil and condensate pi
 
 The court found consultation inadequate, set aside federal approval and sent the matter back to Cabinet.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [2016 FCA 187, paras. 343–344](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=189>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2016 FCA 187, paras. 343–344](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=189>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, para. 69](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=99>)
@@ -146,6 +148,8 @@ The Board confirmed dismissal of the application and ended work on the project.
 [Governor in Council](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>) · 2016-12-10
 
 Cabinet directed the Board to dismiss Northern Gateway’s application after the court set aside the earlier approval.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [P.C. 2016-1047](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [P.C. 2016-1047](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>)
 
