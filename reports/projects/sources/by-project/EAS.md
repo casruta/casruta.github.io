@@ -67,10 +67,6 @@ The hearing panel stepped aside and suspended the hearing pending replacement.
 
 The new panel voided earlier procedural decisions and restarted review while retaining the applications.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [National Energy Board, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [National Energy Board, 2017, p. 3](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 2](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
@@ -121,13 +117,9 @@ The new panel voided earlier procedural decisions and restarted review while ret
 
 The applicants cited uncertainty over scope, time and cost when withdrawing their applications.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
 
 **D267** · English p. 1, penultimate paragraph and jurisdiction
 

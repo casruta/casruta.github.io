@@ -27,7 +27,7 @@
   text-underline-offset: 0.16em;
 }
 .post-content > details[open] summary { margin-block-end: 0.6em; }
-.post-content #what-happened-to-the-17-projects ~ table :is(th, td):nth-child(2) {
+.post-content #what-happened-to-the-17-projects ~ table:first-of-type :is(th, td):nth-child(2) {
   text-align: center;
   width: 1%;
   white-space: nowrap;

@@ -15,8 +15,8 @@ export const reports = {
     repo: "casruta.github.io",
     directory: "reports/projects/",
     slug: "canadian-development-projects",
-    title: "Canadian projects: Indigenous and environmental challenges stopped some proposals",
-    fr: "Projets canadiens : des recours autochtones et environnementaux ont fait échouer certains projets",
+    title: "Canadian projects: Public authorities stopped nine of 14 failed proposals",
+    fr: "Projets canadiens : les autorités publiques ont bloqué neuf des 14 propositions qui ont échoué",
     hashtags: ["alberta", "canada", "energy"],
   },
   police: {

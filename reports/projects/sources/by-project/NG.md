@@ -30,10 +30,6 @@ The application specifies design capacity for the proposed oil and condensate pi
 
 The court found consultation inadequate, set aside federal approval and sent the matter back to Cabinet.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [2016 FCA 187, paras. 343–344](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=189>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2016 FCA 187, paras. 343–344](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=189>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, para. 69](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=99>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, paras. 325–332](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=185>)
@@ -43,6 +39,8 @@ The court found consultation inadequate, set aside federal approval and sent the
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, para. 347](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=190>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, paras. 333–341](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=187>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [2016 FCA 187, paras. 343–344](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=189>)
 
 **A025** · paras. 1–8, consolidation and administrative law (PDF p. 73)
 
@@ -149,8 +147,6 @@ The Board confirmed dismissal of the application and ended work on the project.
 
 Cabinet directed the Board to dismiss Northern Gateway’s application after the court set aside the earlier approval.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [P.C. 2016-1047](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [P.C. 2016-1047](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>)
 
 **A017** · Canada Gazette, Part I, vol. 150, December 10, first recital and explanatory note, Background
@@ -170,23 +166,6 @@ Cabinet directed the Board to dismiss Northern Gateway’s application after the
 - [Project outcome · NG](../../data/outcomes.csv) · A017, A080, A081 — Dismissed the application after the Court of Appeal removed approval and Cabinet chose rejection.
 - [Request · R2-03](../../data/participants.csv) · A017 — Gitxaala Nation · Federal approval and certificates · 2016-06-23
 - [Evidence review · R2-03](../../data/reviews.csv) · A017 — Gitxaala Nation · The judgment granted A-437-14 on June 23, 2016. The majority found deficient Crown dialogue, quashed the direction and remitted the matter. Cabinet could dismiss or reconsider after consultation. Shared relief does not establish that this applicant was indispensable.
-
-## A050 · Recorded entry(ies) for A-442-14
-
-[Federal Court of Appeal](<https://www.fca-caf.ca/en/pages/hearings/recorded-entries?cn=A-442-14>) · Court file through 2016-06-30
-
-Unifor filed in October 2014, before the study period, even though the court ruled during it.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Court file A-442-14, 2014–2016](<https://www.fca-caf.ca/en/pages/hearings/recorded-entries?cn=A-442-14>)
-
-**A050** · Additional information, filing date and initial notice in recorded entries
-
-> Notice of application and 2 copies with regard to Judicial Review (s.28) filed on 03-OCT-2014
-
-**Use in the analysis**
-
-- [Request · R2-06](../../data/participants.csv) · A050 — Unifor · Federal approval and certificates · 2016-06-23
-- [Evidence review · R2-06](../../data/reviews.csv) · A050 — Unifor · The court upheld Unifor’s standing and granted A-442-14 (A050 entry 32, paras. 69, 84, 87, 343–344). Its certificate appeal A-517-14 also succeeded. The common order quashed Cabinet’s direction for inadequate Crown consultation and allowed reconsideration. The reasons do not establish reliance on a distinct union argument.
 
 ## G005 · Public Interest Benefit Evaluation of the Enbridge Northern Gateway Pipeline Project, Update and Reply Evidence, B83-4, A2V1R8, July 2012
 
@@ -621,6 +600,21 @@ The environmental groups filed for judicial review in October 2014.
 - [Request · R2-05](../../data/participants.csv) · A048 — ForestEthics Advocacy Association, Living Oceans Society and Raincoast Conservation Foundation · Federal approval and certificates · 2016-06-23
 - [Evidence review · R2-05](../../data/reviews.csv) · A048 — ForestEthics Advocacy Association, Living Oceans Society and Raincoast Conservation Foundation · The court upheld standing and granted the coalition’s A-440-14 (A048 entry 37, paras. 69, 84, 87, 343–344). Its report challenge A-56-14 failed and its certificate appeal A-514-14 succeeded. The common consultation defect justified quashing and remittal. No separate coalition argument is shown to have secured the result.
 - [Evidence review · R2-07](../../data/reviews.csv) · A048 — ForestEthics Advocacy Association, Living Oceans Society and Raincoast Conservation Foundation · The court dismissed A-56-14 because the panel report could not be challenged independently. The docket records refusal of Supreme Court leave on February 9, 2017. Relief on the Cabinet order was a separate proceeding.
+
+## A050 · Recorded entry(ies) for A-442-14
+
+[Federal Court of Appeal](<https://www.fca-caf.ca/en/pages/hearings/recorded-entries?cn=A-442-14>) · Court file through 2016-06-30
+
+Unifor filed in October 2014, before the study period, even though the court ruled during it.
+
+**A050** · Additional information, filing date and initial notice in recorded entries
+
+> Notice of application and 2 copies with regard to Judicial Review (s.28) filed on 03-OCT-2014
+
+**Use in the analysis**
+
+- [Request · R2-06](../../data/participants.csv) · A050 — Unifor · Federal approval and certificates · 2016-06-23
+- [Evidence review · R2-06](../../data/reviews.csv) · A050 — Unifor · The court upheld Unifor’s standing and granted A-442-14 (A050 entry 32, paras. 69, 84, 87, 343–344). Its certificate appeal A-517-14 also succeeded. The common order quashed Cabinet’s direction for inadequate Crown consultation and allowed reconsideration. The reasons do not establish reliance on a distinct union argument.
 
 ## A052 · Recorded entry(ies) for A-56-14
 

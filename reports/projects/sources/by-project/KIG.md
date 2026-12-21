@@ -10,9 +10,9 @@ Ministers agreed in July 2016 and left the door open to a new application with a
 
 The board examined whether evidence would still be current by the time uranium mining began.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Nunavut Impact Review Board, 2015, PDF p. 43](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967#page=43>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Nunavut Impact Review Board, 2015, PDF p. 43](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967#page=43>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Nunavut Impact Review Board, 2015, PDF p. 315](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967#page=315>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Nunavut Impact Review Board, 2015, PDF p. 315](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967#page=315>)
 
 **B348** · PDF p. 43, §1.8, submissions framing start-date issue
 
@@ -67,9 +67,9 @@ The board examined whether evidence would still be current by the time uranium m
 
 Ministers accepted the board’s recommendation against proceeding without a firmer construction schedule.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Federal ministers, 2016, PDF p. 1](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=304213&applicationid=123967#page=1>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Federal ministers, 2016, PDF p. 1](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=304213&applicationid=123967#page=1>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Federal ministers, 2016, PDF p. 3](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=304213&applicationid=123967#page=3>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Federal ministers, 2016, PDF p. 3](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=304213&applicationid=123967#page=3>)
 
 **B572** · PDF p. 1, Operative paragraph
 

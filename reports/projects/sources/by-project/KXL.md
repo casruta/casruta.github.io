@@ -100,38 +100,6 @@ President Biden revoked the border permit on 20 January 2021.
 - [Evidence review · R2-30](../../data/reviews.csv) · D153 — Indigenous Environmental Network · The joint plaintiffs in 17-29 and 17-31 secured vacatur of the 2017 record of decision and a construction injunction. Deficient analysis and an unexplained policy reversal were separate grounds. Earlier relief was narrower. A partial stay allowed specified pipe handling. A replacement permit and mootness led to dissolution and judgment vacatur. The 2021 revocation was separate.
 - [Evidence review · R2-31](../../data/reviews.csv) · D153 — Rosebud Sioux Tribe and Fort Belknap Indian Community · In 18-118 the court denied a preliminary injunction and a temporary restraining order (page 22), citing unresolved merits and insufficient harm evidence. The parties then stipulated to dismissal without prejudice. No final treaty ruling followed. The separate executive revocation preceded dismissal.
 
-## D158 · CER continues oversight role of KXL
-
-[Canada Energy Regulator](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>) · 2021-01-25
-
-The Canadian regulator reports that crews had already installed about 150 km of pipe.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Canada Energy Regulator, 2021](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>)
-
-**D158** · Canadian construction status at end of 2020, last project paragraph
-
-> about 150 km of pipe installed on that impacted right of way.
-
-**Use in the analysis**
-
-- [Project outcome · KXL](../../data/outcomes.csv) · D158 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
-
-## D156 · TC Energy reports record earnings again in 2020
-
-[TC Energy Corporation](<https://www.tcenergy.com/announcements/2021/2021-02-18-tc-energy-reports-record-earnings-again-in-2020/>) · 2021-02-18
-
-TC Energy links suspension of work to revocation of the permit.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, February 2021](<https://www.tcenergy.com/announcements/2021/2021-02-18-tc-energy-reports-record-earnings-again-in-2020/>)
-
-**D156** · Liquids Pipelines, Keystone XL, action following January 20 decision
-
-> As a result, we suspended the advancement of the Keystone XL pipeline project and ceased capitalizing costs
-
-**Use in the analysis**
-
-- [Project outcome · KXL](../../data/outcomes.csv) · D156 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
-
 ## D157 · TC Energy confirms termination of Keystone XL Pipeline Project
 
 [TC Energy Corporation](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>) · 2021-06-09
@@ -176,6 +144,34 @@ TC Energy describes an 830,000 barrel per day pipeline from Alberta to Nebraska.
 **Use in the analysis**
 
 - [Project outcome · KXL](../../data/outcomes.csv) · D141 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
+
+## D158 · CER continues oversight role of KXL
+
+[Canada Energy Regulator](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>) · 2021-01-25
+
+The Canadian regulator reports that crews had already installed about 150 km of pipe.
+
+**D158** · Canadian construction status at end of 2020, last project paragraph
+
+> about 150 km of pipe installed on that impacted right of way.
+
+**Use in the analysis**
+
+- [Project outcome · KXL](../../data/outcomes.csv) · D158 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
+
+## D156 · TC Energy reports record earnings again in 2020
+
+[TC Energy Corporation](<https://www.tcenergy.com/announcements/2021/2021-02-18-tc-energy-reports-record-earnings-again-in-2020/>) · 2021-02-18
+
+TC Energy links suspension of work to revocation of the permit.
+
+**D156** · Liquids Pipelines, Keystone XL, action following January 20 decision
+
+> As a result, we suspended the advancement of the Keystone XL pipeline project and ceased capitalizing costs
+
+**Use in the analysis**
+
+- [Project outcome · KXL](../../data/outcomes.csv) · D156 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
 
 ## D116 · Native American and Environmental Groups File Lawsuit to Overturn President Trump’s Keystone XL Pipeline Permit
 

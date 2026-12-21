@@ -1,6 +1,8 @@
 # Decision trail for the Canadian projects article
 
-**Question.** Which Indigenous or environmental interventions changed decisions on these selected Canadian projects, when did the decision change, and when did a proposal actually end? The public article leads with the decisions, and the [full report](../report.md) and [methods](../methods.md) retain the broader record.
+**Question.** Which Indigenous or environmental interventions changed decisions on these selected Canadian projects, when did the decision change, and when did a proposal actually end? The public article opens with the author’s question, answers it with the count of who ended each proposal, and then tells the clearest cases. The [full report](../report.md) and [methods](../methods.md) retain the broader record.
+
+**Who ended the 14 proposals.** Ministers or cabinets had the final say on six: Ajax, Morrison, Kiggavik, Mary River Phase 2, Énergie Saguenay and Northern Gateway. Developers ended five: Kincardine, Energy East, Frontier, Pacific NorthWest LNG and Keystone XL. A joint panel acting as the Alberta Energy Regulator ended Grassy Mountain, Ontario’s Environmental Review Tribunal ended Ostrander Point and the Supreme Court of Canada ended Clyde River. This count comes from the decision makers in the [outcomes table](../data/clean/outcomes.csv). It differs from the public table, which places Northern Gateway with the overturned approvals.
 
 **Finding.** Some interventions stopped proposals. Others altered a hearing, an approval or one work section without demonstrating who caused a later cancellation. These 17 selected cases cannot establish national rates or represent the federal list of designated projects of national interest.
 

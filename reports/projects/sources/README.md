@@ -1,4 +1,4 @@
-# Sources: Canadian projects: Indigenous and environmental challenges stopped some proposals
+# Sources: Canadian projects: Public authorities stopped nine of 14 failed proposals
 
 [Article](../README.md) · [Methods](../methods.md) · [Source index](../data/sources.csv) · [File guide](../guide.md)
 
