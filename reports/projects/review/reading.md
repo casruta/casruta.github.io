@@ -19,6 +19,8 @@ The source verifier worked offline from the register, excerpts and data tables. 
 
 The verifier recomputed the outcomes, the 16 objections, 12 decisions and 10 projects, and the chart totals, and confirmed that the French matches. The final check passed. After it, one sentence in the conclusion changed to wording that both reviewers had proposed ("Unelected bodies had the final say on three").
 
+**Later correction, same day.** The article had said the author's view did not fit Pacific NorthWest LNG, whose owners blamed prices. News reports outside the project data describe three federal court challenges and an occupation of the proposed site. The paragraph now mentions them, links to the [argument map](../narrative/argument.md), and says they were not counted. The same reader and verifier first returned "fix first" because the sentence cited no source. Both passed the corrected paragraph in English and French. The verifier worked from summaries of the news pages, not the pages themselves.
+
 **Limits.** The verifier used excerpts, locators and review notes, not the original documents. The word "blockade" comes from the C104 locator and item R1-22. Nobody checked the author's personal statements in the introduction.
 
 ## December 21, 2026: timeline edition
