@@ -2,7 +2,7 @@
 
 ## Introduction
 
-En 2020, Ontario Power Generation a renoncé à son projet de dépôt de déchets radioactifs à Kincardine après le vote défavorable de la Nation ojibwée de Saugeen. En 2016, le Tribunal de l’environnement de l’Ontario a annulé l’autorisation du parc éolien d’Ostrander Point à la suite du recours de naturalistes de la région. Dans un cas, une entreprise a tenu sa promesse; dans l’autre, un tribunal a révoqué une autorisation. {{C208,C226,C228,C231,C332,C345}}
+En 2020, Ontario Power Generation a renoncé à son projet de dépôt de déchets radioactifs à Kincardine après le vote défavorable de la Nation ojibwée de Saugeen. {{C208,C226,C228,C231}} Le groupe de conservation local Prince Edward County Field Naturalists a contesté l’autorisation du parc éolien d’Ostrander Point. {{C332}} Le Tribunal de l’environnement de l’Ontario l’a annulée en 2016. {{C345}} Dans un cas, une entreprise a tenu sa promesse; dans l’autre, un tribunal a révoqué une autorisation.
 
 D’autres interventions ont modifié un examen sans mettre fin au projet. Stratégies Énergétiques et l’Association québécoise de lutte contre la pollution atmosphérique ont contribué à faire reprendre l’examen d’Énergie Est, mais les promoteurs ont ensuite retiré leurs demandes sans attribuer ce retrait à une intervention précise. La distinction vaut aussi pour Northern Gateway et Trans Mountain : la Cour d’appel fédérale a annulé les deux autorisations, mais le Cabinet n’a rejeté que Northern Gateway. {{D247,D292,D267,A039,A081,A163,A180}}
 

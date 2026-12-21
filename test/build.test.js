@@ -102,14 +102,20 @@ describe("Blog build", () => {
 
     it("opens each C-39 edition with named groups and documented decisions", () => {
       const expected = [
-        ["", /Ontario Power Generation.*Kincardine.*2020.*Saugeen Ojibway Nation.*2016.*Ostrander Point/],
-        ["/fr", /2020.*Ontario Power Generation.*Kincardine.*Nation ojibwée de Saugeen.*2016.*Ostrander Point/],
+        ["", /Ontario Power Generation.*Kincardine.*2020.*Saugeen Ojibway Nation.*Ostrander Point.*2016/],
+        ["/fr", /2020.*Ontario Power Generation.*Kincardine.*Nation ojibwée de Saugeen.*Ostrander Point.*2016/],
       ];
       for (const [locale, chronology] of expected) {
         const doc = read(locale + "/posts/canadian-development-projects/index.html");
         const article = doc.querySelector(".post-content");
         const opening = article.querySelector("#introduction + p");
         assert.match(opening.textContent, chronology);
+        assert.match(opening.textContent, locale
+          ? /groupe de conservation local Prince Edward County Field Naturalists a contesté l’autorisation du parc éolien d’Ostrander Point/
+          : /Prince Edward County Field Naturalists, a local conservation group, appealed the Ostrander Point wind farm approval/);
+        const ostrander = [...opening.querySelectorAll("a")].find(a => a.href.startsWith("https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/"));
+        assert.ok(ostrander?.textContent.includes("Ostrander Point"));
+        assert.ok([...opening.querySelectorAll("a")].some(a => a.href.startsWith("https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf")));
         assert.ok(opening.querySelector('a[href^="https://"]'));
         assert.deepEqual([...article.querySelectorAll(":scope > h2")].map(node => node.id),
           ["introduction", "key-findings", "results", "conclusion"]);

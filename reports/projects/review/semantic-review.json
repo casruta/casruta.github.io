@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "a98276415f956d86df663aa5050e4af9129233aabc71c9ad8c1885d43587e4e1",
-    "fr": "287d531d76a48d5befeb72b61c9a674f8e2fcdeec6c5850a9ee5924ae6ed7286",
+    "en": "d4f65af9bebd777670f1b1e6895058997faee44b5c2f49cb6159dc8d8e9c598b",
+    "fr": "250e3867f013ff4b208af80e1ce51e901c73a07f5787eb8d410b27bb1d9f94b3",
     "lexicon": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
     "passages": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb"
   },
   "reader": {
     "name": "Independent AI reader (harness)",
     "decision": "pass",
-    "notes": "Opponents made a documented difference where a community vote activated the developer’s commitment or a legal challenge persuaded a tribunal. A restarted review or overturned approval does not itself establish who caused a cancellation. Checked the exact bilingual paragraphs, dated decisions, limits, and figure counts."
+    "notes": "Opponents made a documented difference where a community vote activated the developer’s commitment or a legal challenge persuaded a tribunal. A restarted review or overturned approval does not itself establish who caused a cancellation. Checked the exact bilingual paragraphs, dated decisions, limits, and figure counts. The first-mention clarification names the local conservation organization in each language and distinguishes the appeal from the 2016 tribunal decision."
   },
   "verifier": {
     "name": "Independent AI source verifier (article)",
     "decision": "pass",
-    "notes": "Checked the dated decision sequence and causal attribution for Kincardine, Ostrander Point, Clyde River, Grassy Mountain, Northern Gateway, Trans Mountain, Energy East, Coastal GasLink and Frontier. Cross-checked the use of Bill C-39 as prospective context only. No blanket Indigenous veto, lost approval as sole company-exit cause, or national-rate estimate inferred."
+    "notes": "Checked the dated decision sequence and causal attribution for Kincardine, Ostrander Point, Clyde River, Grassy Mountain, Northern Gateway, Trans Mountain, Energy East, Coastal GasLink and Frontier. Cross-checked the use of Bill C-39 as prospective context only. No blanket Indigenous veto, lost approval as sole company-exit cause, or national-rate estimate inferred. Rechecked the narrow first-mention change in both editions: the Prince Edward County Field Naturalists appealed, and the tribunal revoked the approval. The two linked decisions are adjacent to the respective claims."
   }
 }

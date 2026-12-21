@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Ontario Power Generation dropped its proposed nuclear waste site at Kincardine in 2020 after the Saugeen Ojibway Nation voted against it. In 2016, Ontario’s Environmental Review Tribunal revoked the Ostrander Point wind farm approval after local naturalists challenged it. Those two cases show how opponents helped stop proposals: one company honoured a promise; one tribunal withdrew an approval. {{C208,C226,C228,C231,C332,C345}}
+Ontario Power Generation dropped its proposed nuclear waste site at Kincardine in 2020 after the Saugeen Ojibway Nation voted against it. {{C208,C226,C228,C231}} The Prince Edward County Field Naturalists, a local conservation group, appealed the Ostrander Point wind farm approval. {{C332}} Ontario’s Environmental Review Tribunal revoked it in 2016. {{C345}} Those two cases show how opponents helped stop proposals: one company honoured a promise; one tribunal withdrew an approval.
 
 Other interventions changed a review without ending the project. Stratégies Énergétiques and the Association québécoise de lutte contre la pollution atmosphérique helped secure a restart of the Energy East review, but the developers later withdrew and did not identify an outside group as decisive. The same distinction matters for Northern Gateway and Trans Mountain: the Federal Court of Appeal overturned both approvals, but Cabinet rejected only Northern Gateway. {{D247,D292,D267,A039,A081,A163,A180}}
 
