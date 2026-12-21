@@ -10,14 +10,11 @@ export function reportData(key) {
   const source = readReport(key);
   const text = blogEdition(key, source);
   const translations = JSON.parse(readFileSync("translations/" + key + ".fr.json", "utf8"));
-  // The local projects report already verifies both editions in verify:projects.
   // Use the exact upstream snapshot read here, without a second network request.
-  if (!directory) {
-    const drafts = { en: text, fr: translateDraft(key, text, translations) };
-    execFileSync("python3", ["-B", "scripts/check-mirror.py", key], {
-      input: JSON.stringify(drafts), stdio: ["pipe", "inherit", "inherit"],
-    });
-  }
+  const drafts = { en: text, fr: translateDraft(key, text, translations) };
+  execFileSync("python3", ["-B", "scripts/check-mirror.py", key], {
+    input: JSON.stringify(drafts), stdio: ["pipe", "inherit", "inherit"],
+  });
   return {
     title, hashtags,
     reportKey: key,

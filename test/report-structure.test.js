@@ -14,9 +14,8 @@ test("runs the pinned harness's positive and negative outline tests", () => {
 
 test("all report revisions use the current outline", () => {
   const check = data => needsOutline({ inputPath: "./src/posts/new.md", data });
-  // Both of these published snapshots used to bypass validation.
+  // This published snapshot used to bypass validation.
   assert.equal(check({ reportKey: "weather", reportHash: "eef2bd89af7807aced424102d8b6a87d6bd41db8547886c5b0552036c99a8e9f" }), true);
-  assert.equal(check({ reportKey: "projects", reportHash: "cd0fc857d0f2a047c1725b2d7f810f50d32655c83358da6e021177c59bdb4f21" }), true);
   assert.equal(check({ reportKey: "another" }), true);
   assert.equal(check({ researchReport: true, authorship: "human-written" }), true);
   assert.equal(check({ authorship: "ai-assisted" }), true);

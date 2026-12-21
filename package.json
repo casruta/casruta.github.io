@@ -8,9 +8,6 @@
     "profile:style": "python3 -B docs/analysis/tools/build_style_profile.py",
     "review:ai": "node scripts/review-ai.js",
     "setup:ai": "node scripts/review-ai.js --prepare",
-    "verify:projects": "python3 -B reports/projects/verification/validation.py",
-    "prebuild": "npm run verify:projects",
-    "pretest": "npm run verify:projects",
     "build": "eleventy",
     "test": "node --test test/*.test.js"
   },

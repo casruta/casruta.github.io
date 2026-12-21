@@ -1,33 +1,10 @@
-// The source library and external bookmarks use the original English fragments
+// External bookmarks use the original English fragments
 // in both editions. Keep those targets outside the new table of contents.
 const reportBookmarks = {
   introduction: ["abstract"],
   data: ["data-sources", "statistical-methods"],
   conclusion: ["disclosures"],
 };
-const projectBookmarks = {
-  ...reportBookmarks,
-  conclusion: [...reportBookmarks.conclusion, "data", ...reportBookmarks.data],
-  "what-happened-to-the-17-projects": [
-    "nine-proposals-stopped-by-public-authorities",
-    "ministers-quebecs-cabinet-and-the-alberta-energy-regulator-refused-six-proposals",
-    "three-withdrawals-and-two-cancellations", "five-developer-withdrawals",
-    "two-pipelines-and-a-mill", "energy-east", "grassy-mountain",
-  ],
-  "who-opposed-the-projects-and-why": [
-    "who-supported-or-opposed-these-projects", "support-and-opposition",
-  ],
-  "how-did-opponents-influence-decisions": [
-    "when-did-an-objection-stop-a-project",
-    "two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals",
-    "responsibility-for-the-14-outcomes", "objections-that-influenced-decisions", "kincardine",
-  ],
-  "why-did-northern-gateway-and-trans-mountain-end-differently": [
-    "why-did-two-pipeline-rulings-end-differently", "northern-gateway", "trans-mountain",
-  ],
-  "what-would-bill-c-39-change": ["bill-c-39"],
-};
-
 export function renderReport(markdownIt, text, repo, translations, directory = "") {
   const source = "https://github.com/casruta/" + repo + "/blob/main/" + directory;
   const raw = "https://raw.githubusercontent.com/casruta/" + repo + "/main/" + directory;
@@ -60,14 +37,6 @@ export function renderReport(markdownIt, text, repo, translations, directory = "
         if (!image && child.type !== "link_open") continue;
         const attr = image ? "src" : "href";
         const url = child.attrGet(attr);
-        // In the article, open the matching browsable table. The original CSV
-        // remains available in the README and from the table's download link.
-        const table = directory === "reports/projects/" && !image &&
-          url?.match(/^data\/clean\/([a-z]+)\.csv$/);
-        if (table) {
-          child.attrSet(attr, "data/#" + table[1]);
-          continue;
-        }
         if (url && !/^(#|\/\/|[a-z][\w+.-]*:)/i.test(url)) {
           const base = image ? raw : url.endsWith("/") ? source.replace("/blob/", "/tree/") : source;
           child.attrSet(attr, new URL(url, base).href);
@@ -83,21 +52,8 @@ export function renderReport(markdownIt, text, repo, translations, directory = "
   let body = md.render(text.slice(heading[0].length))
     .replace(/<p>&lt;details&gt;\s*&lt;summary&gt;([^<>]+)&lt;\/summary&gt;<\/p>/g, "<details><summary>$1</summary>")
     .replace(/<p>&lt;\/details&gt;<\/p>/g, "</details>");
-  const projects = directory === "reports/projects/";
-  const bookmarks = projects ? projectBookmarks : reportBookmarks;
-  if (projects) {
-    // Relative URLs keep the article and its research pages in the same language.
-    const tools = translations
-      ? '<nav class="research-mobile" aria-label="Documents de recherche"><a href="data/">Données</a><a href="sources/">Sources</a></nav>'
-      : '<nav class="research-mobile" aria-label="Research material"><a href="data/">Data</a><a href="sources/">Sources</a></nav>';
-    body = body.replace('<h2 id="key-findings">', tools + '$&');
-    // Style parenthetical references, including the punctuation. Leave ordinary
-    // inline links and accessible data downloads at the surrounding text size.
-    body = body.replace(/\(<a href="https:[^"]+">[^<]*\b\d{4}[^<]*<\/a>(?:\s*[,;·]\s*<a href="https:[^"]+">[^<]+<\/a>)*\)/g,
-      '<span class="citation">$&</span>');
-  }
   body = body.replace(/<h[23] id="([^"]+)">/g, (heading, slug) => {
-    const aliases = Object.hasOwn(bookmarks, slug) ? bookmarks[slug] : [];
+    const aliases = Object.hasOwn(reportBookmarks, slug) ? reportBookmarks[slug] : [];
     return heading + aliases.filter(id => !ids.has(id)).map(id => `<span id="${id}"></span>`).join("");
   });
   if (pending) body = "<p><em>Certains passages récemment modifiés sont encore en anglais.</em></p>" + body;

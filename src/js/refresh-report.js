@@ -3,8 +3,6 @@ import { renderReport } from "./report.js";
 
 export async function refreshReport() {
   const { reportKey, reportRepo, reportHash, reportDirectory = "" } = document.querySelector("[data-report-hash]").dataset;
-  // The project article, clean tables and library ship together after verification.
-  if (reportKey === "projects") return;
   const raw = "https://raw.githubusercontent.com/casruta/" + reportRepo + "/main/" + reportDirectory;
   const response = await fetch(raw + "README.md", {
     cache: "no-cache", credentials: "omit", signal: AbortSignal.timeout(3500)
