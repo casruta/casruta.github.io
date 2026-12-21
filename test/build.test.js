@@ -78,58 +78,26 @@ describe("Blog build", () => {
   describe("English and French editions", () => {
     const read = file => new JSDOM(readFileSync(join(SITE, file), "utf8")).window.document;
 
-    it("publishes the five-section pipeline report with both sets of citations and bookmarks", () => {
-      const path = "/posts/" + pipelineSlug + "/";
-      const en = read(path + "index.html");
-      const fr = read("/fr" + path + "index.html");
-      const citations = doc => [...doc.querySelectorAll(".post-content .citation a")]
-        .map(a => a.href.replace("casruta.github.io/fr/posts/", "casruta.github.io/posts/"));
-      assert.match(en.querySelector("h1").textContent, /Which Indigenous groups/);
-      assert.match(fr.querySelector("h1").textContent, /Quels groupes autochtones/);
-      assert.equal(new Set(citations(en)).size, 41);
-      assert.deepEqual(citations(fr), citations(en));
-      for (const [doc, headings] of [[en, reportSections], [fr, frenchSections]]) {
-        const article = doc.querySelector(".post-content");
-        assert.deepEqual([...article.querySelectorAll("h2")].map(h => h.textContent), headings);
-        assert.equal(article.querySelectorAll("#key-findings + ul > li").length, 3);
-        assert.deepEqual([...article.querySelectorAll("h2,h3")].map(h => h.id), [
-          "introduction", "key-findings", "data", "results", "northern-gateway",
-          "trans-mountain", "delays", "coastal-gaslink", "energy-east", "conclusion",
-        ]);
-        assert.deepEqual([...article.querySelectorAll("h3")].map(h => h.id),
-          ["northern-gateway", "trans-mountain", "delays", "coastal-gaslink", "energy-east"]);
-      }
-      const body = en.querySelector(".post-content").cloneNode(true);
-      body.querySelectorAll("h2, h3, .citation, p:last-child em").forEach(el => el.remove());
-      const words = body.textContent.trim().split(/\s+/).length;
-      assert.ok(words >= 700 && words <= 800, words + " words of English prose");
-      for (const prefix of ["", "/fr"]) {
-        const link = 'a[href="' + prefix + path + '"]';
-        assert.ok(read(prefix + "/ai-assisted/index.html").querySelector(link));
-        assert.ok(read(prefix + "/archive/index.html").querySelector(link));
-        const feed = readFileSync(join(SITE, prefix, "feed.xml"), "utf8");
-        assert.ok(feed.includes("https://casruta.github.io" + prefix + path));
-      }
-    });
-
-    it("shows five top-level contents links with the case studies inside Results", async () => {
-      for (const prefix of ["", "/fr"]) {
-        const path = prefix + "/posts/" + pipelineSlug + "/";
-        const html = readFileSync(join(SITE, path, "index.html"), "utf8");
-        const { window } = new JSDOM(html, { url: "https://casruta.github.io" + path, runScripts: "outside-only" });
-        try {
-          window.matchMedia = () => ({ matches: false });
-          window.eval(readFileSync(join(SITE, "js/main.js"), "utf8"));
-          await new Promise(resolve => window.document.addEventListener("DOMContentLoaded", resolve));
-          const links = selector => [...window.document.querySelectorAll(selector)].map(a => a.hash);
-          assert.deepEqual(links(".toc > ol > li > a"),
-            ["#introduction", "#key-findings", "#data", "#results", "#conclusion"]);
-          assert.deepEqual(links('.toc a[href="#results"] + ol a'),
-            ["#northern-gateway", "#trans-mountain", "#delays", "#coastal-gaslink", "#energy-east"]);
-        } finally {
-          window.close();
+    it("redirects the retired pipeline article without listing it in either edition", () => {
+      const slugPath = "/posts/" + pipelineSlug + "/";
+      for (const [lang, prefix] of [["en", ""], ["fr", "/fr"]]) {
+        const retired = prefix + slugPath;
+        const target = prefix + "/posts/canadian-development-projects/";
+        const doc = read(retired + "index.html");
+        assert.equal(doc.documentElement.lang, lang);
+        assert.equal(doc.querySelector('meta[name="robots"]').content, "noindex");
+        assert.equal(doc.querySelector('meta[http-equiv="refresh"]').content, "0; url=" + target);
+        assert.equal(doc.querySelector("main a, body a").getAttribute("href"), target);
+        assert.equal(doc.querySelector(".post-content"), null);
+        for (const page of ["index.html", "archive/index.html", "ai-assisted/index.html"]) {
+          const listing = read(prefix + "/" + page);
+          assert.equal(listing.querySelector('a[href="' + retired + '"]'), null, page);
+          listing.defaultView.close();
         }
+        assert.ok(!readFileSync(join(SITE, prefix, "feed.xml"), "utf8").includes(retired));
+        doc.defaultView.close();
       }
+      assert.ok(!readFileSync(join(SITE, "sitemap.xml"), "utf8").includes(slugPath));
     });
 
     it("opens each C-39 edition with named groups and documented decisions", () => {
@@ -157,7 +125,7 @@ describe("Blog build", () => {
     it("checks attribution and single-author voice in every published research article", t => {
       const dir = mkdtempSync(join(tmpdir(), "article-review-"));
       t.after(() => rmSync(dir, { recursive: true, force: true }));
-      const articles = { ...reports, pipelines: { slug: pipelineSlug } };
+      const articles = reports;
       for (const [key, { slug }] of Object.entries(articles)) {
         for (const lang of ["en", "fr"]) {
           const doc = read((lang === "fr" ? "/fr" : "") + "/posts/" + slug + "/index.html");
@@ -717,7 +685,7 @@ describe("Blog build", () => {
         const xml = readFileSync(join(SITE, prefix, "feed.xml"), "utf8");
         const feed = new JSDOM(xml, { contentType: "application/xml" });
         const entries = [...feed.window.document.querySelectorAll("entry")];
-        for (const slug of [...Object.values(reports).map(r => r.slug), pipelineSlug]) {
+        for (const slug of Object.values(reports).map(r => r.slug)) {
           const path = prefix + "/posts/" + slug + "/";
           const entry = entries.find(e => new URL(e.querySelector("id").textContent).pathname === path);
           assert.ok(entry, path);

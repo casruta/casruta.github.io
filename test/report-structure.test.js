@@ -38,9 +38,9 @@ test("checks the rendered French and English articles before deployment", t => {
   const run = (content, translation) => {
     writeFileSync(join(output, "fr", "index.html"), translation);
     checkReports({ dir: { output }, results: [{
-      inputPath: "./src/posts/indigenous-pipeline-challenges.md",
+      inputPath: "./src/posts/research-example.md",
       outputPath: join(output, "index.html"),
-      url: "/posts/indigenous-pipeline-challenges/",
+      url: "/posts/research-example/",
       data: { researchReport: true }, content,
     }] });
   };
