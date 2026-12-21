@@ -123,6 +123,27 @@ describe("Blog build", () => {
       assert.match(archived, /Un point d’accord inattendu entre la droite et la gauche canadiennes a piqué ma curiosité./);
     });
 
+    it("keeps the Energy East hearing decision separate from the developers’ withdrawal", () => {
+      for (const [locale, order, exit, closure] of [
+        ["", /January 27, 2017.*ordered the hearing to start again.*August 23/s,
+          /October 5, 2017.*developers withdrew.*scope, timing and cost/s, /board closed the hearing record/],
+        ["/fr", /27 janvier 2017.*décidé de reprendre l’audience.*23 août/s,
+          /5 octobre 2017.*promoteurs ont retiré.*portée, au calendrier et au coût/s, /Office a clos le dossier d’audience/],
+      ]) {
+        const doc = read(locale + "/posts/canadian-development-projects/index.html");
+        const paragraphs = [...doc.querySelectorAll(".post-content p")];
+        const withdrawal = paragraphs.find(node => exit.test(node.textContent));
+        assert.ok(withdrawal, locale);
+        const hearing = withdrawal.previousElementSibling;
+        assert.match(hearing.textContent, order);
+        assert.match(withdrawal.textContent, closure);
+        assert.ok(withdrawal.querySelector('a[href*="Download/3336063"]'));
+        assert.ok(withdrawal.querySelector('a[href*="/archive/energy-east/"]'));
+        assert.doesNotMatch(withdrawal.textContent, /did not identify|ne désignait/i);
+        doc.defaultView.close();
+      }
+    });
+
     it("checks attribution and single-author voice in every published research article", t => {
       const dir = mkdtempSync(join(tmpdir(), "article-review-"));
       t.after(() => rmSync(dir, { recursive: true, force: true }));

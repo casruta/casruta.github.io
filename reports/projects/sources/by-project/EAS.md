@@ -141,6 +141,30 @@ The applicants cited uncertainty over scope, time and cost when withdrawing thei
 - [Group action · A-c3295e7ff7af](../../data/actions.csv) · D268 — Wolastoq Grand Chief Spasaqsit Possesom · Welcomed the decision and cited risks to waterways, fish and people.
 - [Group action · A-c85b4cbabd70](../../data/actions.csv) · D268 — Indigenous Climate Action and Indigenous Environmental Network · Welcomed the withdrawal and credited organizing by First Nations.
 
+## D276 · CER – ARCHIVED – Energy East and Eastern Mainline Projects
+
+[Canada Energy Regulator](<https://www.cer-rec.gc.ca/en/applications-hearings/view-applications-projects/archive/energy-east/>) · 2024-01-11
+
+The regulator confirms closure of the hearing record.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Canada Energy Regulator archive, 2024](<https://www.cer-rec.gc.ca/en/applications-hearings/view-applications-projects/archive/energy-east/>)
+
+**D276** · Status, filing A86594
+
+> the hearing record is now closed
+
+**D277** · Project description, conversion, construction and terminals
+
+> a 4,500-kilometre pipeline proposed to carry 1.1 million barrels of crude oil per day
+
+**Use in the analysis**
+
+- [Group action · A-03c5bd430bb9](../../data/actions.csv) · D276 — United Association of Journeymen and Apprentices of the Plumbing and Pipefitting Industry of the United States and Canada · Signed the construction memorandum and publicly defended the proposal.
+- [Group action · A-2a1ba75311de](../../data/actions.csv) · D276 — Labourers International Union of North America · Signed the construction memorandum and emphasized the benefits of the agreement.
+- [Group action · A-63d1c84cf12d](../../data/actions.csv) · D276 — International Union of Operating Engineers · Signed the construction memorandum and emphasized the benefits of the agreement.
+- [Group action · A-b7634d5ecd50](../../data/actions.csv) · D276 — Teamsters Canada · Signed the construction memorandum and emphasized the benefits of the agreement.
+- [Project outcome · EAS](../../data/outcomes.csv) · D277 — Withdrew the applications. The earlier motions led to a hearing restart.
+
 ## D257 · Letter of Comment, Energy East and Eastern Mainline List of Issues and EA Scope, A83994-1
 
 [Nipissing First Nation](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3283281>) · 2017-05-30
@@ -215,27 +239,6 @@ The Board included upstream and downstream emissions in its review and explained
 - [Group action · A-71344420812b](../../data/actions.csv) · D260, D261 — Centre québécois du droit de l’environnement · Reiterated opposition, welcomed proposed indirect emissions review and recommended detailed upstream coverage.
 - [Evidence review · R2-26](../../data/reviews.csv) · D260, D261 — Centre québécois du droit de l’environnement · The draft already contemplated indirect emissions. The Board included incremental upstream, downstream and third-party electricity emissions in public interest and environmental review, citing public interest and governmental action. Neither reliance on CQDE nor adoption of its detailed approach is shown.
 
-## D274 · First Nations organizing leads to TransCanada Ending Its East Energy East Pipeline and Eastern Mainline proposals. – Indigenous Environmental Network
-
-[Indigenous Climate Action and Indigenous Environmental Network](<https://www.ienearth.org/first-nations-organizing-leads-to-transcanada-ending-its-east-energy-east-pipeline-and-eastern-mainline-proposals/>) · 2017-10-05
-
-Indigenous Climate Action credited First Nations organizing for the withdrawal. This is the group’s interpretation.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Indigenous Climate Action & Indigenous Environmental Network, 2017](<https://www.ienearth.org/first-nations-organizing-leads-to-transcanada-ending-its-east-energy-east-pipeline-and-eastern-mainline-proposals/>)
-
-**D274** · Headline, joint response and first statement
-
-> First Nations organizing leads to TransCanada Ending
-
-**D275** · Statement by Wolastoq Grand Chief Spasaqsit Possesom
-
-> Energy East Project was a major concern for the safety of our waterways
-
-**Use in the analysis**
-
-- [Group action · A-c85b4cbabd70](../../data/actions.csv) · D274 — Indigenous Climate Action and Indigenous Environmental Network · Welcomed the withdrawal and credited organizing by First Nations.
-- [Group action · A-c3295e7ff7af](../../data/actions.csv) · D275 — Wolastoq Grand Chief Spasaqsit Possesom · Welcomed the decision and cited risks to waterways, fish and people.
-
 ## D270 · TransCanada Announces Termination of Energy East Pipeline and Eastern Mainline Projects
 
 [TransCanada Corporation](<https://www.tcenergy.com/announcements/2017/2017-10-05-transcanada-anounces-termination-of-energy-east-pipeline-and-eastern-mainline-projects/>) · 2017-10-05
@@ -249,28 +252,6 @@ TransCanada announced termination of the projects after reviewing changed circum
 **Use in the analysis**
 
 - [Project outcome · EAS](../../data/outcomes.csv) · D270 — Withdrew the applications. The earlier motions led to a hearing restart.
-
-## D276 · CER – ARCHIVED – Energy East and Eastern Mainline Projects
-
-[Canada Energy Regulator](<https://www.cer-rec.gc.ca/en/applications-hearings/view-applications-projects/archive/energy-east/>) · 2024-01-11
-
-The regulator confirms closure of the hearing record.
-
-**D276** · Status, filing A86594
-
-> the hearing record is now closed
-
-**D277** · Project description, conversion, construction and terminals
-
-> a 4,500-kilometre pipeline proposed to carry 1.1 million barrels of crude oil per day
-
-**Use in the analysis**
-
-- [Group action · A-03c5bd430bb9](../../data/actions.csv) · D276 — United Association of Journeymen and Apprentices of the Plumbing and Pipefitting Industry of the United States and Canada · Signed the construction memorandum and publicly defended the proposal.
-- [Group action · A-2a1ba75311de](../../data/actions.csv) · D276 — Labourers International Union of North America · Signed the construction memorandum and emphasized the benefits of the agreement.
-- [Group action · A-63d1c84cf12d](../../data/actions.csv) · D276 — International Union of Operating Engineers · Signed the construction memorandum and emphasized the benefits of the agreement.
-- [Group action · A-b7634d5ecd50](../../data/actions.csv) · D276 — Teamsters Canada · Signed the construction memorandum and emphasized the benefits of the agreement.
-- [Project outcome · EAS](../../data/outcomes.csv) · D277 — Withdrew the applications. The earlier motions led to a hearing restart.
 
 ## D231 · Nipissing First Nation set to develop position on TransCanada’s Energy East Pipeline – Anishinabek News
 
@@ -432,3 +413,22 @@ The Board allowed the applicants to respond.
 
 - [Group action · A-bc9c4e033062](../../data/actions.csv) · D254 — Grand Council Treaty #3 · Opposed the applicants’ extra reply period.
 - [Group action · A-7b6baca4c14a](../../data/actions.csv) · D255, D256 — Grand Council Treaty #3 · Asked for an extension to July 5 to respond to the applicants and others.
+
+## D274 · First Nations organizing leads to TransCanada Ending Its East Energy East Pipeline and Eastern Mainline proposals. – Indigenous Environmental Network
+
+[Indigenous Climate Action and Indigenous Environmental Network](<https://www.ienearth.org/first-nations-organizing-leads-to-transcanada-ending-its-east-energy-east-pipeline-and-eastern-mainline-proposals/>) · 2017-10-05
+
+Indigenous Climate Action credited First Nations organizing for the withdrawal. This is the group’s interpretation.
+
+**D274** · Headline, joint response and first statement
+
+> First Nations organizing leads to TransCanada Ending
+
+**D275** · Statement by Wolastoq Grand Chief Spasaqsit Possesom
+
+> Energy East Project was a major concern for the safety of our waterways
+
+**Use in the analysis**
+
+- [Group action · A-c85b4cbabd70](../../data/actions.csv) · D274 — Indigenous Climate Action and Indigenous Environmental Network · Welcomed the withdrawal and credited organizing by First Nations.
+- [Group action · A-c3295e7ff7af](../../data/actions.csv) · D275 — Wolastoq Grand Chief Spasaqsit Possesom · Welcomed the decision and cited risks to waterways, fish and people.

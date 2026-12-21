@@ -4,9 +4,9 @@
 
 Ontario Power Generation dropped its proposed nuclear waste site at Kincardine in 2020 after the Saugeen Ojibway Nation voted against it. {{C208,C226,C228,C231}} The Prince Edward County Field Naturalists, a local conservation group, appealed the Ostrander Point wind farm approval. {{C332}} Ontario’s Environmental Review Tribunal revoked it in 2016. {{C345}} Those two cases show how opponents helped stop proposals: one company honoured a promise; one tribunal withdrew an approval.
 
-Other interventions changed a review without ending the project. Stratégies Énergétiques and the Association québécoise de lutte contre la pollution atmosphérique helped secure a restart of the Energy East review, but the developers later withdrew and did not identify an outside group as decisive. The same distinction matters for Northern Gateway and Trans Mountain: the Federal Court of Appeal overturned both approvals, but Cabinet rejected only Northern Gateway. {{D247,D292,D267,A039,A081,A163,A180}}
+Stratégies Énergétiques and the Association québécoise de lutte contre la pollution atmosphérique asked all three members of the Energy East hearing panel to step aside. A new panel ordered the hearing to start again, and the developers later withdrew their applications. {{D247,D292,D267}} In two other pipeline cases, the Federal Court of Appeal overturned the approvals for Northern Gateway and Trans Mountain. Cabinet rejected Northern Gateway and reapproved Trans Mountain. {{A039,A081,A163,A180}}
 
-These are 17 selected Canadian projects that drew objections. The review follows decisions from November 4, 2015 to December 16, 2026, with some earlier events needed to explain what happened. These cases cannot show how often opposition stops projects across Canada. I did not select them from Ottawa’s formal list of projects of national interest.
+I examined 17 Canadian projects that drew objections, following decisions from November 4, 2015 to December 16, 2026. I included earlier events where they help explain those decisions.
 
 ## Key Findings
 
@@ -45,13 +45,11 @@ The Supreme Court of Canada unanimously quashed the authorization on July 26, 20
 
 At **Grassy Mountain**, the review panel explained which evidence persuaded it. The Alberta Wilderness Association and the Grassy Mountain Group argued that the coal developer underestimated the combined risks to westslope cutthroat trout. Federal fisheries scientists raised similar concerns. The panel agreed the company understated the risks. On June 17, 2021, acting as the Alberta Energy Regulator, it denied the mine applications over risks to water and fish. {{B021,B022,B023,B027,B028}}
 
-Energy East shows what can happen when opponents change the review but the developers retain the decision to proceed. The timeline documents the review restart and the withdrawal. It does not establish that one caused the other.
-
 On **Energy East**, all three National Energy Board panel members stepped aside on September 9, 2016. Stratégies Énergétiques and the Association québécoise de lutte contre la pollution atmosphérique had asked all three to do so. Transition Initiative Kenora had challenged two members, Jacques Gauthier and Lyne Mercier, over a meeting with Jean Charest, a paid adviser to TransCanada. {{D241,D242,D247}}
 
-On January 27, 2017, the new panel set aside its predecessors’ decisions and kept the application open. {{D250,D292}} Nipissing First Nation wanted the board to consider emissions from producing and consuming oil. The Centre québécois du droit de l’environnement called for a fuller accounting of methane leaks. On August 23, the board included emissions from production and consumption in its review. {{D257,D258,D261}}
+On January 27, 2017, the new panel set aside its predecessors’ decisions and ordered the hearing to start again, keeping the existing application. {{D250,D292}} Nipissing First Nation wanted the board to consider emissions from producing and using oil. The Centre québécois du droit de l’environnement called for a fuller accounting of methane leaks. On August 23, the board added emissions from oil production and use to the review. {{D257,D258,D261}}
 
-The developers withdrew their applications on October 5, 2017. Indigenous Climate Action and the Indigenous Environmental Network credited First Nations organizing. {{D274}} In the withdrawal letter for Energy East Pipeline Ltd. and TransCanada PipeLines Limited, company counsel Kristine Delkus cited delays, costs and uncertainty about the scope of the review. The letter did not identify the panel restart, the emissions review or any group as decisive. {{D267}}
+On October 5, 2017, the developers withdrew their applications. In their letter, company counsel Kristine Delkus cited uncertainty about the scope, timing and cost of the regulatory review. {{D267}} The board closed the hearing record. {{D276}}
 
 On February 23, 2020, Teck withdrew its application for the **Frontier** oil sands mine before Cabinet could decide. {{D517,D522}} Kátł’odeeche First Nation, the Alberta Wilderness Association and the Union of BC Indian Chiefs had urged Ottawa to reject the mine. {{D466,D508,D509}}
 
@@ -65,13 +63,13 @@ U.S. District Judge Brian Morris halted work on **Keystone XL** in 2018 after th
 
 TC Energy suspended work in January 2021 when U.S. President Joe Biden revoked the border permit. By then, crews had laid about 150 km of pipe in Canada. TC Energy ended the project that June. {{D158,D153,D156,D157}}
 
-On **Coastal GasLink**, the court record describes a delay of about two months in starting work on Section 8. It does not measure any effect on the pipeline’s opening date. Unist’ot’en and Gitdumt’en checkpoints restricted access. Crews missed road surveys and later had to arrange for additional bridges before starting work on that section. {{D018,D055,D020}}
+On **Coastal GasLink**, Unist’ot’en and Gitdumt’en checkpoints restricted access. Crews missed road surveys and later had to arrange for additional bridges. The court record describes a delay of about two months in starting work on Section 8. {{D018,D055,D020}}
 
 Wet’suwet’en hereditary chiefs ordered workers off the territory in 2020. The Wet’suwet’en Treaty Office Society also challenged a five-year extension of the environmental certificate. Justice Norell of the Supreme Court of British Columbia dismissed the petition in 2021. The extension stood. {{D031,D028,D030}}
 
-At **Northern Pulp**, the mill’s own schedule put the start of replacement wastewater treatment months past the legal deadline. Nova Scotia required the mill to stop treating wastewater at Boat Harbour by January 31, 2020. The mill planned to commission the new plant between October and December 2020. {{C102,C110}}
+At **Northern Pulp**, the mill’s own schedule put the start of replacement wastewater treatment months past the legal deadline. Nova Scotia required the mill to stop treating wastewater at Boat Harbour by January 31, 2020. The mill planned to commission the new plant between October and December 2020. {{C102,C110}} Without a way to treat its wastewater, Northern Pulp stopped making pulp on January 12, 2020. {{C125}}
 
-Pictou Landing First Nation asked the province for a fuller assessment of the new plant. Environment Minister Gordon Wilson required one, citing concerns from the First Nation and other reviewers. The additional study alone can’t explain the shutdown. Without a way to treat its wastewater, Northern Pulp stopped making pulp on January 12, 2020. {{C116,C121,C125}}
+Pictou Landing First Nation asked the province for a fuller assessment of the new plant. Environment Minister Gordon Wilson required one, citing concerns from the First Nation and other reviewers. {{C116,C121}}
 
 **I could trace 16 objections to 12 decisions across 10 projects.** I counted a shared ruling once and included only documented links to Canadian decisions where the objection and decision both fell within the period. Four decisions changed the review process and six concerned permits or approvals. The other two were the Mary River board’s recommendation and Ontario Power Generation’s notice to Kincardine. [Requests](data/participants.csv) · [Decisions and reasons](data/rulings-reviewed.csv)
 
@@ -91,13 +89,13 @@ On November 25, Cabinet directed the National Energy Board to dismiss Northern G
 
 The court overturned the Trans Mountain expansion’s first approval on August 30, 2018. Tsleil-Waututh Nation, Raincoast Conservation Foundation, Living Oceans Society and others had challenged it. Justice Dawson wrote the reasons, with Justices de Montigny and Woods concurring. Canada had fallen short on consultation and the National Energy Board had left marine shipping related to the project out of its assessment. {{A144,A159,A163}}
 
-Ottawa resumed consultations and the board reconsidered marine shipping. The board delivered its report on February 22, 2019. On June 18, 2019, Cabinet directed it to issue a new certificate, 292 days after the ruling. That interval measures the time between decisions, not a delay to the eventual opening. {{A163,A175,A180}}
+Ottawa resumed consultations and the board reconsidered marine shipping. The board delivered its report on February 22, 2019. On June 18, 2019, Cabinet directed it to issue a new certificate, 292 days after the court overturned the first approval. {{A163,A175,A180}}
 
 Trans Mountain opened the expanded system on May 1, 2024, increasing capacity between Edmonton and Burnaby from 300,000 to 890,000 barrels a day. {{A306,E001}}
 
 ### What happened to the 17 projects?
 
-Public authorities refused six proposals at the review stage. Three lost their approvals and had not regained them by December 16, 2026. Developers ended five proposals. The table separates approvals, company exits, operating pipelines and a mill closure; it does not assign each outcome to opponents.
+Public authorities refused six proposals at the review stage. Three lost their approvals and had not regained them by December 16, 2026. Developers ended five proposals. The table separates decisions on approvals, company exits, pipelines that entered service and the closure of an operating mill.
 
 | Outcome for 17 selected Canadian projects, Nov. 4, 2015 to Dec. 16, 2026 | Count | Projects |
 | --- | :---: | --- |
@@ -141,7 +139,7 @@ At Morrison, Lake Babine Nation asked the province to end its review. British Co
 
 In 2015, before the period I studied, the Baker Lake Hunters and Trappers Organization warned that the studies for the Kiggavik uranium mine could lose much of their value if construction began 10 or 20 years later. The Nunavut Impact Review Board cited the uncertain start date when it recommended against proceeding. In 2016 federal ministers agreed and left AREVA free to reapply. {{B349,B373,B573,B577}}
 
-In Quebec, Équiterre and the Innu councils of Essipit, Mashteuiatsh and Pessamit opposed the Énergie Saguenay gas terminal. Quebec’s cabinet refused authorization. I could identify who objected and who decided, but the decree gave me no basis to credit any one submission with the refusal. {{C008,C015,C025}}
+In Quebec, Équiterre and the Innu councils of Essipit, Mashteuiatsh and Pessamit opposed the Énergie Saguenay gas terminal. Quebec’s cabinet refused authorization. {{C008,C015,C025}}
 
 ### What would Bill C-39 change?
 
@@ -153,6 +151,6 @@ The certificate deadlines do not cover the mines, wind farm or waste repository 
 
 The clearest cases identify both the group that acted and the institution that made the decision. The Saugeen Ojibway Nation’s vote led a company to honour its promise. At Ostrander Point and Clyde River, opponents persuaded a tribunal or court to revoke an approval. At Grassy Mountain, the Alberta Wilderness Association and the Grassy Mountain Group presented evidence that mattered alongside federal scientists’ findings; the panel made the decision.
 
-The pipeline timelines show why those distinctions matter. Northern Gateway and Trans Mountain lost their first approvals, yet Cabinet rejected one and reapproved the other. Energy East’s opponents secured a fresh review; the public record does not establish who, if anyone outside the companies, caused the withdrawal. To understand who held the power in a given case, identify who made the decision and why rather than counting who objected.
+The pipeline timelines show why those distinctions matter. Northern Gateway and Trans Mountain lost their first approvals, yet Cabinet rejected one and reapproved the other. For Energy East, the hearing panel made the decision to restart the review, and the developers made the decision to withdraw.
 
 *Artificial intelligence tools helped collect records, check calculations, and draft, translate and review this article. No independent human peer review has taken place. [Methods and limitations](methods.md) · [Full research report](report.md)*
