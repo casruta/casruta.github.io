@@ -12,6 +12,8 @@ The plaintiffs asked the court to require withdrawal of the environmental review
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Indigenous Environmental Network et al., 2017, p. 1](<https://www.ienearth.org/wp-content/uploads/2017/03/Complaint_for_Declaratory_and_Injunctive_Relief.pdf>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Indigenous Environmental Network et al., 2017, p. 1](<https://www.ienearth.org/wp-content/uploads/2017/03/Complaint_for_Declaratory_and_Injunctive_Relief.pdf>)
+
 **D115** · Filed stamp and caption p. 1, prayer for relief p. 27, item 3
 
 > Order defendants to withdraw their FSEIS and Project approvals
@@ -29,6 +31,8 @@ The plaintiffs asked the court to require withdrawal of the environmental review
 [U.S. District Court for the District of Montana](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf>) · 2018-11-08
 
 The court halted work pending additional environmental analysis, including oil market and spill risks.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [U.S. District Court, Montana, 2018, p. 54](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [U.S. District Court, Montana, 2018, p. 54](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf>)
 
@@ -83,6 +87,8 @@ President Biden revoked the border permit on 20 January 2021.
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Executive Order 13990, 2021, s. 6(a)](<https://www.govinfo.gov/content/pkg/FR-2021-01-25/pdf/2021-01765.pdf>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Executive Order 13990, 2021, s. 6(a)](<https://www.govinfo.gov/content/pkg/FR-2021-01-25/pdf/2021-01765.pdf>)
+
 **D153** · 86 FR 7041, Executive Order 13990, s. 6(a), January 20 revocation
 
 > The Permit is hereby revoked in accordance with Article 1(1) of the Permit.
@@ -105,6 +111,8 @@ President Biden revoked the border permit on 20 January 2021.
 [TC Energy Corporation](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>) · 2021-06-09
 
 TC Energy announced termination after consulting its partner, the Government of Alberta.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, June 2021](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, June 2021](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>)
 

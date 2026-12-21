@@ -244,6 +244,8 @@ Teck withdrew its application and described investor concerns about climate and 
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Teck, 2020](<https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Teck, 2020](<https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project>)
+
 **D517** · Letter to Minister Wilkinson, opening paragraph
 
 > formally withdraw our regulatory application for the Frontier oil sands project from the federal environmental assessment process

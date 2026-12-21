@@ -4,6 +4,8 @@
 
 **Who ended the 14 proposals.** Ministers or cabinets had the final say on six: Ajax, Morrison, Kiggavik, Mary River Phase 2, Énergie Saguenay and Northern Gateway. Developers ended five: Kincardine, Energy East, Frontier, Pacific NorthWest LNG and Keystone XL. A joint panel acting as the Alberta Energy Regulator ended Grassy Mountain, Ontario’s Environmental Review Tribunal ended Ostrander Point and the Supreme Court of Canada ended Clyde River. This count comes from the decision makers in the [outcomes table](../data/clean/outcomes.csv). It differs from the public table, which places Northern Gateway with the overturned approvals.
 
+**The author’s judgment on responsibility.** The article states, in the first person and labelled as judgment, that opponents bear responsibility when challenges wear a developer down. The author applies it to Energy East and Keystone XL only. It changes no count: the records do not establish that the challenges caused either exit. Kincardine, Pacific NorthWest LNG and Frontier had other documented reasons, and the only recorded checkpoints, on Coastal GasLink, did not stop the pipeline.
+
 **Finding.** Some interventions stopped proposals. Others altered a hearing, an approval or one work section without demonstrating who caused a later cancellation. These 17 selected cases cannot establish national rates or represent the federal list of designated projects of national interest.
 
 | Case and group | Action and decision | Later outcome and causal limit |

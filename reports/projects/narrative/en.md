@@ -78,6 +78,12 @@ The remaining cases show the same gap between objecting and deciding.
 | **Coastal GasLink** pipeline | Unist’ot’en and Gitdumt’en checkpoints restricted access, and one section started about two months late. {{D018,D055,D020}} A court dismissed the Wet’suwet’en Treaty Office Society’s challenge, and the pipeline opened. {{D028,D030,D042}} |
 | **Northern Pulp** mill | Pictou Landing First Nation asked for a fuller assessment of a new wastewater plant, and the province required one. {{C116,C121}} The mill’s own schedule already missed the legal deadline to stop using Boat Harbour. {{C102,C110}} It stopped making pulp. {{C125}} |
 
+**I put more blame on opponents than the official decisions do.** A company can sign its own withdrawal letter and still have been worn down. When a developer quits after its opponents have tied the project up in challenges, I hold those opponents responsible. That is my judgment. The records can show the order of events, but they cannot prove why a company gave up.
+
+That view fits two of the five developer exits. Challenges to the Energy East panel restarted the hearing, and the developers left citing uncertainty about its scope, timing and cost. {{D247,D292,D267}} Lawsuits halted work on Keystone XL in 2018, although TC Energy ended it only after losing its border permit in 2021. {{D115,D123,D153,D157}} The strongest answer to my view is that these challenges had some merit: the panel members did step aside, and a judge did find fault with the U.S. review.
+
+My view does not fit the other three. Ontario Power Generation kept a promise, PETRONAS and its partners blamed prices, and Teck pointed to climate policy. {{C231,D358,D517}} Nor did I find a blockade that stopped any of the 17 projects. The checkpoints on Coastal GasLink cost it time, and it opened anyway. {{D020,D042}}
+
 **I could trace 16 objections to 12 decisions across 10 projects.** I counted a shared ruling once and kept only documented links to Canadian decisions within the period. Indigenous participants had a hand in nine of those decisions and environmental organizations in five, with two counted for both. Labour organizations had none. [Requests](data/participants.csv) · [Decisions and reasons](data/rulings-reviewed.csv) · [How the count changes](data/decisions.csv)
 
 ### Why did Northern Gateway and Trans Mountain end differently?
@@ -110,7 +116,7 @@ The new deadlines do not cover the mines, wind farm or waste site discussed here
 
 ## Conclusion
 
-Who stops Canadian projects? In the cases I studied, it was usually a minister, a cabinet or the company itself. Environmental groups and Indigenous participants objected to most of them, but an objection ended a proposal only when someone with authority acted on it. At Kincardine, that was a company keeping its promise. At Ostrander Point and Clyde River, it was a tribunal and a court.
+Who stops Canadian projects? In the cases I studied, it was usually a minister, a cabinet or the company itself. Environmental groups and Indigenous participants objected to most of them, but an objection ended a proposal only when someone with authority acted on it. At Kincardine, that was a company keeping its promise. At Ostrander Point and Clyde River, it was a tribunal and a court. I would also hold opponents responsible for wearing down the developers of Energy East and Keystone XL, though the records cannot prove it.
 
 I started with a question: should Canadians worry more about concentrating power in a federal government they elect, or about leaving it with stakeholders they can’t? These cases complicate the choice. Ministers and cabinets already had the final say on six of the 14 proposals that ended. Unelected bodies had it on three, and companies on five. Opponents never held it themselves. What they had was the right to be heard, and the courts when they weren’t.
 

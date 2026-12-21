@@ -48,6 +48,8 @@ The company announced commercial service and the date from which it could collec
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Coastal GasLink, 2024](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Coastal GasLink, 2024](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>)
+
 **D042** · Opening paragraph, agreement and toll effective date
 
 > allowing for the collection of tolls from customers retroactive to Oct. 1, 2024.
@@ -86,6 +88,8 @@ Unist’ot’en recounts events at a second checkpoint on the access route.
 The court describes disputes over access and differences between Wet’suwet’en groups.
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2019 BCSC 2264, Paras. 36–39](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2019 BCSC 2264, Para. 39](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2019 BCSC 2264, Para. 39](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>)
 

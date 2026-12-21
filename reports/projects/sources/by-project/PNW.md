@@ -125,6 +125,8 @@ PETRONAS and its partners cited prolonged low prices and industry changes when d
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
+
 **D358** · Kuala Lumpur dateline, July 26 and first three paragraphs, decision and reasons
 
 > the extremely challenging environment brought about by the prolonged depressed prices and shifts in the energy industry

@@ -73,6 +73,10 @@ The new panel voided earlier procedural decisions and restarted review while ret
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 3](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 3](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
+
 **D247** · Ruling 1 p. 1, preamble and footnote 1
 
 > in response to motions alleging that a reasonable apprehension of bias existed
@@ -116,6 +120,8 @@ The new panel voided earlier procedural decisions and restarted review while ret
 [Energy East Pipeline Ltd. and TransCanada PipeLines Limited](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063>) · 2017-10-05
 
 The applicants cited uncertainty over scope, time and cost when withdrawing their applications.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
 

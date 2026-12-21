@@ -89,6 +89,8 @@ The utility records the minister’s decision to terminate assessment at its req
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ontario Power Generation, 2021, p. 43](<https://www.opg.com/documents/2020-annual-report/#page=45>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ontario Power Generation, 2021, p. 43](<https://www.opg.com/documents/2020-annual-report/#page=45>)
+
 **C231** · MD&A, p. 43, Deep Geologic Repository for Low and Intermediate Level Waste, first paragraph, June 2020 (PDF p. 45)
 
 > accepted OPG’s request to formally terminate the federal environmental assessment process for the project, which has now been cancelled.
