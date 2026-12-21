@@ -48,6 +48,11 @@ export default function (eleventyConfig) {
     }
     writeFileSync(join(dir.output, "report-hashes.json"), JSON.stringify(hashes));
   });
+  // Redirect retired article links without creating entries for search or feeds.
+  eleventyConfig.addPassthroughCopy({
+    "src/redirects/pipelines.en.html": "posts/indigenous-pipeline-challenges/index.html",
+    "src/redirects/pipelines.fr.html": "fr/posts/indigenous-pipeline-challenges/index.html",
+  });
   // Copy CSS and JS to _site without processing
   eleventyConfig.addPassthroughCopy("src/css");
   // Keep Fontsource’s relative URLs intact and serve the OFL notices.
