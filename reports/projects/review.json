@@ -1,6 +1,6 @@
 {
   "reviewed_files": {
-    "README.md": "bca81e8a6bf1168845aeef91a8896c9d3bdd00d2cdb1a6f1e414708ed7bdbeb3",
+    "README.md": "fd967a76d39b8beeeab4bd85d53e7b636a2736b2e8d01c1578c9fe5f89693f51",
     "brief.pdf": "a78ca085e9ff27de89da709ac636f9f43c898381cd074276a437b309372864a8",
     "data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "data/costs.csv": "8d7f50bf3bc23abd11ee43cfdad6cfa1cad3e52036ec2253a695c74f5b67b61d",
@@ -23,16 +23,16 @@
     "guide.md": "04a1936d493227bfc1f5db43c6c7df6cf1dc2ddf1b142fecca8148d157cea06b",
     "methods.md": "0695afc2169e31f1db15c894ed9b4cb05ab7faabf5217defba4c29b2d8c75e68",
     "review/draft-reading.txt": "f1c383ed70f995bf94708a35340023b867036c563d9f8225d582248bb166bc30",
-    "review/openings.txt": "f961b813aad51c95ecb927b4d21877b7e8d259f7c6898d28c439d69176ee9176",
-    "review/reading.md": "07f7385d3bae64cbccdabcdc58ea7cd717f7df5131e6fedf93aa5af1c35abe3b",
+    "review/openings.txt": "580a68ff9e25d945dbb04c12cfd9e4e33970e632bb1a8c8ae36ef2b3c021824e",
+    "review/reading.md": "64d9b79d171ec71090aa67f22c5bdc3783e0086aa332e0957677ce747b857893",
     "review/lexicon.json": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
-    "review/semantic-review.json": "94bd5cefd4ff293bda7199cdac63f1e28660bd97994125074d3e0c6ef4962430",
+    "review/semantic-review.json": "d78074d9fe5218ce136c6eb48758e289c4576fab674878ea08d96d08770be308",
     "review/semantic-changes.md": "b86590ffc779291d588664bcad278d3537901d44ef3ad51e077610e8c47ecb1b",
-    "narrative/argument.md": "6757622e69eb4f55536f2cff39b309ca5428862fae71e88c0dec9765ef9fa1a0",
+    "narrative/argument.md": "6b520633dbd08119b39414524e8327f30a4d78437ee54108aacb2eef1f59464d",
     "narrative/original-opening.md": "98374a114d8c80ffadc695491032f6cacfcef2d8487adf5e2fbdf6245fdff9b5"
   },
   "editorial": {
-    "report_sha256": "bca81e8a6bf1168845aeef91a8896c9d3bdd00d2cdb1a6f1e414708ed7bdbeb3",
+    "report_sha256": "fd967a76d39b8beeeab4bd85d53e7b636a2736b2e8d01c1578c9fe5f89693f51",
     "record": "review/reading.md",
     "decision": "pass",
     "point_first": {
