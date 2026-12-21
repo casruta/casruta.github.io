@@ -68,6 +68,14 @@ plain-text `title` and rendered HTML `body`. Without that object the French
 page identifies the article as available in English only.
 
 
+## Notes
+
+Write personal notes under `src/notes/`. Give each Markdown file a short title; its filename becomes the URL. The date defaults to the first Git commit. Set `noteLanguage: en` (the default), `fr`, or `pl` to label the original language.
+
+Notes are authored by the site owner. Aim for 200 words or fewer without a build limit or automatic truncation. Do not generate, translate, or rewrite Notes. If the owner explicitly requests a spelling correction, correct only the spelling; preserve the author's purpose, lexicon, word choice, syntax, punctuation and voice. The other site language displays the same original text with localized navigation and a language label.
+
+Notes appear newest first in their own directory and on the home page. They are separate from essays, their authorship sections, and the essay feed.
+
 ## Report structure
 
 Use the [current report template](docs/analysis/templates/research-report.md) by default for standalone research posts and mirrors. The blog uses [DATA-HARNESS at 8b0e94d](https://github.com/casruta/DATA-HARNESS/tree/8b0e94dad3a9c9efe386fdcb39a08094d178c95a). Give the article a question title and use the headings below in order.

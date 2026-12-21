@@ -1,5 +1,7 @@
 # Site maintenance
 
+For the owner’s personal notes, follow the [Notes instructions](README.md#notes). Only correct spelling on explicit request. Preserve the original language, punctuation, wording and structure; do not generate or translate notes.
+
 ## Data analysis and charts
 
 For analysis tasks, use the [data analysis harness](docs/analysis/data-analysis-harness.md) and [Velocity chart guide](docs/analysis/DATA_VISUALIZATION_STYLE.md#aligned-bar-values) from [the reviewed revision](https://github.com/casruta/DATA-HARNESS/tree/8b0e94dad3a9c9efe386fdcb39a08094d178c95a). Keep clean chart inputs separate from source data. Use Python for charts and align values under categories or in a right-hand column. Check the full image and a 375 px preview. Run `python -B docs/analysis/tools/check_release.py` with Matplotlib installed when changing the analysis tools.

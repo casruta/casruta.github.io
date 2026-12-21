@@ -20,6 +20,7 @@ export default function (eleventyConfig) {
   eleventyConfig.dataFilterSelectors.add("french");
   eleventyConfig.dataFilterSelectors.add("noindex");
   eleventyConfig.dataFilterSelectors.add("authorship");
+  eleventyConfig.dataFilterSelectors.add("authorNote");
   eleventyConfig.dataFilterSelectors.add("researchReport");
   eleventyConfig.dataFilterSelectors.add("publicationFormat");
   eleventyConfig.on("eleventy.after", event => {
@@ -99,6 +100,15 @@ export default function (eleventyConfig) {
   const md = markdownIt({ html: true, linkify: true, typographer: true })
     .use(sectionAnchors)
     .use(markdownItFootnote);
+  // Keep author-authored punctuation intact in Notes. Use a separate
+  // per-render options object instead of changing the shared parser.
+  md.core.ruler.before("replacements", "note-punctuation", state => {
+    if (state.env?.authorNote) {
+      state.md = Object.create(state.md, {
+        options: { value: { ...state.md.options, typographer: false } },
+      });
+    }
+  });
   eleventyConfig.setLibrary("md", md);
 
   // Format a Date object as "February 20, 2026"

@@ -1,0 +1,12 @@
+{% if notes.length %}
+  <ul class="post-list note-list" role="list">
+    {% for note in notes %}
+      <li>
+        <a class="note-title" lang="{{ note.data.noteLanguage }}" href="{{ note.url }}">{{ note.data.title }}</a>
+        <small class="essay-label">{{ note.data.noteLanguageLabel }}</small>
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p class="notes-empty">No notes yet.</p>
+{% endif %}
