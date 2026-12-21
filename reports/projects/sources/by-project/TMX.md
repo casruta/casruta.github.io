@@ -10,17 +10,13 @@ In August 2018, the Federal Court of Appeal set aside approval over shipping and
 
 The court set aside approval over inadequate consultation and the exclusion of project-related shipping from the assessment.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, para. 52](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=48>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, paras. 764–768](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=262>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [2018 FCA 153, paras. 764–768](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=262>)
 
@@ -140,8 +136,6 @@ The court set aside approval over inadequate consultation and the exclusion of p
 
 The Board issued the new certificate and amended related orders for the expansion.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#introduction) · [National Energy Board, 2019, PDF p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3797390#page=1>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [National Energy Board, 2019, PDF p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3797390#page=1>)
 
 **A180** · Issuance letter, certificate, amendments and pending route and condition processes (PDF p. 1)
@@ -161,8 +155,6 @@ The Board issued the new certificate and amended related orders for the expansio
 Cabinet describes the overlapping shipping review and renewed consultation before it approved the expansion again.
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
 
 **A175** · Canada Gazette Part I vol. 153 no. 25, June 18 order, Phase III recitals and accommodation
 
@@ -222,9 +214,9 @@ The regulator authorized operation and quantified the expansion’s additional s
 
 Trans Mountain records the start of commercial service on the expanded system on 1 May 2024.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [Trans Mountain, 2025, p. 3](<https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Trans Mountain, 2025, p. 3](<https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [Trans Mountain, 2025, p. 3](<https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3>)
 
 **A306** · Trans Mountain Expansion Project and Legal and Regulatory Developments, commencement, first ship and revenue (PDF p. 3)
 

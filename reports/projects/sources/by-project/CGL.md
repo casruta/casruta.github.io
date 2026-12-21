@@ -4,23 +4,6 @@
 
 The Supreme Court of British Columbia dismissed the petition in April 2021. The pipeline entered commercial service in 2024.
 
-## D031 · Wet’suwet’en Hereditary Chiefs Evict Coastal GasLink from Territory
-
-[Unist’ot’en](<https://unistoten.camp/wetsuweten-hereditary-chiefs-evict-coastal-gaslink-from-territory/>) · 2020-01-04
-
-Wet’suwet’en hereditary chiefs issued an eviction notice to Coastal GasLink.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Unist’ot’en, 2020](<https://unistoten.camp/wetsuweten-hereditary-chiefs-evict-coastal-gaslink-from-territory/>)
-
-**D031** · Release opening and closing requests on Wet’suwet’en law and consent
-
-> Wet’suwet’en Hereditary Chiefs representing all five clans of the Wet’suwet’en Nation have issued an eviction notice
-
-**Use in the analysis**
-
-- [Project outcome · CGL](../../data/outcomes.csv) · D031 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
-- [Group action · A-56d59feffd55](../../data/actions.csv) · D031 — Wet’suwet’en Hereditary Chiefs issuing the notice · Issued an eviction notice under Wet’suwet’en law and called on B.C. to respect their jurisdiction.
-
 ## D028 · Wet’suwet’en Treaty Office Society v. British Columbia (Environmental Assessment Office), 2021 BCSC 717
 
 [Supreme Court of British Columbia](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>) · 2021-04-20
@@ -63,6 +46,10 @@ The company announced commercial service and the date from which it could collec
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Coastal GasLink, 2024](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Coastal GasLink, 2024](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Coastal GasLink, 2024](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>)
+
 **D042** · Opening paragraph, agreement and toll effective date
 
 > allowing for the collection of tolls from customers retroactive to Oct. 1, 2024.
@@ -101,6 +88,8 @@ Unist’ot’en recounts events at a second checkpoint on the access route.
 The court describes disputes over access and differences between Wet’suwet’en groups.
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2019 BCSC 2264, Paras. 36–39](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2019 BCSC 2264, Para. 39](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2019 BCSC 2264, Para. 39](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>)
 
@@ -158,6 +147,21 @@ TransCanada announced its construction plans and expected schedule for Coastal G
 
 - [Group action · A-b98b5a3d2ee6](../../data/actions.csv) · D007 — Ts’il Kaz Koh First Nation elected chief · Defended the project’s benefits and called on governing bodies to work together in a signed column.
 - [Project outcome · CGL](../../data/outcomes.csv) · D054 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
+
+## D031 · Wet’suwet’en Hereditary Chiefs Evict Coastal GasLink from Territory
+
+[Unist’ot’en](<https://unistoten.camp/wetsuweten-hereditary-chiefs-evict-coastal-gaslink-from-territory/>) · 2020-01-04
+
+Wet’suwet’en hereditary chiefs issued an eviction notice to Coastal GasLink.
+
+**D031** · Release opening and closing requests on Wet’suwet’en law and consent
+
+> Wet’suwet’en Hereditary Chiefs representing all five clans of the Wet’suwet’en Nation have issued an eviction notice
+
+**Use in the analysis**
+
+- [Project outcome · CGL](../../data/outcomes.csv) · D031 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
+- [Group action · A-56d59feffd55](../../data/actions.csv) · D031 — Wet’suwet’en Hereditary Chiefs issuing the notice · Issued an eviction notice under Wet’suwet’en law and called on B.C. to respect their jurisdiction.
 
 ## D041 · Coastal GasLink achieves mechanical completion, ahead of 2023 year-end target
 

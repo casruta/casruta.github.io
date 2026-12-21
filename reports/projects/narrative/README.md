@@ -1,6 +1,6 @@
 # Editing the Bill C-39 essay
 
-Use the site’s opt-in news analysis outline in both languages: Introduction, Key Findings, Results and Conclusion. Lead with the dated decision and the participants who influenced it. Keep separate what changed at that stage and what later happened to the project. Place the five case questions under Results as H3 headings to retain the source library’s links. The [original author opening](original-opening.md) is preserved separately. The [argument map](argument.md) ties the results-first account to the records.
+Use the site’s opt-in news analysis outline in both languages: Introduction, Key Findings, Results and Conclusion. Open with the author’s question and first guess, based on the [original opening](original-opening.md), and answer it within the introduction. Tell four or five cases in full and keep the others in the table. Name institutions, and name individuals only when they recur or change the meaning. Keep separate what changed at that stage and what later happened to the project. Place the five case questions under Results as H3 headings to retain the source library’s links. The [argument map](argument.md) ties the results-first account to the records.
 
 Edit [English](en.md) and [French](fr.md) in parallel, one Markdown block per matching line. The site uses the generated [article](../README.md) and [French translations](../../../translations/projects.fr.json). The [full report](../report.md) keeps all 17 case accounts. Its comparison with the narrative edition appears in the [review](../review/reading.md).
 

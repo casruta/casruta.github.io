@@ -10,7 +10,7 @@ In February 2022, ministers refused the certificate again because risks to fish 
 
 Lake Babine Nation asked the province to end the additional assessment.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Lake Babine Nation, 2021, PDF p. 1](<https://projects.eao.gov.bc.ca/api/document/60c7c7e873b1f100220e879e/fetch#page=1>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Lake Babine Nation, 2021, PDF p. 1](<https://projects.eao.gov.bc.ca/api/document/60c7c7e873b1f100220e879e/fetch#page=1>)
 
 **B695** · PDF p. 1, Request on continuation
 
@@ -32,9 +32,9 @@ Lake Babine Nation asked the province to end the additional assessment.
 
 Ministers again refused the certificate, citing risks to water and fish.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [British Columbia, 2022, p. 1](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=1>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [British Columbia, 2022, p. 1](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=1>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [British Columbia, 2022, PDF p. 4](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=4>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [British Columbia, 2022, PDF p. 4](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=4>)
 
 **B720** · PDF p. 1, Operative conclusion, section 17(3)(c)
 

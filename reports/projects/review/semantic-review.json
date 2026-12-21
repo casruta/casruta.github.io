@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "3fad42e706cadadf2ac1d2f63062f71f3175d62b81e0e443e6f690406be86d5f",
-    "fr": "96b09b1751b48ffd31a999559cb71df150b3dee6d7bc68d0ee080ecb9fce123e",
+    "en": "bca81e8a6bf1168845aeef91a8896c9d3bdd00d2cdb1a6f1e414708ed7bdbeb3",
+    "fr": "7c63ed5d162f3a42cfc6e2c9319b1267a66d39f2ebb484c85e43ea3c661e3a51",
     "lexicon": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
     "passages": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb"
   },
   "reader": {
-    "name": "Independent AI reader (harness)",
+    "name": "Independent AI reader (point-first edition)",
     "decision": "pass",
-    "notes": "Opponents made a documented difference where a community vote activated the developer’s commitment or a legal challenge persuaded a tribunal. A restarted review or overturned approval does not itself establish who caused a cancellation. Checked the exact bilingual paragraphs, dated decisions, limits, and figure counts. The first-mention clarification names the local conservation organization in each language and distinguishes the appeal from the 2016 tribunal decision. For the proof-first revision, an independent bilingual reader checked publication parity, requested alignment of the opening with the regulator’s restart order, and separated the Northern Pulp operational reason from the minister’s assessment decision. The paired text passed on recheck. For the sentence-rhythm edit, a fresh bilingual reader checked the four revised passages, their surrounding chronology and the conclusion. The reader found that the date modifies the Energy East withdrawal only, the counsel’s explanation remains distinct, and the Northern Pulp sentence puts the legal deadline beside the planned start window."
+    "notes": "Among 17 contested projects, governments, regulators, courts or developers made every final decision, while opponents sometimes shaped those decisions, most clearly in three cases. First reading returned fix first; the final rereading of both editions passed after corrections. No records were consulted. See reading.md."
   },
   "verifier": {
-    "name": "Independent AI source verifier (article)",
+    "name": "Independent AI source verifier (point-first edition)",
     "decision": "pass",
-    "notes": "Checked the dated decision sequence and causal attribution for Kincardine, Ostrander Point, Clyde River, Grassy Mountain, Northern Gateway, Trans Mountain, Energy East, Coastal GasLink and Frontier. Cross-checked the use of Bill C-39 as prospective context only. No blanket Indigenous veto, lost approval as sole company-exit cause, or national-rate estimate inferred. Rechecked the narrow first-mention change in both editions: the Prince Edward County Field Naturalists appealed, and the tribunal revoked the approval. The two linked decisions are adjacent to the respective claims. For the proof-first revision, an independent source verifier checked the Energy East panel recusals, order for a fresh hearing with the existing application, expanded emissions scope, stated grounds for withdrawal and the separate closure of the hearing record. The exact Section 8 and Trans Mountain intervals and the selected-study scope remain accurate. For the sentence-rhythm edit, checked D267 and D276 separately for withdrawal and closure, A039/A081/A163/A180 for court and Cabinet actions, D028/D030 for dismissal and continuing extension, and C102/C110 for the statutory deadline and planned commissioning. No outcome, quantity or causal attribution changed."
+    "notes": "Checked the claims, counts, dates, source IDs and French of the point-first edition offline against the register, excerpts and data tables. Returned fix first with four errors (Northern Pulp blockade, counting rule, Bill C-39 transition date, Kiggavik date), then passed the corrected text. Did not consult the original documents. See reading.md."
   }
 }

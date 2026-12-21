@@ -95,26 +95,32 @@ describe("Blog build", () => {
       assert.ok(!readFileSync(join(SITE, "sitemap.xml"), "utf8").includes(slugPath));
     });
 
-    it("opens each C-39 edition with named groups and documented decisions", () => {
+    it("opens each C-39 edition with the author’s question and a direct answer", () => {
       const expected = [
-        ["", /Ontario Power Generation.*Kincardine.*2020.*Saugeen Ojibway Nation.*Ostrander Point.*2016/],
-        ["/fr", /2020.*Ontario Power Generation.*Kincardine.*Nation ojibwée de Saugeen.*Ostrander Point.*2016/],
+        ["", /agreement between the Canadian right and left.*Bill C-39/, /who stops projects now\?.*unions and environmental groups/,
+          /17 Canadian projects.*November 4, 2015.*Fourteen proposals ended.*public authorities.*nine.*developers.*five/],
+        ["/fr", /accord inattendu entre la droite et la gauche.*C-39/, /qui bloque les projets.*syndicats et les groupes écologistes/,
+          /17 projets canadiens.*4 novembre 2015.*Quatorze propositions ont échoué.*autorités publiques.*neuf.*promoteurs.*cinq/],
       ];
-      for (const [locale, chronology] of expected) {
+      for (const [locale, hook, question, answer] of expected) {
         const doc = read(locale + "/posts/canadian-development-projects/index.html");
         const article = doc.querySelector(".post-content");
         const opening = article.querySelector("#introduction + p");
-        assert.match(opening.textContent, chronology);
-        assert.match(opening.textContent, locale
-          ? /groupe de conservation local Prince Edward County Field Naturalists a contesté l’autorisation du parc éolien d’Ostrander Point/
-          : /Prince Edward County Field Naturalists, a local conservation group, appealed the Ostrander Point wind farm approval/);
-        const ostrander = [...opening.querySelectorAll("a")].find(a => a.href.startsWith("https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/"));
-        assert.ok(ostrander?.textContent.includes("Ostrander Point"));
-        assert.ok([...opening.querySelectorAll("a")].some(a => a.href.startsWith("https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf")));
-        assert.ok(opening.querySelector('a[href^="https://"]'));
+        const text = node => node.textContent.replaceAll("\u00a0", " ");
+        assert.match(text(opening), hook);
+        assert.match(text(opening.nextElementSibling), question);
+        assert.match(text(opening.nextElementSibling.nextElementSibling), answer);
+        // Introduce the naturalists by role and link both rulings where the case is told.
+        const ostrander = [...article.querySelectorAll("p")].filter(p => /Ostrander Point|Des barrières|Would gates/.test(p.textContent));
+        assert.ok(ostrander.some(p => (locale
+          ? /Prince Edward County Field Naturalists, un groupe de conservation local/
+          : /Prince Edward County Field Naturalists, a local conservation group/).test(text(p))));
+        const links = ostrander.flatMap(p => [...p.querySelectorAll("a")].map(a => a.href));
+        assert.ok(links.some(url => url.startsWith("https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/")));
+        assert.ok(links.some(url => url.startsWith("https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf")));
         assert.deepEqual([...article.querySelectorAll(":scope > h2")].map(node => node.id),
           ["introduction", "key-findings", "results", "conclusion"]);
-        assert.equal(article.querySelector("#results + h3")?.id, "how-did-opponents-influence-decisions");
+        assert.equal(article.querySelector("#results + h3")?.id, "what-happened-to-the-17-projects");
         assert.ok(article.querySelector('#conclusion #data-sources'));
         doc.defaultView.close();
       }
@@ -221,8 +227,7 @@ describe("Blog build", () => {
         assert.equal(article.querySelector("h2#abstract, h2#disclosures, .approval-flow"), null);
         const opening = article.querySelector("#introduction + p");
         assert.equal(opening, article.querySelector(":scope > p:first-of-type:not(:has(img))"));
-        assert.match(opening.textContent, /Kincardine.*Ostrander Point/);
-        assert.match(opening.nextElementSibling.textContent, /(?:Energy East|Énergie Est).*Northern Gateway.*Trans Mountain/);
+        assert.match(opening.textContent, /C-39/);
         const scope = opening.nextElementSibling.nextElementSibling.textContent;
         assert.match(scope, /17.*(?:November 4, 2015|4 novembre 2015)/);
         assert.doesNotMatch(article.textContent, /<\/?#!#>/);
@@ -422,8 +427,8 @@ describe("Blog build", () => {
         }
         if (key === "projects") {
           const topics = [
-            "How did opponents influence decisions?", "Why did Northern Gateway and Trans Mountain end differently?",
-            "What happened to the 17 projects?", "Who opposed the projects and why?",
+            "What happened to the 17 projects?", "How did opponents influence decisions?",
+            "Why did Northern Gateway and Trans Mountain end differently?", "Who opposed the projects and why?",
             "What would Bill C-39 change?",
           ];
           const translations = JSON.parse(readFileSync(join(ROOT, "translations/projects.fr.json"), "utf8"));

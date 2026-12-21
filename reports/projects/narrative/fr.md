@@ -1,101 +1,28 @@
-# Projets canadiens : des recours autochtones et environnementaux ont fait échouer certains projets
+# Projets canadiens : les autorités publiques ont bloqué neuf des 14 propositions qui ont échoué
 
 ## Introduction
 
-En 2020, Ontario Power Generation a renoncé à son projet de dépôt de déchets radioactifs à Kincardine après le vote défavorable de la Nation ojibwée de Saugeen. {{C208,C226,C228,C231}} Le groupe de conservation local Prince Edward County Field Naturalists a contesté l’autorisation du parc éolien d’Ostrander Point. {{C332}} Le Tribunal de l’environnement de l’Ontario l’a annulée en 2016. {{C345}} Dans un cas, une entreprise a tenu sa promesse; dans l’autre, un tribunal a révoqué une autorisation.
+Un point d’accord inattendu entre la droite et la gauche canadiennes a piqué ma curiosité à propos du projet de loi C-39. J’ai remarqué que, dans les deux camps, des électeurs s’inquiétaient à l’idée de donner à Ottawa davantage de pouvoir pour décider quels projets iraient de l’avant et lesquels seraient annulés.
 
-Stratégies Énergétiques et l’Association québécoise de lutte contre la pollution atmosphérique ont demandé aux trois membres du comité d’audience d’Énergie Est de se récuser. Un nouveau comité a ordonné la reprise de l’audience et les promoteurs ont ensuite retiré leurs demandes. {{D247,D292,D267}} La Cour d’appel fédérale a annulé les autorisations de Northern Gateway et de Trans Mountain, mais le Cabinet a rejeté Northern Gateway et donné une nouvelle autorisation à Trans Mountain. {{A039,A081,A163,A180}}
+Alors, qui bloque les projets à l’heure actuelle? Je pensais que les syndicats et les groupes écologistes étaient à l’origine de la plupart des obstacles. Ce n’était pas *tout à fait* le cas.
 
-J’ai étudié 17 projets canadiens qui ont suscité des objections, en suivant les décisions du 4 novembre 2015 au 16 décembre 2026. Je reviens sur certains événements antérieurs lorsqu’ils aident à comprendre ces décisions.
+J’ai étudié 17 projets canadiens qui ont suscité des objections, en suivant les décisions du 4 novembre 2015 au 16 décembre 2026. Les organismes environnementaux se sont opposés à 15 d’entre eux ou en ont demandé la modification. Les participants autochtones aussi. Les organisations syndicales ne l’ont fait que dans quatre cas. Mais s’opposer et décider sont deux choses différentes. Quatorze propositions ont échoué : les autorités publiques en ont refusé ou invalidé neuf, et les promoteurs ont abandonné les cinq autres.
+
+J’ai choisi ces projets parce qu’ils avaient suscité des objections. Ils ne permettent donc pas de savoir à quelle fréquence l’opposition bloque des projets au Canada. Je reviens sur certains événements antérieurs lorsqu’ils aident à comprendre une décision.
 
 ## Faits saillants
 
-- Parmi les 17 projets que j’ai étudiés au Canada, 14 propositions ont échoué, deux pipelines sont entrés en service commercial et une usine en activité a fermé.
-- Les participants autochtones ont soulevé des objections dans 15 des 17 projets, tout comme les organismes environnementaux. Les syndicats en ont soulevé dans quatre projets.
-- J’ai relié 16 objections à 12 décisions concernant 10 projets. Quatre de ces décisions ont modifié le déroulement de l’examen.
+- Parmi les 17 projets que j’ai étudiés au Canada, 14 propositions ont échoué. Des ministres ou des cabinets ont eu le dernier mot dans six cas et les promoteurs dans cinq. Un organisme de réglementation, un tribunal administratif et une cour ont chacun tranché dans un cas.
+- Les opposants ont eu l’effet le plus net dans trois cas, où leur propre démarche a mené directement à l’issue. À Kincardine, le vote d’une communauté a amené le promoteur à renoncer à son site. À Ostrander Point et à Clyde River, des recours ont chacun fait annuler une autorisation, et aucun des deux projets ne l’a obtenue de nouveau.
+- J’ai relié 16 objections à 12 décisions concernant 10 projets. Aucune objection syndicale n’en fait partie.
 
 ## Résultats
 
-### Comment les opposants ont-ils influencé les décisions?
-
-Trois interventions laissent les traces les plus nettes : le vote à Kincardine et les recours contre les autorisations à Ostrander Point et à Clyde River. Dans chaque cas, le dossier indique ce que les participants ont fait et pourquoi le décideur a mis fin au projet ou annulé son autorisation.
-
-À **Kincardine**, en Ontario, Ontario Power Generation voulait enfouir 200 000 mètres cubes de déchets radioactifs de faible et de moyenne activité sur le site nucléaire de Bruce. En 2015, l’entreprise a expliqué à la commission d’examen conjoint que son engagement envers la Nation ojibwée de Saugeen était indépendant du processus d’autorisation. Même avec un permis, elle ne construirait pas le dépôt sans l’appui de la Nation. {{C201,C208}}
-
-Le 31 janvier 2020, les membres de la Nation se sont prononcés contre le choix du site par 1 058 voix contre 170. {{C223,C226}} Le 20 février, Ontario Power Generation a avisé Kincardine qu’elle mettrait fin à l’entente d’accueil le 30 mars. {{C229}}
-
-Dans son rapport annuel, Ontario Power Generation attribue directement sa décision au vote de la Nation. À la demande de l’entreprise, le ministre fédéral de l’Environnement a mis fin à l’évaluation en juin 2020. {{C231}}
-
-<details>
-<summary>Les documents qui étayent cette conclusion</summary>
-
-D’autres opposants souhaitaient eux aussi empêcher la construction du dépôt. En 2017, Beverly Fernandez, de Stop The Great Lakes Nuclear Dump, a demandé à la ministre de l’Environnement, Catherine McKenna, de rejeter la demande. Sa lettre témoigne de cette campagne. Pour sa part, l’entreprise explique qu’elle a renoncé à ce site en raison du vote de la Nation. {{C216,C227}}
-
-</details>
-
-À **Ostrander Point**, les Prince Edward County Field Naturalists ont contesté l’autorisation délivrée en 2012 pour le parc éolien. Le 20 avril 2015, la Cour d’appel de l’Ontario a rétabli la conclusion selon laquelle les chemins d’accès prévus pour les neuf éoliennes causeraient des dommages graves et irréversibles à la tortue mouchetée. Elle a laissé au Tribunal de l’environnement de l’Ontario le soin de choisir la mesure à prendre. {{C308,C332,C334}}
-
-Des barrières sur ces chemins suffiraient-elles à protéger les tortues? Les naturalistes ont présenté les témoignages de Kari Gunson, spécialiste de l’écologie routière, et de Frederic Beaudry, spécialiste des tortues. Tous deux ont expliqué que, même avec des barrières, un risque annuel modeste pouvait causer de graves dommages sur la durée de vie du parc. Le Tribunal a préféré l’avis de Frederic Beaudry à celui d’un autre expert qui prévoyait une très faible mortalité routière. {{C362,C365}}
-
-Le 6 juin 2016, les deux vice-présidents du Tribunal, Heather Gibbs et Robert Wright, ont révoqué l’autorisation comme le demandaient les naturalistes et la Prince Edward County South Shore Conservancy. {{C340,C345}}
-
-À **Clyde River**, au Nunavut, le hameau de Clyde River, la Nammautaq Hunters & Trappers Organization et Jerry Natanine ont contesté l’autorisation délivrée en 2014 pour un levé sismique en mer. Le permis autorisait les entreprises à utiliser des ondes sonores pour sonder le sous-sol marin. Il ne leur donnait aucun droit de forage. {{A201,A245}}
-
-Le 26 juillet 2017, la Cour suprême du Canada a annulé à l’unanimité l’autorisation du levé. Les juges Andromache Karakatsanis et Russell Brown ont expliqué que les Inuits n’avaient reçu aucune réponse concrète à leurs questions sur les effets du levé sur la vie marine. La Couronne n’avait pas suffisamment consulté les Inuits au sujet des risques pour leurs droits de chasse et de pêche issus de traités. {{A214}}
-
-À **Grassy Mountain**, la commission d’examen a précisé quelles preuves l’avaient convaincue. Selon l’Alberta Wilderness Association et le Grassy Mountain Group, le promoteur de la mine de charbon sous-estimait les effets cumulatifs sur la truite fardée versant de l’Ouest. Des scientifiques fédéraux spécialistes des pêches partageaient ces préoccupations. La commission a convenu que le promoteur avait sous-estimé les effets. Le 17 juin 2021, agissant à titre d’organisme de réglementation de l’énergie de l’Alberta, elle a rejeté les demandes en raison des risques pour l’eau et les poissons. {{B021,B022,B023,B027,B028}}
-
-Dans le dossier d’**Énergie Est**, les trois membres du comité d’audience de l’Office national de l’énergie se sont récusés le 9 septembre 2016. Stratégies Énergétiques et l’Association québécoise de lutte contre la pollution atmosphérique avaient demandé la récusation des trois membres. Transition Initiative Kenora avait contesté la participation de deux d’entre eux, Jacques Gauthier et Lyne Mercier, après une rencontre avec Jean Charest, conseiller rémunéré de TransCanada. {{D241,D242,D247}}
-
-Le 27 janvier 2017, le nouveau comité a annulé les décisions de ses prédécesseurs et a décidé de reprendre l’audience depuis le début, à partir de la demande existante. {{D250,D292}} La Première Nation de Nipissing voulait que l’Office examine les émissions liées à la production et à l’utilisation du pétrole. Le Centre québécois du droit de l’environnement a réclamé une évaluation plus complète des fuites de méthane. Le 23 août, l’Office a ajouté à son examen les émissions liées à la production et à l’utilisation du pétrole. {{D257,D258,D261}}
-
-Les promoteurs ont retiré leurs demandes le 5 octobre 2017, puis l’Office national de l’énergie a clos le dossier d’audience. {{D267,D276}} Dans la lettre de retrait, leur conseillère juridique, Kristine Delkus, a invoqué l’incertitude quant à la portée, au calendrier et au coût de l’examen réglementaire. {{D267}}
-
-Le 23 février 2020, Teck a retiré sa demande pour la mine de sables bitumineux **Frontier** avant que le Cabinet ne tranche. {{D517,D522}} La Première Nation Kátł’odeeche, l’Alberta Wilderness Association et l’Union of BC Indian Chiefs avaient pressé Ottawa de rejeter le projet. {{D466,D508,D509}}
-
-Le président et chef de la direction de Teck, Don Lindsay, a expliqué au ministre de l’Environnement Jonathan Wilkinson que les investisseurs attendaient des gouvernements qu’ils concilient exploitation des ressources et politique climatique. Selon lui, Teck pouvait faire face à l’opposition à un projet particulier. Il voyait dans le cas de Frontier un conflit plus large autour de l’énergie, du climat et des droits autochtones. {{D517}}
-
-Les chefs héréditaires gitanyows voulaient qu’Ottawa consulte davantage de communautés sur les effets de **Pacific NorthWest LNG** sur le saumon et les droits de pêche. Leur demande remonte à 2013. En 2016, l’agence fédérale d’évaluation a étendu les consultations en amont après les interventions de plusieurs communautés. Le Wilderness Committee a demandé le rejet du projet de terminal de gaz naturel liquéfié en raison de ses effets sur le climat. {{D307,D332,D336}}
-
-Ottawa a autorisé le terminal sous conditions en 2016. Quand PETRONAS et ses partenaires ont abandonné le projet l’année suivante, ils ont invoqué la faiblesse persistante des prix et les changements dans le secteur de l’énergie. {{D348,D349,D358}}
-
-En 2018, le juge fédéral américain Brian Morris a ordonné l’arrêt des travaux de **Keystone XL** après que l’Indigenous Environmental Network, la North Coast Rivers Alliance et d’autres demandeurs ont contesté l’évaluation environnementale. Les juges d’appel Leavy, Callahan et Bea ont levé l’injonction en 2019. {{D115,D123,D127}}
-
-TC Énergie a suspendu les travaux en janvier 2021 lorsque le président américain Joe Biden a révoqué le permis de franchissement de la frontière. Les équipes avaient alors posé environ 150 km de conduites au Canada. TC Énergie a mis fin au projet en juin. {{D158,D153,D156,D157}}
-
-Dans le cas de **Coastal GasLink**, les postes de contrôle des Unist’ot’en et des Gitdumt’en ont restreint l’accès au tracé. Les équipes n’ont pas pu effectuer certains relevés routiers et ont dû prévoir des ponts supplémentaires. Le dossier judiciaire fait état d’un retard d’environ deux mois dans le début des travaux du tronçon 8. {{D018,D055,D020}}
-
-En 2020, des chefs héréditaires wet’suwet’en ont ordonné aux travailleurs de quitter le territoire. La Wet’suwet’en Treaty Office Society a aussi contesté la prolongation de cinq ans du certificat environnemental. En 2021, la juge Norell de la Cour suprême de la Colombie-Britannique a rejeté la requête, et la prolongation est restée en vigueur. {{D031,D028,D030}}
-
-La Nouvelle-Écosse exigeait que l’usine **Northern Pulp** cesse de traiter ses eaux usées à Boat Harbour au plus tard le 31 janvier 2020, mais l’entreprise prévoyait de mettre sa nouvelle station en service entre octobre et décembre de la même année. {{C102,C110}} Faute de pouvoir traiter ses eaux usées, Northern Pulp a cessé de produire de la pâte à papier le 12 janvier 2020. {{C125}}
-
-La Première Nation de Pictou Landing a demandé à la province une évaluation plus poussée de la nouvelle station. Le ministre de l’Environnement Gordon Wilson l’a exigée en invoquant les préoccupations de la Première Nation et d’autres participants à l’examen. {{C116,C121}}
-
-**J’ai pu relier 16 objections à 12 décisions concernant 10 projets.** J’ai compté une seule fois chaque décision commune à plusieurs parties. Je n’ai retenu que les liens documentés avec des décisions canadiennes lorsque l’objection et la décision se situaient toutes deux dans la période étudiée. Quatre décisions ont modifié le déroulement de l’examen et six portaient sur des permis ou des autorisations. Les deux autres étaient la recommandation de la Commission à propos de Mary River et l’avis d’Ontario Power Generation à Kincardine. [Demandes](data/participants.csv) · [Décisions et motifs](data/rulings-reviewed.csv)
-
-Les participants autochtones ont satisfait à ces critères dans neuf décisions et les organismes environnementaux dans cinq. Le jugement sur Trans Mountain et la recommandation sur Mary River comptaient pour les deux catégories. Aucune objection syndicale ne répondait à tous les critères. Ainsi, Unifor a obtenu gain de cause avec d’autres parties dans le dossier de Northern Gateway en 2016, mais le syndicat avait déposé son recours en 2014. {{A050,A039}} [Effet des critères sur le décompte](data/decisions.csv)
-
-Dans cinq cas, les promoteurs ont eux-mêmes décidé d’abandonner le projet. C’est seulement à Kincardine que le promoteur a expressément lié cette décision à une promesse faite à une communauté.
-
-### Pourquoi Northern Gateway et Trans Mountain ont-ils connu des sorts différents?
-
-La Cour d’appel fédérale a annulé les deux autorisations après avoir constaté des lacunes dans les consultations. La juge Eleanor Dawson a participé à la rédaction des deux jugements. La suite dépendait du Cabinet.
-
-Avec le projet Northern Gateway, Enbridge comptait acheminer 525 000 barils de pétrole par jour vers l’ouest, jusqu’à un terminal maritime près de Kitimat, en Colombie-Britannique. Une seconde conduite aurait transporté vers l’est du condensat destiné à diluer le pétrole lourd. {{A010}}
-
-La Nation Gitxaala, la Nation Haisla et la Première Nation Gitga’at figuraient parmi les parties qui ont contesté l’autorisation de Northern Gateway. Le 23 juin 2016, les juges Eleanor Dawson et David Stratas ont conclu que le Canada avait manqué à son obligation de consultation. Le juge Ryer a exprimé sa dissidence. La Cour d’appel fédérale a renvoyé la demande au Cabinet. {{A029,A036,A039,A040}}
-
-Le 25 novembre, le Cabinet a ordonné à l’Office national de l’énergie de rejeter la demande de Northern Gateway. Il aurait pu relancer les consultations. Il a plutôt invoqué les risques pour la faune et les dangers liés à la circulation des pétroliers. L’Office a confirmé le rejet le 6 décembre 2016. {{A037,A081,A083}}
-
-Le 30 août 2018, la Cour a annulé la première autorisation de l’agrandissement de Trans Mountain. La Nation Tsleil-Waututh, la Raincoast Conservation Foundation, la Living Oceans Society et d’autres requérants l’avaient contestée. La juge Dawson a rédigé les motifs auxquels les juges de Montigny et Woods ont souscrit. Les consultations présentaient des lacunes et l’Office national de l’énergie avait exclu de son évaluation le transport maritime lié au projet. {{A144,A159,A163}}
-
-Ottawa a repris les consultations et l’Office a réexaminé le transport maritime. L’Office a remis son rapport le 22 février 2019. Le 18 juin 2019, le Cabinet lui a ordonné de délivrer un nouveau certificat, 292 jours après l’annulation de la première autorisation par la Cour. {{A163,A175,A180}}
-
-Le 1er mai 2024, Trans Mountain a mis en service ses nouvelles installations, portant la capacité de transport entre Edmonton et Burnaby de 300 000 à 890 000 barils par jour. {{A306,E001}}
-
 ### Que sont devenus les 17 projets?
 
-Les autorités publiques ont refusé six propositions au stade de l’examen. Trois ont perdu leur autorisation et ne l’avaient pas obtenue de nouveau au 16 décembre 2026. Les promoteurs ont abandonné cinq propositions. Le tableau distingue les décisions sur les autorisations, les abandons par des promoteurs, les pipelines mis en service et la fermeture d’une usine en activité.
+Les ministres et les cabinets ont eu le dernier mot plus souvent que quiconque. Ils ont mis fin à Ajax, à Morrison, à Kiggavik, à l’agrandissement de Mary River, à Énergie Saguenay et à Northern Gateway. Les promoteurs ont abandonné cinq propositions. Une commission d’examen conjoint, un tribunal administratif et la Cour suprême du Canada ont chacun mis fin à une autre.
+
+Le tableau classe les projets selon leur issue. Northern Gateway figure parmi les autorisations annulées, car un tribunal avait invalidé la sienne avant que le Cabinet ne rejette le projet.
 
 | Sort des 17 projets retenus au Canada, du 4 nov. 2015 au 16 déc. 2026 | Nombre | Projets |
 | --- | :---: | --- |
@@ -105,19 +32,73 @@ Les autorités publiques ont refusé six propositions au stade de l’examen. Tr
 | Le pipeline est entré en service | 2 | Agrandissement de Trans Mountain, Coastal GasLink |
 | L’usine a cessé ses activités | 1 | Northern Pulp |
 
-[Dossiers et résultats des projets](data/clean/outcomes.csv) · [Qui est intervenu et comment](data/clean/mechanisms.csv)
+[Dossiers et résultats des projets](data/clean/outcomes.csv) · [Qui est intervenu et comment](data/clean/mechanisms.csv) · [Décisions et travaux](data/clean/approvals.csv)
 
-Au Nunavut, les ministres fédéraux ont refusé l’agrandissement de la mine de fer de Mary River. La mine a poursuivi ses activités. Baffinland voulait ajouter une voie ferrée de 110 km et un deuxième quai pour expédier jusqu’à 12 millions de tonnes de minerai par an depuis le port de Milne. {{B141,B187}}
+L’agrandissement de Trans Mountain et le gazoduc Coastal GasLink sont tous deux entrés en service commercial en 2024. J’ai compté chaque projet une seule fois. Trans Mountain figure donc dans cette catégorie même si un tribunal avait annulé la première autorisation. {{A163,A306,D042}} Northern Pulp a fermé une usine en activité et ne fait donc pas partie des 14 propositions qui ont échoué.
 
-En 2022, le ministre des Affaires du Nord, Dan Vandal, et ses collègues ont suivi l’avis de la Commission du Nunavut chargée de l’examen des répercussions. Elle recommandait de refuser la phase 2 en raison des risques pour la faune et la sécurité alimentaire des Inuits. Dan Vandal a précisé que les ministres avaient accordé une attention particulière aux avis exprimés par les organisations inuites et les associations de chasseurs et de trappeurs. Quatre ans plus tard, la Commission signalait que Baffinland continuait d’extraire et de concasser du minerai à Mary River. {{B164,B190,B621}}
+### Comment les opposants ont-ils influencé les décisions?
 
-Les promoteurs ont abandonné cinq projets, dont trois en cours d’examen. Ontario Power Generation a renoncé au site de Kincardine. Teck et les promoteurs d’Énergie Est ont retiré leurs demandes. PETRONAS et ses partenaires ont abandonné Pacific NorthWest LNG après avoir obtenu l’autorisation fédérale. TC Énergie a mis fin à Keystone XL en cours de construction. [Décisions et travaux](data/clean/approvals.csv)
+Les opposants pouvaient voter, présenter leurs arguments et saisir les tribunaux, mais quelqu’un d’autre a pris la décision finale pour chacune des propositions qui ont échoué. Quatre cas montrent à quel point leur influence a varié.
 
-L’agrandissement de Trans Mountain et le gazoduc Coastal GasLink sont tous deux entrés en service commercial en 2024. J’ai compté chaque projet une seule fois. Trans Mountain figure donc dans cette catégorie même si un tribunal avait annulé la première autorisation. {{A163,A306,D042}}
+**Kincardine** est le cas qui se rapproche le plus d’un droit de veto communautaire, car le promoteur en avait fait la promesse. Ontario Power Generation voulait enfouir 200 000 mètres cubes de déchets radioactifs de faible et de moyenne activité sur le site nucléaire de Bruce, en Ontario. En 2015, l’entreprise a déclaré à la commission d’examen que, même avec un permis, elle ne construirait pas le dépôt sans l’appui de la Nation ojibwée de Saugeen. {{C201,C208}}
+
+Le 31 janvier 2020, les membres de la Nation se sont prononcés contre le site par 1 058 voix contre 170. {{C223,C226}} Le 20 février, l’entreprise a avisé la municipalité qu’elle mettrait fin à l’entente d’accueil. {{C229}} Dans son rapport annuel, elle attribue directement cette décision au vote. {{C231}}
+
+<details>
+<summary>Les documents qui étayent cette conclusion</summary>
+
+D’autres opposants souhaitaient eux aussi empêcher la construction du dépôt. En 2017, Beverly Fernandez, de Stop The Great Lakes Nuclear Dump, a demandé à la ministre de l’Environnement, Catherine McKenna, de rejeter la demande. Sa lettre témoigne de cette campagne. Pour sa part, l’entreprise explique qu’elle a renoncé à ce site en raison du vote de la Nation. {{C216,C227}}
+
+</details>
+
+À **Ostrander Point**, les opposants l’ont emporté grâce à leurs preuves. Les Prince Edward County Field Naturalists, un groupe de conservation local, ont contesté l’autorisation délivrée en 2012 pour un parc de neuf éoliennes. {{C308,C332}} En 2015, la Cour d’appel de l’Ontario a rétabli la conclusion selon laquelle le projet causerait des dommages graves et irréversibles à la tortue mouchetée. Elle a renvoyé l’affaire au Tribunal de l’environnement de l’Ontario pour qu’il choisisse la mesure à prendre. {{C334}}
+
+Des barrières sur les chemins d’accès suffiraient-elles à protéger les tortues? Les naturalistes ont fait témoigner une spécialiste de l’écologie routière et un spécialiste des tortues. Selon eux, même avec des barrières, un risque annuel modeste pouvait causer de graves dommages sur la durée de vie du parc. Le Tribunal a préféré l’avis du spécialiste des tortues à celui d’un autre expert qui prévoyait une très faible mortalité routière. {{C362,C365}} En juin 2016, il a révoqué l’autorisation. {{C340,C345}}
+
+À **Clyde River**, au Nunavut, les opposants l’ont emporté sur l’obligation de consulter. Le hameau de Clyde River, la Nammautaq Hunters & Trappers Organization et Jerry Natanine ont contesté un permis de 2014 autorisant un levé sismique en mer, qui utilise des ondes sonores pour sonder le sous-sol marin. {{A201,A245}} En 2017, la Cour suprême du Canada a annulé le permis à l’unanimité. Elle a conclu que la Couronne n’avait pas suffisamment consulté les Inuits au sujet des risques pour leurs droits de chasse et de pêche issus de traités. {{A214}}
+
+**Énergie Est** se prête moins facilement à une conclusion. Les trois membres du comité d’audience de l’Office national de l’énergie se sont récusés en septembre 2016. Stratégies Énergétiques et l’Association québécoise de lutte contre la pollution atmosphérique, qui œuvrent en environnement, le leur avaient demandé. Transition Initiative Kenora avait contesté la participation de deux d’entre eux en raison d’une rencontre avec Jean Charest, alors conseiller rémunéré du promoteur, TransCanada. {{D241,D242,D247}}
+
+Le 27 janvier 2017, un nouveau comité a annulé les décisions de ses prédécesseurs et a décidé de reprendre l’audience depuis le début. {{D250,D292}} La Première Nation de Nipissing et le Centre québécois du droit de l’environnement voulaient que l’Office examine une plus grande part des émissions du projet. Le 23 août, il a ajouté à son examen les émissions liées à la production et à l’utilisation du pétrole. {{D257,D258,D261}}
+
+Les promoteurs ont retiré leurs demandes le 5 octobre 2017, puis l’Office national de l’énergie a clos le dossier d’audience. {{D267,D276}} Leur lettre invoque l’incertitude quant à la portée, au calendrier et au coût de l’examen réglementaire. {{D267}} Les opposants ont modifié cet examen. Les documents ne permettent pas d’établir s’ils ont mis fin au projet.
+
+Dix autres cas montrent le même écart entre l’objection et la décision. Les deux oléoducs dont un tribunal a annulé l’autorisation et la mine de Mary River sont traités dans les sections suivantes.
+
+| Projet | Qui s’est opposé et comment cela s’est terminé |
+| --- | --- |
+| Mine **Ajax** | La Nation Stk’emlúpsemc te Secwépemc a refusé son consentement. Les ministres de la Colombie-Britannique ont cité son évaluation lorsqu’ils ont refusé la mine. {{B300,B306,B305}} |
+| Mine **Morrison** | La Nation du lac Babine a demandé à la province de mettre fin à son examen. Les ministres de la Colombie-Britannique ont refusé la mine en raison de risques non réglés pour les poissons et l’eau. {{B695,B720,B727}} |
+| Mine **Grassy Mountain** | L’Alberta Wilderness Association et le Grassy Mountain Group ont soutenu que le promoteur sous-estimait les risques pour la truite. Des scientifiques fédéraux spécialistes des pêches partageaient ces préoccupations. La commission d’examen leur a donné raison et a refusé la mine en raison des risques pour l’eau et les poissons. {{B021,B022,B023,B027,B028}} |
+| Mine **Kiggavik** | En 2015, avant la période étudiée, la Baker Lake Hunters and Trappers Organization a prévenu que les études risquaient de devenir périmées. En 2016, les ministres fédéraux n’ont pas approuvé la mine, faute de date de début ferme, en laissant au promoteur la possibilité de présenter une nouvelle demande. {{B349,B373,B573,B577}} |
+| Terminal gazier **Énergie Saguenay** | Équiterre et les conseils innus d’Essipit, de Mashteuiatsh et de Pessamit se sont opposés au terminal. Le Conseil des ministres du Québec l’a refusé. {{C008,C015,C025}} |
+| Mine de sables bitumineux **Frontier** | La Première Nation Kátł’odeeche, l’Alberta Wilderness Association et l’Union of BC Indian Chiefs ont pressé Ottawa de rejeter la mine. {{D466,D508,D509}} Teck a retiré sa demande avant que le Cabinet ne tranche, en invoquant un conflit plus large autour de l’énergie, du climat et des droits autochtones. {{D517,D522}} |
+| Terminal gazier **Pacific NorthWest LNG** | Les chefs héréditaires gitanyows ont demandé des consultations plus larges, et l’agence fédérale les a étendues après les interventions de plusieurs communautés. {{D307,D332}} Ottawa a autorisé le terminal. PETRONAS et ses partenaires l’ont abandonné en raison de la faiblesse des prix et des changements dans le secteur. {{D348,D349,D358}} |
+| Oléoduc **Keystone XL** | L’Indigenous Environmental Network, la North Coast Rivers Alliance et d’autres ont obtenu d’un tribunal américain une ordonnance d’arrêt des travaux, qu’une cour d’appel a ensuite levée. {{D115,D123,D127}} TC Énergie a mis fin au projet après que le président américain a révoqué son permis transfrontalier. {{D153,D157}} |
+| Gazoduc **Coastal GasLink** | Les postes de contrôle des Unist’ot’en et des Gitdumt’en ont restreint l’accès, et les travaux d’un tronçon ont commencé avec environ deux mois de retard. {{D018,D055,D020}} Un tribunal a rejeté le recours de la Wet’suwet’en Treaty Office Society, et le gazoduc est entré en service. {{D028,D030,D042}} |
+| Usine **Northern Pulp** | En 2014, un blocus de la Première Nation de Pictou Landing a amené la province à promettre une date limite légale pour mettre fin au traitement des eaux usées à Boat Harbour. {{C104,C105,C102}} Selon le calendrier de l’usine, sa nouvelle station d’épuration serait entrée en service après cette date. {{C110}} La Première Nation a aussi demandé une évaluation plus poussée de la station, et la province l’a exigée. {{C116,C121}} L’usine a cessé de produire de la pâte en janvier 2020. {{C125}} |
+
+**J’attribue aux opposants une plus grande part de responsabilité que ne le font les décisions officielles.** Une entreprise peut signer elle-même sa lettre de retrait et avoir pourtant été usée. Lorsqu’un promoteur abandonne après que ses opposants ont enlisé le projet dans les contestations, je tiens ces opposants pour responsables. C’est mon jugement. Les documents montrent l’ordre des événements, mais ils ne peuvent pas prouver pourquoi une entreprise a renoncé.
+
+Ce point de vue s’applique à deux des cinq abandons par des promoteurs. Les contestations visant le comité d’Énergie Est ont fait recommencer l’audience, et les promoteurs sont partis en invoquant l’incertitude quant à sa portée, à son calendrier et à son coût. {{D247,D292,D267}} Keystone XL est l’exemple le moins probant. Des poursuites ont interrompu les travaux en 2018 jusqu’à ce qu’une cour d’appel lève l’ordonnance en 2019, après le remplacement de l’ancien permis par un nouveau. TC Énergie n’a abandonné le projet qu’après avoir perdu son permis transfrontalier en 2021. {{D115,D123,D127,D153,D157}} Le meilleur contre-argument, à mon avis, est que ces contestations étaient en partie fondées. Les membres du comité se sont bel et bien récusés, et un juge a renvoyé la décision américaine pour qu’elle soit motivée. {{D122}}
+
+Mon point de vue ne s’applique pas aux trois autres. Ontario Power Generation a tenu une promesse, PETRONAS et ses partenaires ont invoqué les prix, et Teck a évoqué un conflit plus large autour de l’énergie, du climat et des droits autochtones. {{C231,D358,D517}} Aucun blocus recensé n’a non plus mis fin à l’une des 14 propositions. Les postes de contrôle ont contribué à un retard d’environ deux mois sur un tronçon de Coastal GasLink, et le gazoduc est tout de même entré en service. {{D020,D042}}
+
+Le cas qui se prête le mieux à cette thèse est celui de Northern Pulp, une usine alors en activité. Le blocus mené en 2014 par la Première Nation de Pictou Landing a mené à la date limite que l’usine, selon son propre calendrier, ne prévoyait pas respecter avec sa nouvelle station d’épuration. {{C104,C105,C102,C110}} C’est la province qui a inscrit cette date dans la loi, et la Première Nation n’a pas ordonné la fermeture de l’usine. Mais sans ce blocus, je doute que l’usine y ait été soumise.
+
+**J’ai pu relier 16 objections à 12 décisions concernant 10 projets.** J’ai compté une seule fois chaque décision commune à plusieurs parties et n’ai retenu que les liens documentés lorsque l’objection et la décision canadienne se situaient toutes deux dans la période étudiée et que le résultat était clair. Les dix projets sont Ajax, Clyde River, Énergie Est, Grassy Mountain, Kincardine, Mary River, Northern Gateway, Northern Pulp, Ostrander Point et Trans Mountain. Les participants autochtones ont joué un rôle dans neuf de ces décisions et les organismes environnementaux dans cinq, dont deux comptées dans les deux catégories. Les organisations syndicales n’en comptent aucune. Ainsi, Unifor a obtenu gain de cause avec d’autres parties dans le dossier de Northern Gateway, mais il avait déposé son recours en 2014. Je ne l’ai donc pas compté. {{A050,A039}} [Demandes](data/participants.csv) · [Décisions et motifs](data/rulings-reviewed.csv) · [Effet des critères sur le décompte](data/decisions.csv)
+
+### Pourquoi Northern Gateway et Trans Mountain ont-ils connu des sorts différents?
+
+C’est le Cabinet qui a fait la différence. La Cour d’appel fédérale a annulé les deux autorisations après avoir constaté des lacunes dans les consultations, et la juge Eleanor Dawson a participé à la rédaction des deux jugements. Chaque fois, il revenait au gouvernement fédéral de prendre une nouvelle décision.
+
+Northern Gateway aurait transporté 525 000 barils de pétrole par jour jusqu’à un terminal maritime près de Kitimat, en Colombie-Britannique. {{A010}} La Nation Gitxaala, la Nation Haisla et la Première Nation Gitga’at figuraient parmi les parties qui l’ont contesté. En juin 2016, la Cour a conclu que le Canada avait manqué à son obligation de consultation; un juge a exprimé sa dissidence. {{A029,A036,A039,A040}} Le Cabinet aurait pu relancer les consultations. Il a plutôt ordonné à l’Office national de l’énergie de rejeter la demande, en invoquant les risques pour la faune et les dangers liés à la circulation des pétroliers. {{A037,A081,A083}}
+
+L’agrandissement de Trans Mountain a perdu sa première autorisation en août 2018. La Nation Tsleil-Waututh, la Raincoast Conservation Foundation, la Living Oceans Society et d’autres l’avaient contestée. La Cour a conclu que les consultations présentaient des lacunes et que l’Office national de l’énergie avait exclu de son évaluation le transport maritime. {{A144,A159,A163}} Cette fois, Ottawa a repris les consultations, l’Office a examiné le transport maritime et le Cabinet a autorisé de nouveau le projet 292 jours après le jugement. {{A175,A180}} Les nouvelles installations sont entrées en service le 1er mai 2024. {{A306,E001}}
 
 ### Qui s’est opposé aux projets et pourquoi?
 
-À Mary River, j’ai trouvé deux réponses bien différentes au sein d’une même collectivité. La Mittimatalik Hunters and Trappers Organization s’est opposée à l’agrandissement. Au nom du hameau de Pond Inlet, le maire Joshua Arreak a appuyé le projet tout en demandant à la Commission d’accorder une attention particulière aux préoccupations des chasseurs concernant la faune. {{B215,B219}}
+Une même collectivité pouvait donner deux réponses. À Mary River, au Nunavut, la Mittimatalik Hunters and Trappers Organization s’est opposée à l’agrandissement d’une mine de fer. Le maire de Pond Inlet l’a appuyé au nom du hameau, tout en demandant à la commission d’examen d’accorder un poids particulier aux préoccupations des chasseurs concernant la faune. {{B215,B219}} La commission a recommandé de refuser l’agrandissement, et les ministres fédéraux l’ont refusé en 2022. La mine existante a poursuivi ses activités. {{B164,B190,B621}}
 
 Combien de projets ont suscité à la fois des appuis et des objections?
 
@@ -125,32 +106,20 @@ Combien de projets ont suscité à la fois des appuis et des objections?
 
 **Figure 1. Les huit projets pour lesquels j’ai relevé un appui autochtone ont aussi suscité au moins une objection autochtone.** Les barres indiquent le nombre de projets parmi les 17 que j’ai étudiés au Canada du 4 novembre 2015 au 16 décembre 2026. Le bleu regroupe les objections, y compris les demandes de modification. L’orange indique les appuis, même conditionnels. Les deux avis peuvent porter sur des demandes distinctes. J’ai compté chaque projet une seule fois par barre, même quand plusieurs personnes ont exprimé le même avis. Un zéro signifie que je n’ai trouvé aucune mention de cette position. [Données du graphique](data/positions.csv) · [Positions individuelles](data/clean/organizations.csv)
 
-Mary River compte parmi les 15 projets qui ont suscité des objections autochtones et parmi les huit qui ont reçu un appui autochtone. L’Association inuite du Qikiqtani a demandé à la Commission de recommander le rejet de la phase 2. Elle a appuyé une demande distincte de hausse de la production après que Dan Vandal a ajouté des mesures de protection des droits des Inuits. Les deux avis venaient donc du même organisme. {{B212,B237}}
+Les organisations syndicales ont appuyé des projets plus souvent qu’elles ne s’y sont opposées : sept appuis contre quatre objections. Un même syndicat pouvait se trouver dans les deux camps. Unifor s’est opposé à l’agrandissement de Trans Mountain et a appuyé le projet de station d’épuration de Northern Pulp. {{A117,C119}}
 
-Les organisations syndicales ont exprimé leur appui dans sept cas et soulevé des objections dans quatre. Énergie Est et Énergie Saguenay figurent dans les deux barres. Unifor s’est opposé à l’agrandissement de Trans Mountain et a appuyé le projet de station d’épuration des eaux usées de Northern Pulp. {{A117,C119}}
-
-Les organismes environnementaux ont formulé des objections à 15 projets. Le graphique inclut les demandes de modification. Si je retiens seulement les cas d’opposition explicite, les totaux passent à 12 projets pour les organismes environnementaux, à 10 pour les participants autochtones et à trois pour les organisations syndicales. [Positions selon la nature de la demande](data/positions.csv)
-
-Pour protéger son eau potable, la bande indienne de Coldwater a par exemple appuyé le tracé ouest de Trans Mountain. Elle a précisé qu’elle n’appuyait pas l’agrandissement de l’oléoduc dans son ensemble. La Commission de la Régie de l’énergie du Canada a approuvé la modification du tracé. {{A193,A194}}
-
-En Colombie-Britannique, la Nation Stk’emlúpsemc te Secwépemc a refusé de consentir au projet de mine de cuivre et d’or Ajax à Pípsell. Les ministres provinciaux George Heyman et Michelle Mungall ont cité l’évaluation de la Nation parmi les motifs de leur refus de délivrer le certificat. {{B300,B306,B305}}
-
-Dans le cas de la mine Morrison, la Nation du lac Babine a demandé à la province de mettre fin à son examen. En 2022, les ministres de la Colombie-Britannique ont refusé le projet en raison des risques qui subsistaient pour les poissons et la qualité de l’eau. {{B695,B720,B727}}
-
-En 2015, avant la période étudiée, la Baker Lake Hunters and Trappers Organization a prévenu que les études sur la mine d’uranium de Kiggavik risquaient de ne plus être à jour si les travaux commençaient 10 ou 20 ans plus tard. La Commission du Nunavut a invoqué l’incertitude entourant la date de début des travaux pour recommander de ne pas autoriser le projet. En 2016, les ministres fédéraux ont suivi cette recommandation tout en laissant à AREVA la possibilité de présenter une nouvelle demande. {{B349,B373,B573,B577}}
-
-Au Québec, Équiterre et les conseils innus d’Essipit, de Mashteuiatsh et de Pessamit se sont opposés au terminal gazier d’Énergie Saguenay. Le Conseil des ministres du Québec a refusé de l’autoriser. {{C008,C015,C025}}
+Une objection ne voulait pas toujours dire « non ». Pour protéger son eau potable, la bande indienne de Coldwater préférait un autre tracé pour Trans Mountain, sans appuyer l’agrandissement lui-même. L’organisme de réglementation a approuvé la modification du tracé. {{A193,A194}} Si je retiens seulement les cas d’opposition explicite, les totaux passent à 12 projets pour les organismes environnementaux, à 10 pour les participants autochtones et à trois pour les organisations syndicales. [Positions selon la nature de la demande](data/positions.csv) · [Motifs et positions individuelles](data/clean/organizations.csv)
 
 ### Que changerait le projet de loi C-39?
 
-Le projet de loi C-39 a reçu la sanction royale le 16 décembre 2026. Les nouvelles dispositions concernant le décideur et les délais applicables à certaines demandes d’autorisation de pipelines ne s’appliqueront qu’à leur entrée en vigueur. Les règles antérieures continueront de s’appliquer aux demandes que la Régie jugeait déjà complètes avant cette date. Le texte distingue les demandes selon la longueur de la **nouvelle emprise**, non celle de tout le pipeline. {{C39-HISTORY,C39-TEXT}}
+Le projet de loi C-39 classe les demandes fédérales de pipelines selon la longueur de la **nouvelle emprise**, non selon celle de tout le pipeline. En dessous de 300 km, la Commission de la Régie de l’énergie du Canada tranche. À partir de 300 km, elle remet un rapport au ministre, puis le Cabinet ordonne l’approbation ou le rejet. Le texte fixe aussi, dans les deux cas, des délais qui peuvent être prolongés, notamment pour consulter les peuples autochtones. Il a reçu la sanction royale le 16 décembre 2026, mais ces règles ne s’appliqueront que lorsqu’un décret les mettra en vigueur. Les demandes que la Régie juge complètes avant leur entrée en vigueur restent soumises aux règles antérieures. {{C39-HISTORY,C39-TEXT}}
 
-Ces délais ne visent ni les mines, ni le parc éolien, ni le dépôt de déchets présentés ici. Ils n’expliquent pas les décisions antérieures sur Énergie Est ou Trans Mountain et ne suppriment pas l’obligation de la Couronne de consulter les peuples autochtones. [Règles et exceptions applicables aux pipelines](data/clean/legislation.csv) {{D267,A159,A175}}
+Les nouveaux délais ne visent ni les mines, ni le parc éolien, ni le dépôt de déchets présentés ici, et ils ne suppriment pas l’obligation de la Couronne de consulter les peuples autochtones. Le non-respect de cette obligation a contribué à faire tomber les premières autorisations de Northern Gateway et de Trans Mountain. {{A039,A159}} [Règles et exceptions applicables aux pipelines](data/clean/legislation.csv)
 
 ## Conclusion
 
-Dans les cas les plus clairs, les documents désignent à la fois le groupe qui a agi et l’institution qui a tranché. Le vote de la Nation ojibwée de Saugeen a amené une entreprise à tenir sa promesse. À Ostrander Point et à Clyde River, les opposants ont convaincu un tribunal d’annuler une autorisation. À Grassy Mountain, les preuves de l’Alberta Wilderness Association et du Grassy Mountain Group, ainsi que les constats des scientifiques fédéraux, ont pesé dans la décision; c’est la commission qui a tranché.
+Qui bloque les projets canadiens? Dans les cas que j’ai étudiés, c’était le plus souvent un ministre, un cabinet ou l’entreprise elle-même. Les groupes environnementaux et les participants autochtones se sont opposés à la plupart d’entre eux, mais une objection n’a mis fin à une proposition que lorsqu’une partie investie du pouvoir de décider y a donné suite. À Kincardine, c’était une entreprise qui tenait sa promesse. À Ostrander Point et à Clyde River, c’étaient un tribunal administratif et une cour. Je tiendrais aussi les opposants pour responsables d’avoir enlisé Énergie Est et Keystone XL dans les contestations, même si les documents ne peuvent pas prouver que c’est ce qui a poussé les promoteurs à renoncer.
 
-La chronologie des pipelines montre pourquoi ces distinctions comptent. Northern Gateway et Trans Mountain ont perdu leur première autorisation. Le Cabinet a ensuite rejeté le premier projet et approuvé de nouveau le second. Dans le cas d’Énergie Est, le comité d’audience a décidé de reprendre l’examen, et les promoteurs ont décidé de retirer leurs demandes.
+Tout est parti d’une inquiétude à l’idée de donner à Ottawa davantage de pouvoir. Les Canadiens devraient-ils craindre davantage de concentrer le pouvoir entre les mains d’un gouvernement fédéral qu’ils élisent, ou de le laisser à des intervenants qu’ils ne peuvent pas élire? Ces cas compliquent le choix. Des ministres et des cabinets ont déjà eu le dernier mot pour six des 14 propositions qui ont échoué, soit trois à l’échelle fédérale et trois à l’échelle provinciale. Ottawa a ensuite refusé lui aussi deux des projets rejetés par une province. Des instances non élues ont eu le dernier mot dans trois cas, et des entreprises dans cinq. Les opposants, eux, ne l’ont jamais eu. Ils avaient le droit d’être entendus et, lorsqu’on ne les écoutait pas, celui de s’adresser aux tribunaux.
 
 *Des outils d’intelligence artificielle m’ont aidé à réunir les documents, à vérifier les calculs, à rédiger, à traduire et à réviser le texte. Aucun spécialiste indépendant n’a évalué cette étude dans le cadre d’un examen par les pairs. [Méthodes et limites](methods.md) · [Rapport de recherche complet](report.md)*

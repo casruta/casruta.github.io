@@ -12,6 +12,8 @@ The mill’s own schedule put completion of replacement treatment beyond the leg
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Northern Pulp, 2019, p. 82](<https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/Registration-Docment-Section-1-7.pdf#page=118>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Northern Pulp, 2019, p. 82](<https://novascotia.ca/nse/ea/Replacement_Effluent_Treatment_Facility_Project/Registration-Docment-Section-1-7.pdf#page=118>)
+
 **C109** · p. 82, Table 5.4-1, approvals and assumption (PDF p. 118)
 
 > Mid-March 2019
@@ -113,7 +115,15 @@ The minister required an environmental assessment report for the replacement sys
 
 The monitor recounts the leak, blockade, provincial commitment and the mill’s shutdown.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ernst & Young (doc. 605), 2020, ¶28](<https://documentcentre.ey.com/#/detail-engmt?eid=2>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ernst & Young (doc. 605), 2020, ¶38](<https://documentcentre.ey.com/#/detail-engmt?eid=2>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ernst & Young (doc. 605), 2020, ¶29](<https://documentcentre.ey.com/#/detail-engmt?eid=2>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ernst & Young (doc. 605), 2020, ¶28](<https://documentcentre.ey.com/#/detail-engmt?eid=2>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ernst & Young (doc. 605), 2020, ¶38](<https://documentcentre.ey.com/#/detail-engmt?eid=2>)
 
 **C104** · EY Document Centre, doc 605, version 36433, ¶28, 2014 leak and blockade (PDF p. 12)
 
@@ -149,6 +159,8 @@ The monitor recounts the leak, blockade, provincial commitment and the mill’s 
 [Nova Scotia Legislature](<https://nslegislature.ca/sites/default/files/legc/statutes/boat%20harbour.pdf>) · 2022-04-22
 
 The Act set a deadline for ending the use of Boat Harbour for wastewater treatment.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Boat Harbour Act, 2022, Section 3](<https://nslegislature.ca/sites/default/files/legc/statutes/boat%20harbour.pdf#page=3>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Boat Harbour Act, 2022, Section 3](<https://nslegislature.ca/sites/default/files/legc/statutes/boat%20harbour.pdf#page=3>)
 

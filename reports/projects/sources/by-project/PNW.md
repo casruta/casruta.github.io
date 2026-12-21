@@ -125,6 +125,8 @@ PETRONAS and its partners cited prolonged low prices and industry changes when d
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
+
 **D358** · Kuala Lumpur dateline, July 26 and first three paragraphs, decision and reasons
 
 > the extremely challenging environment brought about by the prolonged depressed prices and shifts in the energy industry
@@ -137,23 +139,6 @@ PETRONAS and its partners cited prolonged low prices and industry changes when d
 
 - [Project outcome · PNW](../../data/outcomes.csv) · D358, D359 — Declined to proceed after approval. The partners cited weak prices and industry changes.
 - [Evidence review · R2-34](../../data/reviews.csv) · D358 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
-
-## D336 · “Irreversible” damage to climate means Pacific NorthWest LNG must be stopped
-
-[Wilderness Committee](<https://www.wildernesscommittee.org/news/irreversible-damage-climate-means-pacific-northwest-lng-must-be-stopped>) · 2016-02-11
-
-The Wilderness Committee called for refusal on climate grounds.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Wilderness Committee, 2016](<https://www.wildernesscommittee.org/news/irreversible-damage-climate-means-pacific-northwest-lng-must-be-stopped>)
-
-**D336** · Opening paragraph, response to draft report on climate effects
-
-> the Pacific NorthWest LNG terminal must be rejected due to its climate impact, says the Wilderness Committee.
-
-**Use in the analysis**
-
-- [Group action · A-32d7654c4d56](../../data/actions.csv) · D336 — Wilderness Committee · Backed a rejection request, then urged refusal on climate grounds in February 2016.
-- [Evidence review · R2-34](../../data/reviews.csv) · D336 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
 
 ## D341 · B.C. First Nations Leaders Set Record Straight on Misleading Claims of Support for Petronas’ Pacific Northwest LNG – Call on Trudeau to reject project
 
@@ -189,6 +174,21 @@ Signatories urged rejection of the proposed terminal on Lelu Island.
 
 - [Group action · A-32d7654c4d56](../../data/actions.csv) · D331 — Wilderness Committee · Backed a rejection request, then urged refusal on climate grounds in February 2016.
 - [Evidence review · R2-34](../../data/reviews.csv) · D331 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
+
+## D336 · “Irreversible” damage to climate means Pacific NorthWest LNG must be stopped
+
+[Wilderness Committee](<https://www.wildernesscommittee.org/news/irreversible-damage-climate-means-pacific-northwest-lng-must-be-stopped>) · 2016-02-11
+
+The Wilderness Committee called for refusal on climate grounds.
+
+**D336** · Opening paragraph, response to draft report on climate effects
+
+> the Pacific NorthWest LNG terminal must be rejected due to its climate impact, says the Wilderness Committee.
+
+**Use in the analysis**
+
+- [Group action · A-32d7654c4d56](../../data/actions.csv) · D336 — Wilderness Committee · Backed a rejection request, then urged refusal on climate grounds in February 2016.
+- [Evidence review · R2-34](../../data/reviews.csv) · D336 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
 
 ## D352 · Historic agreement with First Nations strengthens environmental protection
 

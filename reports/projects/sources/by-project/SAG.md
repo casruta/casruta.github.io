@@ -10,7 +10,7 @@ Quebec’s cabinet refused authorization in July 2021, citing climate impacts an
 
 Équiterre submitted its objections to GNL Québec.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Équiterre, 2020, p. 4](<https://voute.bape.gouv.qc.ca/dl/?id=00000175132#page=4>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Équiterre, 2020, p. 4](<https://voute.bape.gouv.qc.ca/dl/?id=00000175132#page=4>)
 
 **C008** · DM2286, p. 4, Présentation du projet (PDF p. 4)
 
@@ -28,7 +28,7 @@ Quebec’s cabinet refused authorization in July 2021, citing climate impacts an
 
 Three Innu councils announced strong opposition to the terminal.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Innu councils, 2021, PDF p. 1](<https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf#page=1>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Innu councils, 2021, PDF p. 1](<https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf#page=1>)
 
 **C015** · Joint statement, title and opening paragraph (PDF p. 1)
 
@@ -50,7 +50,7 @@ Three Innu councils announced strong opposition to the terminal.
 
 Quebec refused authorization after finding the evidence insufficient to establish environmental acceptability.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Quebec, decree 1071-2021, PDF p. 3](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf#page=3>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Quebec, decree 1071-2021, PDF p. 3](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf#page=3>)
 
 **C024** · Gazette officielle du Québec, partie 2, p. 5061, 30 June ministry analysis, grounds including emissions, transition, costs, acceptance and beluga (PDF p. 3)
 
