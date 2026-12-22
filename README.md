@@ -90,39 +90,36 @@ Use the [current report template](docs/analysis/templates/research-report.md) by
 
 Include three to five bullet points under Key Findings. Explain source selection and calculations under Data. Use at least one H3 topic in Results and keep all H3s there. Answer the opening question in the Conclusion.
 
-The [Bill C-39 narrative](reports/projects/narrative/README.md) opts into `publicationFormat: "news-analysis"`. Its subject-first headline states the finding. The article omits the standalone Data section, leads with dated outcomes and retains the case headings, links and necessary qualifications. The evidence and independent review remain in the repository.
+The [environmental groups article](src/posts/how-environmental-groups-fought-canadian-projects.md) opts into `publicationFormat: "news-analysis"`. Its subject-first headline and four sections omit the standalone Data section. Each project has its own heading under Results, with source links beside the claims.
 
-Mark a research post with `researchReport: true`. Every mirror, bilingual post and AI-assisted article also gets this check automatically. Plain single-language notes still work with just a title. The build checks both rendered editions after translation, before GitHub Pages can publish. The [outline checker](scripts/report-structure.js) applies to all published reports, including Bill C-39, regardless of source revision. Check the English and French editions together when updating those reports.
+Mark a research post with `researchReport: true`. Every mirror, bilingual post and AI-assisted article also gets this check automatically. Plain single-language notes still work with just a title. The build checks both rendered editions after translation, before GitHub Pages can publish. The [outline checker](scripts/report-structure.js) applies to all published reports, regardless of source revision. Check the English and French editions together when updating those reports.
 
-The retired pipeline article is archived in [English](reports/language/pipelines/archived.en.md) and [French](reports/language/pipelines/archived.fr.md), alongside its existing research review. Its old URLs redirect to the corresponding language edition of the Canadian development projects article and are excluded from article lists and feeds.
+The retired pipeline article is archived in [English](reports/language/pipelines/archived.en.md) and [French](reports/language/pipelines/archived.fr.md), alongside its existing research review. The Canadian development projects article was retired in December 2026, and its records remain in the Git history. The old URLs of both articles redirect to the corresponding language edition of the [environmental groups article](src/posts/how-environmental-groups-fought-canadian-projects.md). `retiredPages` in `scripts/reports.js` lists them. Article lists, feeds and the sitemap leave them out.
 
 Run `npm test` and `npm run build`. When upgrading the harness, copy the documented adoption bundle into `docs/analysis/`, update the revision in this file and `AGENTS.md`, and run `python -B docs/analysis/tools/check_release.py` with Matplotlib and the [research requirements](docs/analysis/tools/research-requirements.txt) installed.
 
 ## Mirrored research
 
-The five entries in `scripts/reports.js` set the public questions, URLs and source
-repositories. Four reports come from external main-branch READMEs.
+The four entries in `scripts/reports.js` set the public questions, URLs and source
+repositories. The reports come from external main-branch READMEs.
 The [blog adapter](src/js/blog-edition.js) reorganizes the original seven sections
 and adds a reviewed conclusion for each report. It passes through sources that
 already use the standard outline. The build and browser refresh use the same
 adapter. Review the resulting English and French drafts together. The source
-hash still identifies the original README. The [Canadian development projects article](reports/projects/README.md)
-and its supporting files live here. Edit the [narrative drafts and citations](reports/projects/narrative/README.md) and regenerate both editions. The [complete report](reports/projects/report.md) preserves the case accounts. For this entry, `directory` sets the folder
-for the local build, GitHub links, images and browser refresh. Keep the trailing
-slash. Check the published extracts with `python3 reports/projects/check.py`.
+hash still identifies the original README.
 
 For a reproducible local build set `REPORT_DIR` to a folder containing weather.md,
 police.md, csi.md and education.md. Individual paths such as
 `WEATHER_README` take precedence. Without overrides the build downloads the
-external reports and reads the local article directly. GitHub Actions checks
-all five hashes every 15 minutes. For each mirrored report, the build checks both editions against its
+external reports. GitHub Actions checks
+all four hashes every 15 minutes. For each mirrored report, the build checks both editions against its
 [reviewed terminology and sources](reports/language/README.md). A changed
 draft requires a fresh review. Browser refreshes keep the published article
 until the incoming README matches the latest deployed report hash.
 
 ## Private style review
 
-Run the [bilingual writing checks](docs/analysis/templates/ai-writing-review.md) from the blog root. Report names are `projects`, `weather`, `police`, `education` and `csi`. For a review branch with unpublished upstream edits, use the [matching report snapshots](reports/language/README.md#reviewing-a-revision).
+Run the [bilingual writing checks](docs/analysis/templates/ai-writing-review.md) from the blog root. Report names are `weather`, `police`, `education` and `csi`. For a review branch with unpublished upstream edits, use the [matching report snapshots](reports/language/README.md#reviewing-a-revision).
 
     npm run review:ai -- projects
     npm run --silent review:ai -- projects weather police education csi --json

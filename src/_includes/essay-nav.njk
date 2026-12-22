@@ -3,11 +3,4 @@
   {% for slug, details in sections %}
     <a href="/{{ slug }}/"{% if section == slug %} aria-current="page"{% elif authorship == slug %} aria-current="location"{% endif %}>{{ details.name }}</a>
   {% endfor %}
-  {% if reportKey == "projects" or researchPage %}
-    <div class="research-nav" role="group" aria-label="Research material">
-      <span>Research material</span>
-      <a href="/posts/canadian-development-projects/data/"{% if researchPage == "data" %} aria-current="page"{% endif %}>Data</a>
-      <a href="/posts/canadian-development-projects/sources/"{% if researchPage == "sources" %} aria-current="page"{% endif %}>Sources</a>
-    </div>
-  {% endif %}
 </nav>

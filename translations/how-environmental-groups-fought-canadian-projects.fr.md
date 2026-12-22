@@ -2,7 +2,7 @@
 
 Lorsqu’une entreprise veut construire un pipeline, une mine ou un terminal gazier au Canada, des groupes environnementaux s’y opposent souvent. J’ai voulu voir de près à quoi ressemble ce combat.
 
-Dans un article précédent, j’ai suivi [17 projets contestés](/fr/posts/canadian-development-projects/) de 2015 à 2026. Dans 15 cas, des groupes environnementaux se sont opposés au projet ou en ont demandé la modification. Ici, je prends huit des 17 projets un à un : qui a agi, par quels moyens, et comment le projet s’est terminé. L’ordre des événements ne montre pas que l’un a causé l’autre. Je commence par celui qui a suscité la plus grande variété de tactiques.
+Ici, je prends huit projets contestés un à un : qui a agi, par quels moyens, et comment le projet s’est terminé. Ce sont des exemples, et non un recensement complet. L’ordre des événements ne montre pas que l’un a causé l’autre. Je commence par celui qui a suscité la plus grande variété de tactiques.
 
 ## Faits saillants
 

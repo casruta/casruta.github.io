@@ -11,14 +11,6 @@ export const reports = {
     fr: "Comment le climat de l’Alberta a-t-il changé?",
     hashtags: ["alberta", "climate", "weather"],
   },
-  projects: {
-    repo: "casruta.github.io",
-    directory: "reports/projects/",
-    slug: "canadian-development-projects",
-    title: "Canadian projects: Public authorities stopped nine of 14 failed proposals",
-    fr: "Projets canadiens : les autorités publiques ont bloqué neuf des 14 propositions qui ont échoué",
-    hashtags: ["alberta", "canada", "energy"],
-  },
   police: {
     repo: "AB-EPS-SPENDING",
     slug: "alberta-police-spending",
@@ -42,9 +34,17 @@ export const reports = {
   },
 };
 
+// These addresses now lead to the article on environmental groups.
+export const retiredPages = [
+  "indigenous-pipeline-challenges",
+  "canadian-development-projects",
+  "canadian-development-projects/data",
+  "canadian-development-projects/sources",
+  "canadian-development-projects/review",
+];
+
 export function readReport(key) {
   const path = process.env[key.toUpperCase() + "_README"];
-  if (key === "projects") return readFileSync(join(reports[key].directory, "README.md"), "utf8");
   if (path) return readFileSync(path, "utf8");
   if (process.env.REPORT_DIR) return readFileSync(join(process.env.REPORT_DIR, key + ".md"), "utf8");
   const { directory } = reports[key];

@@ -11,7 +11,7 @@ hashtags:
 
 When a company wants to build a pipeline, a mine or a gas terminal in Canada, environmental groups often fight it. I wanted to know what that fight looks like up close.
 
-In an earlier article I followed [17 contested projects](/posts/canadian-development-projects/) from 2015 to 2026. On 15 of them, environmental groups either opposed the project or asked for changes. Here I take eight of the 17 one at a time: who acted, what they did, and how the project ended. The order of events does not show that one caused the next. I start with the project that drew the widest mix of tactics.
+Here I take eight contested projects one at a time: who acted, what they did, and how the project ended. They are examples, not a full count. The order of events does not show that one caused the next. I start with the project that drew the widest mix of tactics.
 
 ## Key Findings
 

@@ -5,7 +5,7 @@ import { execFileSync } from "node:child_process";
 import { digest, readReport, reports } from "../scripts/reports.js";
 
 test("reviews both drafts locally without enabling a classifier or printing article text", () => {
-  const keys = process.env.REPORT_DIR ? Object.keys(reports) : ["projects"];
+  const keys = Object.keys(reports);
   const output = execFileSync(process.execPath, ["scripts/review-ai.js", ...keys, "--json"], { encoding: "utf8" });
   const reviews = JSON.parse(output);
   assert.deepEqual(Object.keys(reviews), keys);
@@ -13,6 +13,8 @@ test("reviews both drafts locally without enabling a classifier or printing arti
     const { en, fr } = reviews[key];
     assert.equal(en.sha256, digest(blogEdition(key, readReport(key))));
     assert.notEqual(en.sha256, fr.sha256);
+    const opening = blogEdition(key, readReport(key)).match(/^[A-Z][\w ,’-]{40,}/m)[0];
+    assert.ok(!output.includes(opening), key);
     for (const result of [en, fr]) {
       assert.ok(result.paragraphs > 0);
       assert.ok(result.style.sentences > 0);
@@ -22,7 +24,6 @@ test("reviews both drafts locally without enabling a classifier or printing arti
       for (const flag of result.flags) console.log(key, result.language, flag);
     }
   }
-  assert.doesNotMatch(output, /Ostrander Point/);
 });
 
 test("Pangram exports and imports are local and scoped to one language", async () => {

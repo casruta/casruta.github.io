@@ -1,5 +1,5 @@
-import { reports } from "./scripts/reports.js";
-import { writeFileSync } from "node:fs";
+import { reports, retiredPages } from "./scripts/reports.js";
+import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { buildFrench } from "./scripts/french.js";
 import { checkReports, sectionAnchors } from "./scripts/report-structure.js";
@@ -29,13 +29,6 @@ export default function (eleventyConfig) {
   });
   eleventyConfig.addWatchTarget("translations/");
   eleventyConfig.addWatchTarget("reports/");
-  eleventyConfig.addPassthroughCopy({
-    "reports/projects/data/clean/*.csv": "posts/canadian-development-projects/data/",
-    "reports/projects/verification/review-report.md": "posts/canadian-development-projects/data/review-report.md",
-    "reports/projects/verification/claims.csv": "posts/canadian-development-projects/data/claims.csv",
-    "reports/projects/data/supporting/*.csv": "posts/canadian-development-projects/data/",
-    "reports/projects/verification/receipts.csv": "posts/canadian-development-projects/data/receipts.csv",
-  });
   for (const key of Object.keys(reports)) {
     eleventyConfig.addPassthroughCopy({ ["translations/" + key + ".fr.json"]: "fr/" + key + ".json" });
   }
@@ -51,9 +44,14 @@ export default function (eleventyConfig) {
     writeFileSync(join(dir.output, "report-hashes.json"), JSON.stringify(hashes));
   });
   // Redirect retired article links without creating entries for search or feeds.
-  eleventyConfig.addPassthroughCopy({
-    "src/redirects/pipelines.en.html": "posts/indigenous-pipeline-challenges/index.html",
-    "src/redirects/pipelines.fr.html": "fr/posts/indigenous-pipeline-challenges/index.html",
+  eleventyConfig.on("eleventy.after", ({ dir }) => {
+    for (const page of retiredPages) {
+      for (const [lang, prefix] of [["en", ""], ["fr", "fr"]]) {
+        const folder = join(dir.output, prefix, "posts", page);
+        mkdirSync(folder, { recursive: true });
+        copyFileSync("src/redirects/retired." + lang + ".html", join(folder, "index.html"));
+      }
+    }
   });
   // Copy CSS and JS to _site without processing
   eleventyConfig.addPassthroughCopy("src/css");

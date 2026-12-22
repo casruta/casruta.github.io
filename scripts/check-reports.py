@@ -14,7 +14,7 @@ def verify_archived_pipelines():
         "en": (folder / "archived.en.md").read_text(encoding="utf8"),
         "fr": (folder / "archived.fr.md").read_text(encoding="utf8"),
     }
-    verify(drafts, folder / "lexicon.json", ROOT / "reports/projects/sources/passages.csv",
+    verify(drafts, folder / "lexicon.json", folder / "passages.csv",
            folder / "semantic-review.json")
 
 
