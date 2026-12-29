@@ -55,6 +55,8 @@ export default function (eleventyConfig) {
   });
   // Copy CSS and JS to _site without processing
   eleventyConfig.addPassthroughCopy("src/css");
+  // The unlisted writing desk has no public layout, feed entry or analytics.
+  eleventyConfig.addPassthroughCopy({ "writer/index.html": "write/index.html" });
   // Keep Fontsource’s relative URLs intact and serve the OFL notices.
   eleventyConfig.addPassthroughCopy({
     "node_modules/@fontsource-variable/source-serif-4/{wght.css,wght-italic.css,LICENSE}":
