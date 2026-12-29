@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "411ad3ff5001d8825f24edd41c1f15949b36422858c0d56a80e1ddd33293b65b",
-    "fr": "aaaba127ffa0848a8bf1967f83e24163e3744ae051ed13ec9f23d0004c7b473c",
+    "en": "c7590290e750d6633682be7a0e3868af44048d883de757399f0f61e2bcb7db49",
+    "fr": "22c6845e5a5e493e577761ddc1fac1dded4deccff29bfad7fa914ff1adf40774",
     "lexicon": "f113f652bacd934ce7f896f0c9f9ac7ccf0c0dfa956cadbc30e3e1e42297e463",
     "passages": "9624cd7c7069c5c362d84981e8419d685a8011e507c855a8a0af1803edbd26b2"
   },
   "reader": {
-    "name": "Independent AI reader (c39_reader)",
+    "name": "Independent AI reader (daily scan, December 2026)",
     "decision": "pass",
-    "notes": "Read both sets of openings and full drafts. The conclusion distinguishes increases in the approved budget from changes in actual spending. Both editions avoid claiming that a budget decision caused a change in crime."
+    "notes": "Read both openings and full drafts on 29 December 2026 after data links changed. The four renamed data links and the new data guide link match in both languages. Budgets rose 13 times from 2011 to 2024 and the violent-crime rate fell that year and the next in 4 cases. Both editions leave open what effect any budget decision had."
   },
   "verifier": {
-    "name": "Independent AI source verifier (c39_verification)",
+    "name": "Independent AI source verifier (daily scan, December 2026)",
     "decision": "pass",
-    "notes": "Checked P1–P4 and the results. Four of 13 increases in current dollars and four of nine real per-resident increases met the test. The correlation of −0.05 uses 14 comparisons of changes in actual spending with changes in the following year’s violent-crime rate."
+    "notes": "Recomputed the main results from the renamed tables in data/clean: real spending per resident −6.3%, violent-crime rate +7.2%, 4 of 13 budget increases, next-year correlation −0.045 across 14 pairs, and personnel 96.9% of the 2025 increase. Every relative link resolves and P1–P4 match. Did not trace the clean tables to the original documents again."
   }
 }

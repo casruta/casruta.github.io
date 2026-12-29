@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "3a64feb1daa312fdf02084f91255a83201bba1184f4402dfd882b16e722a979f",
-    "fr": "6316f85d597a73fd0ee2dcc6eee527a5f0573945e9782b81c7f019bc3488ef77",
+    "en": "c56c8c61e571b267fe44e0b337f2ff88f9fd1452d8cfe92fef09857f4d817767",
+    "fr": "c2f7f8054a51a158ef3b976bbba484971c40cf7541a274436300f0193e0c9162",
     "lexicon": "cec72f19530bda46737e258686dd6aafd7e31f5a325b184d46c645414d9f79dd",
     "passages": "bb3440689e594d8c96cc3d0bce827dfdb023a7cf22b687e3832daa43887e6f65"
   },
   "reader": {
-    "name": "Independent AI reader (c39_reader)",
+    "name": "Independent AI reader (daily scan, December 2026)",
     "decision": "pass",
-    "notes": "Read both sets of openings and full drafts. The national index fell while the violent index rose. Both editions distinguish index points and percentage changes, the two releases and survey populations."
+    "notes": "Read both openings and full drafts on 29 December 2026 after a data guide link was added. The national index fell 5.9% because an 11.8% drop in the non-violent index outweighed a 7.7% rise in the violent index. Both editions keep the 2025 and 2026 releases apart and do not compare survey perceptions directly with the index."
   },
   "verifier": {
-    "name": "Independent AI source verifier (c39_verification)",
+    "name": "Independent AI source verifier (daily scan, December 2026)",
     "decision": "pass",
-    "notes": "Checked C1–C4 and the results tables. The change from 79.72 to 75.01 gives a 5.9% decline. Both editions preserve the component changes and the four jurisdictions with the same pattern."
+    "notes": "Recomputed the 2019–2025 results from the 84-row Statistics Canada extract (79.72 to 75.01, −5.9%) and the earlier series from the cleaned file. The four jurisdictions, every relative link and C1–C4 match. Confirmed survey figures only against the repository’s own records."
   }
 }
