@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "e2d69845f3d4d24745339c49dbb19e2a95b65ae0d864619f0a156f7cc9e34df1",
-    "fr": "b43ea33f635c6c2aec2ce96ffc88e1962f05d86097158dc1c8192c2947b98f6e",
+    "en": "b5a8d363e880a30b152931d963d1934a4708e1b81dc835d07ec0bef7f420abec",
+    "fr": "fa76d597f8bb8e6a850e06f6fb61cc07f0528ccdf1a9eb703f1373a64eb2d71b",
     "lexicon": "be0d67f2b2fa8979e1895f140ec68db69a7d4809e3ac8595b58aa8555fcc87ed",
-    "passages": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb"
+    "passages": "e92f4739090a25c0e0d53bb1d93355a3e75649b37b41d79ba4ae6bd1a3f91e9f"
   },
   "reader": {
     "name": "Independent AI reader (article_reader)",
     "decision": "pass",
-    "notes": "Read the openings before each full edition. The revised openings identify both nations, the court and Cabinet’s opposite decisions. The added route distance and the interval to renewed approval are clear. Both drafts preserve uncertainty about the Energy East withdrawal. Matched 47 citations. The final English review note specifies two reviewers, as in French."
+    "notes": "Read the openings before each full edition. The revised openings identify both nations, the court and Cabinet’s opposite decisions. The added route distance and the interval to renewed approval are clear. Both drafts preserve uncertainty about the Energy East withdrawal. Matched 47 citations. The final English review note specifies two reviewers, as in French. December 23, 2026: a new AI reader read both complete editions after the Coastal GasLink section was rewritten. The first reading failed it for an unnamed court, an unexplained return of the crews and an ambiguous “last” section. A second AI reader passed the corrected text and found that the French matches the English."
   },
   "verifier": {
     "name": "Independent AI verifier (article_verifier)",
     "decision": "pass",
-    "notes": "Verified the seven-project selection, 292 days, 18.31 minus 15.46 kilometres, hearing scope, document requirements and Section 8 work. Corrected the Gitxaala pinpoint to PDF page 77. Verified that the Trans Mountain ruling concerned exclusion from the environmental assessment. Checked inaccessible records against retained excerpts and corroborating sources."
+    "notes": "Verified the seven-project selection, 292 days, 18.31 minus 15.46 kilometres, hearing scope, document requirements and Section 8 work. Corrected the Gitxaala pinpoint to PDF page 77. Verified that the Trans Mountain ruling concerned exclusion from the environmental assessment. Checked inaccessible records against retained excerpts and corroborating sources. December 23, 2026: a new AI verifier checked only the rewritten Coastal GasLink section. The first check failed it for overstating the court’s role in the two-month figure. A second AI verifier passed the corrected blockade and court paragraphs against 2019 BCSC 2264. The verifiers read that ruling through a web reader that returns short quotations. They could not open 2021 BCSC 717 and relied on retained excerpts D028, D030 and D053. After the pass, paragraphs 14 and 17 were added to the citation as the verifier suggested, and one French capital was corrected."
   }
 }
